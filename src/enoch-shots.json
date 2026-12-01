@@ -1,0 +1,1515 @@
+{
+ "fps": 24,
+ "opening": 14.0,
+ "total": 1606.72,
+ "voiceEnd": 1600.72,
+ "shots": [
+  {
+   "i": 0,
+   "kind": "img",
+   "ch": 1,
+   "start": 14.0,
+   "src": "c01a-bookshop",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "chapter": "Chapter One",
+   "chapterTitle": "The Missing Book",
+   "end": 37.698
+  },
+  {
+   "i": 1,
+   "kind": "img",
+   "ch": 1,
+   "start": 37.698,
+   "src": "c01b-scrolls",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "pan": [
+    0.42,
+    0.58
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 54.513
+  },
+  {
+   "i": 2,
+   "kind": "presenter",
+   "ch": 1,
+   "start": 54.513,
+   "side": "right",
+   "end": 84.257
+  },
+  {
+   "i": 3,
+   "kind": "img",
+   "ch": 1,
+   "start": 84.257,
+   "src": "c01c-time-tunnel",
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "end": 94.064
+  },
+  {
+   "i": 4,
+   "kind": "img",
+   "ch": 1,
+   "start": 94.064,
+   "src": "c01d-preflood-valley",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 104.22
+  },
+  {
+   "i": 5,
+   "kind": "gfx",
+   "ch": 2,
+   "start": 104.22,
+   "g": "tree",
+   "reveal": [
+    108.027,
+    112.608,
+    114.309,
+    116.129,
+    117.91,
+    119.971,
+    122.031,
+    128.612
+   ],
+   "chapter": "Chapter Two",
+   "chapterTitle": "The Man Who Walked With God",
+   "end": 137.56
+  },
+  {
+   "i": 6,
+   "kind": "img",
+   "ch": 2,
+   "start": 137.56,
+   "src": "c02c-enoch-newborn-methuselah",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "end": 142.624
+  },
+  {
+   "i": 7,
+   "kind": "img",
+   "ch": 2,
+   "start": 142.624,
+   "src": "c02d-methuselah-old",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.33,
+    0.5
+   ],
+   "end": 152.3
+  },
+  {
+   "i": 8,
+   "kind": "img",
+   "ch": 2,
+   "start": 152.3,
+   "src": "c02e-lamech-noah",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.42,
+    0.55
+   ],
+   "end": 160.286
+  },
+  {
+   "i": 9,
+   "kind": "img",
+   "ch": 2,
+   "start": 160.286,
+   "src": "c02b-jared-young-enoch",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "end": 164.65
+  },
+  {
+   "i": 10,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 164.65,
+   "ref": "Genesis 5:21–24",
+   "verses": [
+    [
+     "21",
+     "And Enoch lived sixty and five years, and begat Methuselah:"
+    ],
+    [
+     "22",
+     "And Enoch walked with God after he begat Methuselah three hundred years, and begat sons and daughters:"
+    ],
+    [
+     "23",
+     "And all the days of Enoch were three hundred sixty and five years:"
+    ],
+    [
+     "24",
+     "And Enoch walked with God: and he [was] not; for God took him."
+    ]
+   ],
+   "bg": "c02-enoch-path",
+   "end": 191.083
+  },
+  {
+   "i": 11,
+   "kind": "gfx",
+   "ch": 2,
+   "start": 191.083,
+   "g": "died",
+   "reveal": [
+    197.427,
+    198.548,
+    199.748,
+    200.929
+   ],
+   "end": 211.835
+  },
+  {
+   "i": 12,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 211.835,
+   "ref": "Hebrews 11:5",
+   "verses": [
+    [
+     "5",
+     "By faith Enoch was translated that he should not see death; and was not found, because God had translated him: for before his translation he had this testimony, that he pleased God."
+    ]
+   ],
+   "bg": "c02f-empty-path",
+   "end": 229.362
+  },
+  {
+   "i": 13,
+   "kind": "note",
+   "ch": 2,
+   "start": 229.362,
+   "side": "left",
+   "word": "μετατίθημι",
+   "translit": "metatithēmi",
+   "num": "G3346",
+   "meaning": "to transfer, to carry over, to change",
+   "lines": [
+    "The word behind “translated” in Hebrews 11:5"
+   ],
+   "end": 256.943
+  },
+  {
+   "i": 14,
+   "kind": "img",
+   "ch": 2,
+   "start": 256.943,
+   "src": "c02f-empty-path",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "end": 271.857
+  },
+  {
+   "i": 15,
+   "kind": "img",
+   "ch": 2,
+   "start": 271.857,
+   "src": "c02g-transfer-clouds",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "end": 276.958
+  },
+  {
+   "i": 16,
+   "kind": "img",
+   "ch": 2,
+   "start": 276.958,
+   "src": "c02-enoch-path",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "end": 301.3
+  },
+  {
+   "i": 17,
+   "kind": "gfx",
+   "ch": 3,
+   "start": 301.3,
+   "g": "three",
+   "reveal": [
+    308.109,
+    312.03,
+    315.892
+   ],
+   "chapter": "Chapter Three",
+   "chapterTitle": "What Is the Book of Enoch?",
+   "end": 319.913
+  },
+  {
+   "i": 18,
+   "kind": "img",
+   "ch": 3,
+   "start": 319.913,
+   "src": "c03b-three-manuscripts",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 327.797
+  },
+  {
+   "i": 19,
+   "kind": "gfx",
+   "ch": 3,
+   "start": 327.797,
+   "g": "five",
+   "reveal": [
+    339.774,
+    342.416,
+    347.038,
+    349.62,
+    352.281
+   ],
+   "end": 357.824
+  },
+  {
+   "i": 20,
+   "kind": "img",
+   "ch": 3,
+   "start": 357.824,
+   "src": "c03a-scribes-copying",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 368.641
+  },
+  {
+   "i": 21,
+   "kind": "img",
+   "ch": 3,
+   "start": 368.641,
+   "src": "c03c-scribes-centuries",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    0.3,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 395.304
+  },
+  {
+   "i": 22,
+   "kind": "img",
+   "ch": 3,
+   "start": 395.304,
+   "src": "c03d-modern-scholar",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "end": 420.22
+  },
+  {
+   "i": 23,
+   "kind": "img",
+   "ch": 4,
+   "start": 420.22,
+   "src": "c04b-watchers-descend",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "chapter": "Chapter Four",
+   "chapterTitle": "The Watchers",
+   "end": 427.789
+  },
+  {
+   "i": 24,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 427.789,
+   "ref": "Genesis 6:1–2",
+   "verses": [
+    [
+     "1",
+     "And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,"
+    ],
+    [
+     "2",
+     "That the sons of God saw the daughters of men that they [were] fair; and they took them wives of all which they chose."
+    ]
+   ],
+   "bg": "c04a-people-multiply",
+   "end": 447.777
+  },
+  {
+   "i": 25,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 447.777,
+   "ref": "Genesis 6:3–4",
+   "verses": [
+    [
+     "3",
+     "And the LORD said, My spirit shall not always strive with man, for that he also [is] flesh: yet his days shall be an hundred and twenty years."
+    ],
+    [
+     "4",
+     "There were giants in the earth in those days; and also after that, when the sons of God came in unto the daughters of men, and they bare [children] to them, the same [became] mighty men which [were] of old, men of renown."
+    ]
+   ],
+   "bg": "c04a-people-multiply",
+   "end": 470.717
+  },
+  {
+   "i": 26,
+   "kind": "img",
+   "ch": 4,
+   "start": 470.717,
+   "src": "c04a-people-multiply",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "end": 485.802
+  },
+  {
+   "i": 27,
+   "kind": "note",
+   "ch": 4,
+   "start": 485.802,
+   "side": "right",
+   "word": "נְפִיל",
+   "translit": "nephiyl (Nephilim)",
+   "num": "H5303",
+   "meaning": "rendered “giants” in the King James Bible",
+   "lines": [
+    "Its origin and exact meaning are debated",
+    "“Fallen ones” is a proposal, not settled fact"
+   ],
+   "end": 513.826
+  },
+  {
+   "i": 28,
+   "kind": "gfx",
+   "ch": 4,
+   "start": 513.826,
+   "g": "interp",
+   "reveal": [
+    519.45,
+    522.072,
+    525.554
+   ],
+   "end": 529.457
+  },
+  {
+   "i": 29,
+   "kind": "img",
+   "ch": 4,
+   "start": 529.457,
+   "src": "c04c-giants-distant",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.75,
+    0.35
+   ],
+   "tag": "1 Enoch · Book of the Watchers",
+   "end": 556.328
+  },
+  {
+   "i": 30,
+   "kind": "img",
+   "ch": 4,
+   "start": 556.328,
+   "src": "c04d-forge",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "tag": "1 Enoch · Book of the Watchers",
+   "end": 559.309
+  },
+  {
+   "i": 31,
+   "kind": "img",
+   "ch": 4,
+   "start": 559.309,
+   "src": "c04e-star-knowledge",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "1 Enoch · Book of the Watchers",
+   "end": 562.489
+  },
+  {
+   "i": 32,
+   "kind": "img",
+   "ch": 4,
+   "start": 562.489,
+   "src": "c04f-corrupt-city",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "1 Enoch · Book of the Watchers",
+   "end": 568.39
+  },
+  {
+   "i": 33,
+   "kind": "presenter",
+   "ch": 4,
+   "start": 568.39,
+   "side": "left",
+   "end": 589.79
+  },
+  {
+   "i": 34,
+   "kind": "img",
+   "ch": 4,
+   "start": 589.79,
+   "src": "c04g-two-books",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "labels": [
+    "Genesis 6",
+    "1 Enoch"
+   ],
+   "end": 604.26
+  },
+  {
+   "i": 35,
+   "kind": "img",
+   "ch": 5,
+   "start": 604.26,
+   "src": "c05a-nebuchadnezzar-dream",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "chapter": "Chapter Five",
+   "chapterTitle": "Are Watchers Mentioned in the Bible?",
+   "end": 610.933
+  },
+  {
+   "i": 36,
+   "kind": "kjv",
+   "ch": 5,
+   "start": 610.933,
+   "ref": "Daniel 4:13",
+   "verses": [
+    [
+     "13",
+     "I saw in the visions of my head upon my bed, and, behold, a watcher and an holy one came down from heaven;"
+    ]
+   ],
+   "bg": "c05b-great-tree",
+   "end": 614.154
+  },
+  {
+   "i": 37,
+   "kind": "img",
+   "ch": 5,
+   "start": 614.154,
+   "src": "c05b-great-tree",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "end": 633.013
+  },
+  {
+   "i": 38,
+   "kind": "note",
+   "ch": 5,
+   "start": 633.013,
+   "side": "left",
+   "word": "עִיר",
+   "translit": "ʿîr (Aramaic)",
+   "num": "H5894",
+   "meaning": "a watcher — from a root meaning “to be awake”",
+   "lines": [
+    "In Daniel 4:13 the watcher is “an holy one”"
+   ],
+   "end": 660.779
+  },
+  {
+   "i": 39,
+   "kind": "img",
+   "ch": 5,
+   "start": 660.779,
+   "src": "c05c-holy-watcher",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "end": 672.624
+  },
+  {
+   "i": 40,
+   "kind": "kjv",
+   "ch": 5,
+   "start": 672.624,
+   "ref": "Jude 6",
+   "verses": [
+    [
+     "6",
+     "And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day."
+    ]
+   ],
+   "bg": "c05d-left-habitation",
+   "end": 687.351
+  },
+  {
+   "i": 41,
+   "kind": "img",
+   "ch": 5,
+   "start": 687.351,
+   "src": "c05d-left-habitation",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "end": 691.853
+  },
+  {
+   "i": 42,
+   "kind": "kjv",
+   "ch": 5,
+   "start": 691.853,
+   "ref": "2 Peter 2:4",
+   "verses": [
+    [
+     "4",
+     "For if God spared not the angels that sinned, but cast [them] down to hell, and delivered [them] into chains of darkness, to be reserved unto judgment;"
+    ]
+   ],
+   "bg": "c05e-chains-darkness",
+   "end": 705.325
+  },
+  {
+   "i": 43,
+   "kind": "img",
+   "ch": 5,
+   "start": 705.325,
+   "src": "c05e-chains-darkness",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 734.14
+  },
+  {
+   "i": 44,
+   "kind": "img",
+   "ch": 6,
+   "start": 734.14,
+   "src": "c06a-jude-writing",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "chapter": "Chapter Six",
+   "chapterTitle": "Why Did Jude Quote Enoch?",
+   "end": 748.378
+  },
+  {
+   "i": 45,
+   "kind": "kjv",
+   "ch": 6,
+   "start": 748.378,
+   "ref": "Jude 14–15",
+   "verses": [
+    [
+     "14",
+     "And Enoch also, the seventh from Adam, prophesied of these, saying, Behold, the Lord cometh with ten thousands of his saints,"
+    ],
+    [
+     "15",
+     "To execute judgment upon all, and to convince all that are ungodly among them of all their ungodly deeds which they have ungodly committed, and of all their hard [speeches] which ungodly sinners have spoken against him."
+    ]
+   ],
+   "bg": "c06b-ten-thousands",
+   "end": 774.502
+  },
+  {
+   "i": 46,
+   "kind": "img",
+   "ch": 6,
+   "start": 774.502,
+   "src": "c06b-ten-thousands",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "end": 782.585
+  },
+  {
+   "i": 47,
+   "kind": "enoch",
+   "ch": 6,
+   "start": 782.585,
+   "jude": "Jude 14–15",
+   "lines": [
+    "And behold! He cometh with ten thousands of His holy ones",
+    "To execute judgement upon all,",
+    "And to destroy all the ungodly:",
+    "And to convict all flesh",
+    "Of all the works of their ungodliness which they have ungodly committed,",
+    "And of all the hard things which ungodly sinners have spoken against Him."
+   ],
+   "end": 808.291
+  },
+  {
+   "i": 48,
+   "kind": "img",
+   "ch": 6,
+   "start": 808.291,
+   "src": "c06d-quote-vs-canon",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "end": 833.693
+  },
+  {
+   "i": 49,
+   "kind": "img",
+   "ch": 6,
+   "start": 833.693,
+   "src": "c06c-paul-areopagus",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "end": 847.425
+  },
+  {
+   "i": 50,
+   "kind": "note",
+   "ch": 6,
+   "start": 847.425,
+   "side": "right",
+   "title": "Quoting is not canonizing",
+   "lines": [
+    "Jude quotes a prophecy found in 1 Enoch",
+    "Paul quotes Greek poets — Acts 17:28",
+    "A quotation is not a decision about a whole book"
+   ],
+   "end": 857.093
+  },
+  {
+   "i": 51,
+   "kind": "library",
+   "ch": 6,
+   "start": 857.093,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 874.74
+  },
+  {
+   "i": 52,
+   "kind": "img",
+   "ch": 7,
+   "start": 874.74,
+   "src": "c07a-ethiopian-monastery",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "chapter": "Chapter Seven",
+   "chapterTitle": "The Evidence Hidden in the Caves",
+   "end": 887.223
+  },
+  {
+   "i": 53,
+   "kind": "img",
+   "ch": 7,
+   "start": 887.223,
+   "src": "c07b-james-bruce",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "end": 891.066
+  },
+  {
+   "i": 54,
+   "kind": "gfx",
+   "ch": 7,
+   "start": 891.066,
+   "g": "mapBruce",
+   "end": 898.633
+  },
+  {
+   "i": 55,
+   "kind": "img",
+   "ch": 7,
+   "start": 898.633,
+   "src": "c07-qumran",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "end": 904.778
+  },
+  {
+   "i": 56,
+   "kind": "gfx",
+   "ch": 7,
+   "start": 904.778,
+   "g": "mapQumran",
+   "end": 916.069
+  },
+  {
+   "i": 57,
+   "kind": "img",
+   "ch": 7,
+   "start": 916.069,
+   "src": "c07c-cave-jars",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "end": 926.977
+  },
+  {
+   "i": 58,
+   "kind": "gfx",
+   "ch": 7,
+   "start": 926.977,
+   "g": "five",
+   "qumran": true,
+   "reveal": [],
+   "end": 940.966
+  },
+  {
+   "i": 59,
+   "kind": "img",
+   "ch": 7,
+   "start": 940.966,
+   "src": "c07d-aramaic-fragments",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 962.009
+  },
+  {
+   "i": 60,
+   "kind": "gfx",
+   "ch": 7,
+   "start": 962.009,
+   "g": "mapLink",
+   "end": 970.853
+  },
+  {
+   "i": 61,
+   "kind": "library",
+   "ch": 7,
+   "start": 970.853,
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "end": 998.38
+  },
+  {
+   "i": 62,
+   "kind": "img",
+   "ch": 8,
+   "start": 998.38,
+   "src": "c08a-measuring-rod",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "chapter": "Chapter Eight",
+   "chapterTitle": "Who Decided What Belonged in the Bible?",
+   "end": 1006.615
+  },
+  {
+   "i": 63,
+   "kind": "note",
+   "ch": 8,
+   "start": 1006.615,
+   "side": "left",
+   "title": "Canon",
+   "lines": [
+    "From Greek kanōn:",
+    "a measuring rod, a rule, a standard"
+   ],
+   "end": 1021.302
+  },
+  {
+   "i": 64,
+   "kind": "gfx",
+   "ch": 8,
+   "start": 1021.302,
+   "g": "canon",
+   "reveal": [
+    1030.9,
+    1034.322,
+    1038.085,
+    1042.628
+   ],
+   "end": 1049.553
+  },
+  {
+   "i": 65,
+   "kind": "img",
+   "ch": 8,
+   "start": 1049.553,
+   "src": "c08c-four-bibles",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "end": 1059.74
+  },
+  {
+   "i": 66,
+   "kind": "img",
+   "ch": 8,
+   "start": 1059.74,
+   "src": "c08b-communities",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.3,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1073.78
+  },
+  {
+   "i": 67,
+   "kind": "img",
+   "ch": 8,
+   "start": 1073.78,
+   "src": "c08e-myth-question",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "end": 1090.136
+  },
+  {
+   "i": 68,
+   "kind": "img",
+   "ch": 8,
+   "start": 1090.136,
+   "src": "c08d-nicaea",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1098.408
+  },
+  {
+   "i": 69,
+   "kind": "note",
+   "ch": 8,
+   "start": 1098.408,
+   "side": "right",
+   "title": "Nicaea, AD 325",
+   "lines": [
+    "Its business: the Arian controversy,",
+    "the date of Easter and church discipline",
+    "No surviving record shows it removed Enoch"
+   ],
+   "end": 1128.02
+  },
+  {
+   "i": 70,
+   "kind": "img",
+   "ch": 9,
+   "start": 1128.02,
+   "src": "c09a-rabbis-scrolls",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "chapter": "Chapter Nine",
+   "chapterTitle": "Why Was Enoch Not Included?",
+   "end": 1138.555
+  },
+  {
+   "i": 71,
+   "kind": "gfx",
+   "ch": 9,
+   "start": 1138.555,
+   "g": "reasons",
+   "reveal": [
+    1142.498,
+    1155.93,
+    1171.552
+   ],
+   "end": 1185.138
+  },
+  {
+   "i": 72,
+   "kind": "img",
+   "ch": 9,
+   "start": 1185.138,
+   "src": "c09b-tertullian",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "end": 1211.119
+  },
+  {
+   "i": 73,
+   "kind": "img",
+   "ch": 9,
+   "start": 1211.119,
+   "src": "c09c-jerome",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "end": 1224.55
+  },
+  {
+   "i": 74,
+   "kind": "img",
+   "ch": 9,
+   "start": 1224.55,
+   "src": "c09d-fading-shelf",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.3,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1237.42
+  },
+  {
+   "i": 75,
+   "kind": "img",
+   "ch": 10,
+   "start": 1237.42,
+   "src": "c10a-aksum-stelae",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "chapter": "Chapter Ten",
+   "chapterTitle": "The Bible That Never Lost Enoch",
+   "end": 1243.896
+  },
+  {
+   "i": 76,
+   "kind": "gfx",
+   "ch": 10,
+   "start": 1243.896,
+   "g": "mapAksum",
+   "end": 1248.978
+  },
+  {
+   "i": 77,
+   "kind": "img",
+   "ch": 10,
+   "start": 1248.978,
+   "src": "c10d-ethiopian-scribes",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "end": 1259.282
+  },
+  {
+   "i": 78,
+   "kind": "img",
+   "ch": 10,
+   "start": 1259.282,
+   "src": "c10b-ethiopian-church",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "end": 1273.152
+  },
+  {
+   "i": 79,
+   "kind": "gfx",
+   "ch": 10,
+   "start": 1273.152,
+   "g": "canon",
+   "highlight": true,
+   "reveal": [],
+   "end": 1298.007
+  },
+  {
+   "i": 80,
+   "kind": "img",
+   "ch": 10,
+   "start": 1298.007,
+   "src": "c10c-geez-page",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1321.06
+  },
+  {
+   "i": 81,
+   "kind": "library",
+   "ch": 11,
+   "start": 1321.06,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "chapter": "Chapter Eleven",
+   "chapterTitle": "The Elect and the Son of Man",
+   "end": 1330.89
+  },
+  {
+   "i": 82,
+   "kind": "gfx",
+   "ch": 11,
+   "start": 1330.89,
+   "g": "five",
+   "parables": true,
+   "reveal": [],
+   "end": 1348.316
+  },
+  {
+   "i": 83,
+   "kind": "img",
+   "ch": 11,
+   "start": 1348.316,
+   "src": "c11a-night-vision",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "end": 1363.008
+  },
+  {
+   "i": 84,
+   "kind": "kjv",
+   "ch": 11,
+   "start": 1363.008,
+   "ref": "Daniel 7:13 (part)",
+   "verses": [
+    [
+     "13",
+     "I saw in the night visions, and, behold, [one] like the Son of man came with the clouds of heaven, …"
+    ]
+   ],
+   "bg": "c11a-night-vision",
+   "end": 1364.73
+  },
+  {
+   "i": 85,
+   "kind": "kjv",
+   "ch": 11,
+   "start": 1364.73,
+   "ref": "Matthew 24:31",
+   "verses": [
+    [
+     "31",
+     "And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other."
+    ]
+   ],
+   "bg": "c11b-four-trumpets",
+   "end": 1388.493
+  },
+  {
+   "i": 86,
+   "kind": "img",
+   "ch": 11,
+   "start": 1388.493,
+   "src": "c11b-four-trumpets",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1398.661
+  },
+  {
+   "i": 87,
+   "kind": "img",
+   "ch": 11,
+   "start": 1398.661,
+   "src": "c11c-gathering",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1409.513
+  },
+  {
+   "i": 88,
+   "kind": "img",
+   "ch": 11,
+   "start": 1409.513,
+   "src": "c11d-window-ancient",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "end": 1424.3
+  },
+  {
+   "i": 89,
+   "kind": "library",
+   "ch": 12,
+   "start": 1424.3,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "chapter": "Chapter Twelve",
+   "chapterTitle": "What Have We Learned?",
+   "end": 1441.127
+  },
+  {
+   "i": 90,
+   "kind": "gfx",
+   "ch": 12,
+   "start": 1441.127,
+   "g": "timeline",
+   "reveal": [
+    1446.569,
+    1450.411,
+    1453.22,
+    1456.262,
+    1459.904,
+    1465.948
+   ],
+   "end": 1471.752
+  },
+  {
+   "i": 91,
+   "kind": "img",
+   "ch": 12,
+   "start": 1471.752,
+   "src": "c12b-texts-compared",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1503.557
+  },
+  {
+   "i": 92,
+   "kind": "img",
+   "ch": 12,
+   "start": 1503.557,
+   "src": "c12a-reader-library",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "end": 1516.011
+  },
+  {
+   "i": 93,
+   "kind": "img",
+   "ch": 12,
+   "start": 1516.011,
+   "src": "c12c-old-new-words",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1528.034
+  },
+  {
+   "i": 94,
+   "kind": "img",
+   "ch": 12,
+   "start": 1528.034,
+   "src": "c12d-scales",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1537.3
+  },
+  {
+   "i": 95,
+   "kind": "closing",
+   "ch": 13,
+   "start": 1537.3,
+   "end": 1569.56
+  },
+  {
+   "i": 96,
+   "kind": "presenter",
+   "ch": 13,
+   "start": 1569.56,
+   "side": "right",
+   "final": true,
+   "end": 1606.72
+  }
+ ]
+}

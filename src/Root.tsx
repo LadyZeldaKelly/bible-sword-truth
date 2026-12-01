@@ -1,9 +1,16 @@
 import { Composition } from "remotion";
 import { SignatureOpening, SIG_FPS, SIG_FRAMES } from "./Signature";
+import { Enoch, ENOCH_FPS, ENOCH_FRAMES } from "./Enoch";
+import plan from "./enoch-shots.json";
+
+// preview = signature opening + Chapter One (ends where Chapter Two begins)
+const PREVIEW_FRAMES = Math.round((plan as { shots: { ch: number; start: number }[] }).shots.find((s) => s.ch === 2)!.start * ENOCH_FPS) + ENOCH_FPS;
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="Enoch" component={Enoch} durationInFrames={ENOCH_FRAMES} fps={ENOCH_FPS} width={1920} height={1080} />
+      <Composition id="Enoch-Preview" component={Enoch} durationInFrames={PREVIEW_FRAMES} fps={ENOCH_FPS} width={1920} height={1080} />
       <Composition id="Signature-Opening" component={SignatureOpening} durationInFrames={SIG_FRAMES} fps={SIG_FPS} width={1920} height={1080} />
       <Composition id="Signature-Closing" component={SignatureOpening} durationInFrames={SIG_FRAMES} fps={SIG_FPS} width={1920} height={1080}
         defaultProps={{ reverse: true }} />
