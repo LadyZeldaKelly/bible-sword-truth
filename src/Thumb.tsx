@@ -35,10 +35,10 @@ const Title: React.FC = () => (
 // B: Qumran cave jars — the manuscript-evidence angle
 export const EnochThumbB: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: C.navy }}>
-    <Img src={staticFile("enoch/img/c07c-cave-jars.png")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.08) translateX(-4%)" }} />
-    <AbsoluteFill style={{ background: "linear-gradient(270deg, rgba(18,24,38,0.92) 0%, rgba(18,24,38,0.7) 45%, rgba(18,24,38,0) 72%)" }} />
-    <Img src={staticFile("presenter/BST_Presenter.png")} style={{ position: "absolute", left: 20, bottom: -70, height: 740, transform: "scaleX(-1)", filter: "drop-shadow(0 14px 18px rgba(0,0,0,0.5))" }} />
-    <div style={{ position: "absolute", right: 56, top: 80, width: 640, textAlign: "right" }}>
+    <Img src={staticFile("enoch/img/c07c-cave-jars.png")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.08)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(18,24,38,0.92) 0%, rgba(18,24,38,0.72) 45%, rgba(18,24,38,0) 72%)" }} />
+    <Img src={staticFile("presenter/BST_Presenter.png")} style={{ position: "absolute", right: 20, bottom: -70, height: 740, filter: "drop-shadow(0 14px 18px rgba(0,0,0,0.5))" }} />
+    <div style={{ position: "absolute", left: 56, top: 70, width: 760 }}>
       <Title />
       <Hook a="Found in the" b="Dead Sea caves" />
     </div>
