@@ -1,2 +1,15 @@
 ElevenLabs (second account) flow TtnsaKxFHBVtKH44YWRy "Bible, Sword & Truth"
 music sample 30 s instrumental (eleven_music_v2_5) node ZA9klFkuS9tv6GnosQSL session 0T7jbOeUaOqHya2a1tTd 795 credits (user-approved)
+# Book of Enoch test round (12 × 190 = 2,280)
+S1-library         Rsv73JubALzVbKpmIxKC
+S2-bible-closed    2RXgNBj21QG649rOIks3
+S3-bible-open      wSRFfImIggLkIiW9B7Vc
+S4-hands           lnbuPzB4Le6Re0mqfPVB
+S5-cover           Grrje3TM1x5WgGOAX77L
+P1-mountains       N2ADhTOZYjZgFDoedopC
+P2-settlement      nrk4kSQorKyLEPkAwEeI
+P3-trees           dLesSTQppCc0PHhwLcmJ
+P4-figures         e8uB8WZsFu48pFlyIKF2
+P5-landscape       vg2IRgD0Zd359pAtr7ya
+T1-enoch-path      wRg178KCRe2F9r7GiCCw
+T2-qumran          F9XMNLpd2CRxp4zHelj7
