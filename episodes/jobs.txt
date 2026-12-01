@@ -91,3 +91,13 @@ c01a-bookshop-v2 cPQYl7YLlWKpe3IHN0k5
 c04g-two-books-v2 2UAXiYSEa06gDk5eQLfL
 c10b-ethiopian-church-v2 KsmtdwTYBdRSSSFzUKAy
 dan7:13 insert Zo2k4CWT8i8L1GbGOqNr 98 — NOT USED (verse was in the original take; whisper had skipped it)
+# music (eleven_music_v2_5, 120 s instrumental, 1 take each, 3,182 each)
+M1-main-bed node KCBiMrhO5JHjT6KJAqXQ session 8moLxaM9AOOqkmgXB4eZ
+M2-darker-bed node pQU0cbsuMFZwjUOFXoEv session 5g8ek5R8RLz7ZnxwX1fc
+# sfx (eleven_text_to_sound_v2) total 365
+page-turn 2.5s O5FFasmwLzQuRNQ60xZ9 25
+popup-fold 2s hHT438JJ0qBjQZODpHgS 20
+book-close 2s qqP8QRIyZAP7y00sluXN 20
+amb-library 10s loop FfzNftzyMyu8XfKDQ40j 100
+amb-desert-wind 10s loop WdmIolQLYplb17LfGHQH 100
+amb-cave-drip 10s loop NT8FUmxOyTMqNdfDmiJh 100
