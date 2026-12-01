@@ -25,3 +25,5 @@ Full brief: docs/master-production-instructions.md (authoritative). Key rules:
 
 ## Status
 - 1 Dec 2026: repo set up; presenter and brief saved. Waiting for the first documentary's script.
+- Signature opening/closing (user, 1 Dec 2026): Bible on a reading table in the library; two hands open it; a paper pop-up landscape rises from the pages (buildings, trees, mountains, figures); camera moves in until it fills the screen → documentary. Closing = reverse, back to the library. Library + Bible permanent; the pop-up world changes per episode. Crisp layered paper, natural colours, subtle shadows; no muddy amber, painterly texture, sparkles or heavy lighting. Built in code from paper-cut layers (permanent S1–S5 + per-episode P1–P5).
+- Episode 1 "The Book of Enoch": script episodes/book-of-enoch/ (script.pdf, script-raw.txt, sections.json); KJV verified (research/research-notes.md, research/kjv-1769.json); plan + estimate (≈43,300) in plan.md — awaiting approval. Music sample approved by the user ("music is good").
