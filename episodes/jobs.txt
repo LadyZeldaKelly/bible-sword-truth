@@ -13,3 +13,81 @@ P4-figures         e8uB8WZsFu48pFlyIKF2
 P5-landscape       vg2IRgD0Zd359pAtr7ya
 T1-enoch-path      wRg178KCRe2F9r7GiCCw
 T2-qumran          F9XMNLpd2CRxp4zHelj7
+# Book of Enoch narration (eleven_v4, voice rgKV3eVRorUoocUYMdpB, 1 take each)
+01 ch1  node e1g48To07zK5GeGOxUkF session lq42yYmL8QdE4ql7uPiC 1451
+02 ch2  node ZaFiMaDhDDO34et9YVli session DS8Kn2m9tRGBREKMRO21 2997
+03 ch3  node Ez1ndayYCijD1QYYjmCz session 4VQhsehKD2XAEUnxPWJ6 1901
+04 ch4  node C793h1iRJdVzIAZMZxjk session 6JeoSyo5x7zafIhnWbYi 2964
+05 ch5  node GQIqDQDpqE3314HBKvFA session 1oD9X6KUOVm8Q7PAtsBw 2034
+06 ch6  node 2aN6vCLtenDrwU0nssgx session nXNDYgHiciBJFIm617Te 2233
+07 ch7  node H0O8fpNLSVjzFLtCi1fX session 6sGzniW0EpaJqiD2L9jV 2002
+08 ch8  node WsBVdif9OTxYOunAifre session O2XyVASd7qBtAfS8AZkH 2125
+09 ch9  node CB6p9gEcXJcydiMFbnE7 session IndmnPLtwVk5PvSQFXJL 1837
+10 ch10 node h8tgiRMPYYqVI6UPDl9W session 4I7zorXk6O1GNicibb4i 1349
+11 ch11 node DrIs0TIM7rKtBPWsqSfs session Xkya7v9mXQLT7gFvgYTp 1661
+12 ch12 node jj0XGydfhf37ESZRdSn8 session WBIt1CxxyHxxt2tSzLf1 1845
+13 close node Xbp30486IneNYDheQqra session Htvq6ZmjtcnHi84cxycR 1011
+# narration total 25,409
+# Book of Enoch chapter scenes (gpt-image-2.5-sunburst, 190 each) — name session
+c01a-bookshop sfhY8WWG0RU80aOQ1aOM
+c01b-scrolls hOwIHcCMTSLHWvZVBGwY
+c01c-time-tunnel EbIWNq0Wp5jk3J7MTqew
+c01d-preflood-valley j93WqhZVJ2WawoOaqzOZ
+c02b-jared-young-enoch oEt9g77kCST7FAK4Hyl1
+c02c-enoch-newborn-methuselah rjSokP9sFscVqle3xUtb
+c02d-methuselah-old KCAbZtBbFBAehxeMV8yC
+c02e-lamech-noah nMAHKvDGWvOMKrSHiZ4E
+c02f-empty-path F37AJRGkxmNNVmFhmLuG
+c02g-transfer-clouds 6V8nJ2wMZeNrZQTA8l0C
+c03a-scribes-copying d34KoyJrRQJGsVDqhcM1
+c03b-three-manuscripts rkkPSd78ji801zUbIHnm
+c03c-scribes-centuries gDLFBzZAs1rjgz4b8SRx
+c03d-modern-scholar BqVM5gWILA4FzsIh8K34
+c04a-people-multiply umyUoJtfgKmBXbrDlak0
+c04b-watchers-descend Qojrl3frLuS5SklDTUgp
+c04c-giants-distant lBPTXqG3VW6WMd1rANeq
+c04d-forge HrHQJ6zzc5xUPNdH6fQ0
+c04e-star-knowledge LFJ7xPNvdBoSyth5GjDi
+c04f-corrupt-city W7uWO10vTVKRS0UhSGYy
+c04g-two-books xoJ8P9sHQ6iJZ7Gp62QC
+c05a-nebuchadnezzar-dream S9i8iComg3o6fyAxvust
+c05b-great-tree eiXgXDMwbypwmvhYZ4Fm
+c05c-holy-watcher WOf6He2M5QqqHIu1LADX
+c05d-left-habitation wi4GFti713V6I3id8DAJ
+c05e-chains-darkness RVgxM7GUxcJpwdbTHTF1
+c06a-jude-writing X1EcUXZ34WE0FokyjVad
+c06b-ten-thousands 9yL1pqxlGtONKCP1tJfh
+c06c-paul-areopagus o24RO13oeEv76DPtzify
+c06d-quote-vs-canon QVcuiCHDwhWbNMIZpgCy
+c07a-ethiopian-monastery 8gpH9AzzwzIAyWaNEJkl
+c07b-james-bruce jY1o1Acg6tkpKDK86b1C
+c07c-cave-jars n2eoITDA6K5vxa9HyYWa
+c07d-aramaic-fragments ed4m98b0fKfAOH7pASPD
+c07e-thread-map fm3e26eZSDKVs4Z5cLSB
+c08a-measuring-rod k5PAlJZyu8RtcjIj0MuE
+c08b-communities SpfLIt4n5ayJCgSoPrfO
+c08c-four-bibles RvFpVmyUbuJseKmrVIBK
+c08d-nicaea b3udd8CNPRkcYlRWmkC6
+c08e-myth-question eZopJNFd5zbrl1XbdLIG
+c09a-rabbis-scrolls gCTKWNjYX2TyETnqjMIb
+c09b-tertullian K2W3l9V3mC8qjPEB3Kgj
+c09c-jerome EjKYCFAGzr6DAI7xzwFo
+c09d-fading-shelf 1NSLcCAcpLIxYlhUDBzi
+c10a-aksum-stelae FzizyqyrsS4wqMFzsVln
+c10b-ethiopian-church fIfCO6qPjZx56U5S5tJq
+c10c-geez-page tCLub4jfunvfGkMqtmLi
+c10d-ethiopian-scribes vs6DYabrQyGcbaqCKHiU
+c11a-night-vision pPhfOZsPa2xtrglhH3ZT
+c11b-four-trumpets WrLkxPUqi2q5XdTqNEzR
+c11c-gathering GsJtTNP4dwKpAGd4mkTZ
+c11d-window-ancient VXUodeVcDD5hIuoCmbbM
+c12a-reader-library 5U5nQlHSwrnmRvXbUaUf
+c12b-texts-compared IUblhjPpgYuAdki33XKZ
+c12c-old-new-words CHQH7kQ11VNZbCjryjvQ
+c12d-scales Jtn3RRKfnRIiO2xoG4SH
+# 56 scenes × 190 = 10,640
+# redos (approved 10% allowance): c01a no text, c04g no text, c10b no icons; c07e dropped (labels) -> code map
+c01a-bookshop-v2 cPQYl7YLlWKpe3IHN0k5
+c04g-two-books-v2 2UAXiYSEa06gDk5eQLfL
+c10b-ethiopian-church-v2 KsmtdwTYBdRSSSFzUKAy
+dan7:13 insert Zo2k4CWT8i8L1GbGOqNr 98 — NOT USED (verse was in the original take; whisper had skipped it)

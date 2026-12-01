@@ -1,0 +1,97 @@
+{
+ "opening": 14.0,
+ "chapters": [
+  {
+   "n": 1,
+   "file": "01-ch1.mp3",
+   "title": "CHAPTER ONE — The Missing Book",
+   "start": 14.0,
+   "dur": 89.52
+  },
+  {
+   "n": 2,
+   "file": "02-ch2.mp3",
+   "title": "CHAPTER TWO — The Man Who Walked With God",
+   "start": 104.92,
+   "dur": 195.68
+  },
+  {
+   "n": 3,
+   "file": "03-ch3.mp3",
+   "title": "CHAPTER THREE — What Is the Book of Enoch?",
+   "start": 302.0,
+   "dur": 117.52
+  },
+  {
+   "n": 4,
+   "file": "04-ch4.mp3",
+   "title": "CHAPTER FOUR — The Watchers",
+   "start": 420.92,
+   "dur": 182.64
+  },
+  {
+   "n": 5,
+   "file": "05-ch5.mp3",
+   "title": "CHAPTER FIVE — Are Watchers Mentioned in the Bible?",
+   "start": 604.96,
+   "dur": 128.48
+  },
+  {
+   "n": 6,
+   "file": "06-ch6.mp3",
+   "title": "CHAPTER SIX — Why Did Jude Quote Enoch?",
+   "start": 734.84,
+   "dur": 139.2
+  },
+  {
+   "n": 7,
+   "file": "07-ch7.mp3",
+   "title": "CHAPTER SEVEN — The Evidence Hidden in the Caves",
+   "start": 875.44,
+   "dur": 122.24
+  },
+  {
+   "n": 8,
+   "file": "08-ch8.mp3",
+   "title": "CHAPTER EIGHT — Who Decided What Belonged in the Bible?",
+   "start": 999.08,
+   "dur": 128.24
+  },
+  {
+   "n": 9,
+   "file": "09-ch9.mp3",
+   "title": "CHAPTER NINE — Why Was Enoch Not Included?",
+   "start": 1128.72,
+   "dur": 108.0
+  },
+  {
+   "n": 10,
+   "file": "10-ch10.mp3",
+   "title": "CHAPTER TEN — The Bible That Never Lost Enoch",
+   "start": 1238.12,
+   "dur": 82.24
+  },
+  {
+   "n": 11,
+   "file": "11-ch11.mp3",
+   "title": "CHAPTER ELEVEN — The Elect and the Son of Man",
+   "start": 1321.76,
+   "dur": 101.84
+  },
+  {
+   "n": 12,
+   "file": "12-ch12.mp3",
+   "title": "CHAPTER TWELVE — What Have We Learned?",
+   "start": 1425.0,
+   "dur": 111.6
+  },
+  {
+   "n": 13,
+   "file": "13-closing.mp3",
+   "title": "CLOSING — Returning to the Library",
+   "start": 1538.0,
+   "dur": 60.72
+  }
+ ],
+ "total": 1600.72
+}
