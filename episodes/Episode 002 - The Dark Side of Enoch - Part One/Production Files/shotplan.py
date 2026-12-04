@@ -155,8 +155,8 @@ B = [
  (9, "The Book of Enoch applies a similar", img("A16", zoom=[1.2, 1.3], focus=[0.5, 0.25])),
  # ---------- 9 The Intervention of the Archangels (section 10) ----------
  (10, "In the tenth chapter of First Enoch", card(look="names", label=E + " · 1 Enoch 10", title="Instructions to heavenly messengers", items=[
-     ["Raphael — bind Azazel", "According to the account, Raphael"], ["Gabriel — against the offspring", "Gabriel is instructed"],
-     ["Michael — bind Semjaza and his associates", "Michael is instructed"], ["Another messenger — warn the son of Lamech", "Another heavenly messenger"]], bg=IMG["A47"], until="According to the account, Raphael")),
+     ["Raphael — bind Azazel", 1.5], ["Gabriel — against the offspring", 3.5],
+     ["Michael — bind Semjaza and his associates", 5.5], ["Another messenger — warn the son of Lamech", 7.5]], bg=IMG["A47"], until="According to the account, Raphael")),
  (10, "According to the account, Raphael", img("A47", zoom=[1.0, 1.08], focus=[0.45, 0.5], tag=("1 Enoch 10:4", "enoch"))),
  (10, "The place associated with this confinement", img("A48", zoom=[1.08, 1.0], focus=[0.5, 0.55], tag=("Dudael · 1 Enoch 10:4–5", "enoch"))),
  (10, "Gabriel is instructed to act", img("A49", zoom=[1.0, 1.08], focus=[0.7, 0.4], tag=("1 Enoch 10:9", "enoch"))),
@@ -236,7 +236,7 @@ for k, (ch, anchor, (kind, par)) in enumerate(B):
     rv = par.pop("reveal", None)
     if rv: par["reveal"] = [round(find(p, ch, t - 1) - t, 2) for p in rv]
     for key in ("items",):
-        if key in par: par[key] = [[a, round(find(b, ch, t - 1) - t, 2)] for a, b in par[key]]
+        if key in par: par[key] = [[a, b if isinstance(b, (int, float)) else round(find(b, ch, t - 1) - t, 2)] for a, b in par[key]]
     if "cols" in par: par["cols"] = [dict(c, at=round(find(c["at"], ch, t - 1) - t, 2)) for c in par["cols"]]
     if "foot" in par: par["foot"] = [par["foot"][0], round(find(par["foot"][1], ch, t - 1) - t, 2)]
     par.pop("until", None)

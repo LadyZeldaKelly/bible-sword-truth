@@ -162,10 +162,10 @@ const DEADSEA: [number, number][] = [[31.78, 35.5], [31.7, 35.58], [31.45, 35.58
 const JORDAN: [number, number][] = [[33.25, 35.62], [32.9, 35.6], [32.7, 35.58], [32.3, 35.56], [32.0, 35.53], [31.78, 35.55]];
 const path = (pts: [number, number][], close = false) => pts.map(([la, lo], k) => `${k ? "L" : "M"}${P(la, lo)[0].toFixed(0)},${P(la, lo)[1].toFixed(0)}`).join(" ") + (close ? " Z" : "");
 
-type Pin = { lat: number; lon: number; name: string; sub?: string; big?: boolean; step: number };
+type Pin = { lat: number; lon: number; name: string; sub?: string; big?: boolean; left?: boolean; step: number };
 const MAPS: Record<string, { title: string; ref: string; pins: Pin[]; regions: { lat: number; lon: number; t: string }[] }> = {
-  hermon: { title: "Mount Hermon", ref: "Deuteronomy 3:8–9 · 1 Enoch 6:6", regions: [{ lat: 34.05, lon: 35.75, t: "LEBANON" }, { lat: 33.75, lon: 36.55, t: "SYRIA" }, { lat: 32.95, lon: 35.98, t: "Golan Heights" }],
-    pins: [{ lat: 33.42, lon: 35.86, name: "Mount Hermon", big: true, step: 0 }, { lat: 33.51, lon: 36.29, name: "Damascus", step: 1 }, { lat: 32.82, lon: 35.59, name: "Sea of Galilee", step: 1 }] },
+  hermon: { title: "Mount Hermon", ref: "Deuteronomy 3:8–9 · 1 Enoch 6:6", regions: [{ lat: 34.05, lon: 35.75, t: "LEBANON" }, { lat: 33.75, lon: 36.55, t: "SYRIA" }, { lat: 32.98, lon: 36.3, t: "Golan Heights" }],
+    pins: [{ lat: 33.42, lon: 35.86, name: "Mount Hermon", big: true, left: true, step: 0 }, { lat: 33.51, lon: 36.29, name: "Damascus", step: 1 }, { lat: 32.82, lon: 35.59, name: "Sea of Galilee", left: true, step: 1 }] },
   giants: { title: "Giants in later Scripture", ref: "Numbers 13 · Deuteronomy 3 · Joshua 11 · 2 Samuel 21", regions: [{ lat: 32.75, lon: 36.35, t: "BASHAN" }, { lat: 31.95, lon: 34.4, t: "Philistia" }],
     pins: [{ lat: 32.62, lon: 36.1, name: "Og, king of Bashan", sub: "Deuteronomy 3:11", step: -1 }, { lat: 31.53, lon: 35.1, name: "Hebron · the Anakim", sub: "Numbers 13 · Joshua 11", step: 0 }, { lat: 31.7, lon: 34.85, name: "Gath · Goliath", sub: "2 Samuel 21 · 1 Chronicles 20", step: 1 }] },
 };
@@ -191,7 +191,7 @@ export const MapView: React.FC<{ s: Shot2 }> = ({ s }) => {
               return (
                 <g key={p.name} opacity={o}>
                   {p.big ? <path d={`M${x - 46},${y + 26} L${x},${y - 40} L${x + 46},${y + 26} Z`} fill="#6B6F78" stroke={D.ivory} strokeWidth={3} /> : <circle cx={x} cy={y} r={13} fill={D.burgundy} stroke={D.ivory} strokeWidth={4} />}
-                  <text x={x + (p.big ? 60 : 26)} y={y + 4} fill={D.ink} fontFamily={SERIF} fontWeight={600} fontSize={p.big ? 52 : 42}>{p.name}</text>
+                  <text x={p.left ? x - (p.big ? 60 : 26) : x + (p.big ? 60 : 26)} y={y + 4} textAnchor={p.left ? "end" : "start"} fill={D.ink} fontFamily={SERIF} fontWeight={600} fontSize={p.big ? 52 : 42}>{p.name}</text>
                   {p.sub ? <text x={x + (p.big ? 60 : 26)} y={y + 44} fill={D.burgundy} fontFamily={SANS} fontWeight={600} fontSize={26}>{p.sub}</text> : null}
                 </g>);
             })}
