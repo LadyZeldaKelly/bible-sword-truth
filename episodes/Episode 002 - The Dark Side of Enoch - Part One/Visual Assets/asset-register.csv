@@ -1,0 +1,75 @@
+code,file,section,type,credits,uses,qa_notes
+HP1,public/ep002/popup/,Opening (pop-up),AI illustration (new),190,1,OK
+HP2,public/ep002/popup/,Opening (pop-up),AI illustration (new),190,1,OK
+HP3,public/ep002/popup/,Opening (pop-up),AI illustration (new),190,1,OK
+HP4,public/ep002/popup/,Opening (pop-up),AI illustration (new),190,1,OK
+HP5,public/ep002/popup/,Opening (pop-up),AI illustration (new),190,1,OK
+A01,public/ep002/img/A01-sons-of-god-above.png,Opening,AI illustration (new),190,1,OK
+A03,public/ep002/img/A03-valley-dusk.png,Ch1,AI illustration (new),190,1,OK
+A04,public/ep002/img/A04-jabal-tents.png,Ch1,AI illustration (new),190,1,OK
+A05,public/ep002/img/A05-jubal-music.png,Ch1,AI illustration (new),190,1,OK
+A07,public/ep002/img/A07-cain-city-built.png,Ch1,AI illustration (new),190,1,OK
+A08,public/ep002/img/A08-after-abel.png,Ch1,AI illustration (new),190,1,OK
+A09,public/ep002/img/A09-city-generations.png,Ch1,AI illustration (new),190,1,"heraldic banner, medieval-looking skyline: crop the banner out, keep the hold short"
+A10,public/ep002/img/A10-enoch-ridge.png,Ch2,AI illustration (new),433,1,OK
+A11,public/ep002/img/A11-empty-ridge.png,Ch2,AI illustration (new),190,1,OK
+A12,public/ep002/img/A12-elijah-whirlwind.png,Ch2,AI illustration (new),190,1,OK
+A13,public/ep002/img/A13-qumran-cave-night.png,Ch2,AI illustration (new),190,1,OK
+A14,public/ep002/img/A14-aramaic-fragments.png,Ch2,AI illustration (new),190,1,OK
+A15,public/ep002/img/A15-daughters-of-men.png,Ch3,AI illustration (new),190,1,OK
+A16,public/ep002/img/A16-heavenly-court.png,Ch3,AI illustration (new),190,1,OK
+A17,public/ep002/img/A17-morning-stars.png,Ch3,AI illustration (new),190,1,orange lava-like rivers: reads as the primordial earth; acceptable
+A18,public/ep002/img/A18-watchers-look-down.png,Ch3,AI illustration (new),433,1,OK
+A19,public/ep002/img/A19-nebuchadnezzar-balcony.png,Ch3,AI illustration (new),190,1,Babylonian king on balcony; the light of the holy watcher is added in code
+A20,public/ep002/img/A20-hermon-by-day.png,Ch4,AI illustration (new),190,1,OK
+A21,public/ep002/img/A21-two-hundred-arrive.png,Ch4,AI illustration (new),190,1,OK
+A22,public/ep002/img/A22-semjaza-addresses.png,Ch4,AI illustration (new),433,1,OK
+A23,public/ep002/img/A23-the-oath.png,Ch4,AI illustration (new),433,1,OK
+A24,public/ep002/img/A24-empty-summit-dawn.png,Ch4,AI illustration (new),190,1,OK
+A25,public/ep002/img/A25-azazel-forge.png,Ch5,AI illustration (new),433,1,OK
+A26,public/ep002/img/A26-armoury.png,Ch5,AI illustration (new),190,1,OK
+A27,public/ep002/img/A27-ornaments.png,Ch5,AI illustration (new),190,1,OK
+A28,public/ep002/img/A28-roots-enchantments.png,Ch5,AI illustration (new),190,1,OK
+A29,public/ep002/img/A29-star-platform.png,Ch5,AI illustration (new),190,1,European-looking castle centre-right: crop to the armillary sphere and the pointing figure (left 55%)
+A30,public/ep002/img/A30-honourable-craft.png,Ch5,AI illustration (new),190,1,menorah and tabernacle-style craft: matches 'craftsmanship … pleasing to God'
+A31,public/ep002/img/A31-mesopotamian-sages-relief.png,Ch5,AI illustration (new),190,1,OK
+A32,public/ep002/img/A32-giants-emerge.png,Ch6,AI illustration (new),190,1,OK
+A33,public/ep002/img/A33-emptied-granaries.png,Ch6,AI illustration (new),190,1,OK
+A34,public/ep002/img/A34-scorched-farmland.png,Ch6,AI illustration (new),190,1,OK
+A35,public/ep002/img/A35-renown-stele.png,Ch6,AI illustration (new),190,1,OK
+A36,public/ep002/img/A36-uruk-gilgamesh.png,Ch6,AI illustration (new),190,1,"gate resembles Babylon's Ishtar Gate: label only 'Mesopotamian literature: Gilgamesh', no city name"
+A37,public/ep002/img/A37-book-of-giants-fragment.png,Ch6,AI illustration (new),190,1,"museum-style case: label 'illustration', never presented as a photograph"
+A38,public/ep002/img/A38-night-market.png,Ch7,AI illustration (new),190,1,OK
+A39,public/ep002/img/A39-window-thoughts.png,Ch7,AI illustration (new),190,1,fleur-de-lis banner at left: crop to the window and city (right 70%)
+A40,public/ep002/img/A40-violence-distant.png,Ch7,AI illustration (new),190,1,"medieval-European-style castles and banners: darken, short hold, crop the left banner"
+A41,public/ep002/img/A41-smith-choice.png,Ch7,AI illustration (new),190,1,OK
+A42,public/ep002/img/A42-hilltop-cry.png,Ch7,AI illustration (new),190,1,OK
+A43,public/ep002/img/A43-four-look-down.png,Ch8,AI illustration (new),433,1,"four messengers, no wings or halos: on-model with CS5"
+A44,public/ep002/img/A44-blood-crieth-field.png,Ch8,AI illustration (new),190,1,OK
+A45,public/ep002/img/A45-egypt-bricks.png,Ch8,AI illustration (new),190,1,OK
+A46,public/ep002/img/A46-cry-to-gates.png,Ch8,AI illustration (new),190,1,OK
+A47,public/ep002/img/A47-raphael-binds-azazel.png,Ch9,AI illustration (new),675,1,two references (675 credits)
+A48,public/ep002/img/A48-dudael.png,Ch9,AI illustration (new),190,1,OK
+A49,public/ep002/img/A49-giants-clash-distant.png,Ch9,AI illustration (new),190,1,OK
+A50,public/ep002/img/A50-michael-binds-semjaza.png,Ch9,AI illustration (new),190,1,Michael drawn bearded (off-model and could read as a Christ figure): crop to the chained Watchers (right 75%)
+A51,public/ep002/img/A51-uriel-warns-noah.png,Ch9,AI illustration (new),675,1,two references (675 credits)
+A52,public/ep002/img/A52-abandoned-habitation.png,Ch10,AI illustration (new),190,1,OK
+A53,public/ep002/img/A53-tartarus-section.png,Ch10,AI illustration (new),190,1,OK
+A54,public/ep002/img/A54-noah-preaches.png,Ch10,AI illustration (new),433,1,OK
+A55,public/ep002/img/A55-watchers-appeal-enoch.png,Ch11,AI illustration (new),433,1,OK
+A56,public/ep002/img/A56-enoch-writes.png,Ch11,AI illustration (new),433,1,OK
+A57,public/ep002/img/A57-enoch-ascends-stair.png,Ch11,AI illustration (new),190,1,OK
+A58,public/ep002/img/A58-petition-refused.png,Ch11,AI illustration (new),190,1,OK
+A59,public/ep002/img/A59-noah-prays-roof.png,Ch12,AI illustration (new),190,1,OK
+A60,public/ep002/img/A60-noah-instructions.png,Ch12,AI illustration (new),433,1,OK
+A61,public/ep002/img/A61-building-ark.png,Ch12,AI illustration (new),433,1,OK
+A62,public/ep002/img/A62-storm-over-ark.png,Ch12,AI illustration (new),190,1,OK
+A63,public/ep002/img/A63-ark-at-rest.png,Ch13,AI illustration (new),190,1,OK
+A64,public/ep002/img/A64-spies-canaan.png,Ch13,AI illustration (new),190,1,OK
+A65,public/ep002/img/A65-og-bedstead.png,Ch13,AI illustration (new),190,1,OK
+A66,public/ep002/img/A66-gath-gate.png,Ch13,AI illustration (new),190,1,OK
+A67,public/ep002/img/A67-world-renewed.png,Closing,AI illustration (new),190,1,OK
+A68,public/ep002/img/A68-later-civilisations.png,Closing,AI illustration (new),190,1,OK
+A02,public/ep002/img/A02-hermon-night.png,Opening,AI illustration (round-1 style frame),190,1,OK (approved style frame)
+A06,public/ep002/img/A06-tubalcain-forge.png,Ch1,AI illustration (round-1 style frame),190,1,Greek-style helmet on the wall: frame it out
+CS1-CS5,public/ep002/sheets/,reference only,character sheets,950+570 redo,0,reference sheets — not shown on screen

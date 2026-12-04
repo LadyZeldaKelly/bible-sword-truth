@@ -1,0 +1,118 @@
+{
+ "lead": 4.0,
+ "sections": [
+  {
+   "n": 0,
+   "file": "00-opening.mp3",
+   "title": "OPENING — THE REBELLION",
+   "start": 4.0,
+   "dur": 79.92
+  },
+  {
+   "n": 1,
+   "file": "01-ch1.mp3",
+   "title": "CHAPTER ONE — THE WORLD BEFORE THE FLOOD",
+   "start": 85.32,
+   "dur": 116.32
+  },
+  {
+   "n": 2,
+   "file": "02-ch2.mp3",
+   "title": "CHAPTER TWO — THE MAN WHO WALKED WITH GOD",
+   "start": 203.04,
+   "dur": 119.84
+  },
+  {
+   "n": 3,
+   "file": "03-ch3.mp3",
+   "title": "CHAPTER THREE — WHO WERE THE SONS OF GOD?",
+   "start": 324.28,
+   "dur": 149.2
+  },
+  {
+   "n": 4,
+   "file": "04-ch4.mp3",
+   "title": "CHAPTER FOUR — THE OATH UPON MOUNT HERMON",
+   "start": 474.88,
+   "dur": 108.8
+  },
+  {
+   "n": 5,
+   "file": "05-ch5.mp3",
+   "title": "CHAPTER FIVE — THE FORBIDDEN KNOWLEDGE",
+   "start": 585.08,
+   "dur": 136.16
+  },
+  {
+   "n": 6,
+   "file": "06-ch6.mp3",
+   "title": "CHAPTER SIX — THE BIRTH OF THE GIANTS",
+   "start": 722.64,
+   "dur": 138.72
+  },
+  {
+   "n": 7,
+   "file": "07-note.mp3",
+   "title": "A NOTE FROM LADY ZELDA",
+   "start": 862.76,
+   "dur": 25.76
+  },
+  {
+   "n": 8,
+   "file": "08-ch7.mp3",
+   "title": "CHAPTER SEVEN — WHEN THE EARTH BECAME CORRUPT",
+   "start": 889.92,
+   "dur": 119.36
+  },
+  {
+   "n": 9,
+   "file": "09-ch8.mp3",
+   "title": "CHAPTER EIGHT — THE CRY THAT REACHED HEAVEN",
+   "start": 1010.68,
+   "dur": 94.56
+  },
+  {
+   "n": 10,
+   "file": "10-ch9.mp3",
+   "title": "CHAPTER NINE — THE INTERVENTION OF THE ARCHANGELS",
+   "start": 1106.64,
+   "dur": 119.76
+  },
+  {
+   "n": 11,
+   "file": "11-ch10.mp3",
+   "title": "CHAPTER TEN — THE ANGELS WHO LEFT THEIR HABITATION",
+   "start": 1227.8,
+   "dur": 149.36
+  },
+  {
+   "n": 12,
+   "file": "12-ch11.mp3",
+   "title": "CHAPTER ELEVEN — THE PETITION OF THE WATCHERS",
+   "start": 1378.56,
+   "dur": 95.12
+  },
+  {
+   "n": 13,
+   "file": "13-ch12.mp3",
+   "title": "CHAPTER TWELVE — THE MAN WHO FOUND GRACE",
+   "start": 1475.08,
+   "dur": 102.96
+  },
+  {
+   "n": 14,
+   "file": "14-ch13.mp3",
+   "title": "CHAPTER THIRTEEN — AND ALSO AFTER THAT",
+   "start": 1579.44,
+   "dur": 112.08
+  },
+  {
+   "n": 15,
+   "file": "15-closing.mp3",
+   "title": "CLOSING — THE MYSTERY CONTINUES",
+   "start": 1692.92,
+   "dur": 116.16
+  }
+ ],
+ "total": 1811.08
+}
