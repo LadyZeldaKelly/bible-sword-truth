@@ -13,3 +13,4 @@ A06-tubalcain    node rc0wmA2soMfl6RGG6gQF session w2aQBhZwTPMdOc3mraKz 190
 CS3-watchers-v2   node HiBm8yGBmx3BYfyTGgXP session EAqhZtCuZign4ULI3BcN 190
 CS4-azazel-v2     node gwZmY7xUiGY4wqO1vRV4 session DVUH9bOgEb2vPhrH8xRA 190
 CS5-messengers-v2 node KPs6fa8Nqya1XhZpzGlO session jvnYhmZnGc5DTt2qonR7 190
+# round 2 spent: 3 x 190 = 570 (running Ep002 total 1,900 of 50,000)
