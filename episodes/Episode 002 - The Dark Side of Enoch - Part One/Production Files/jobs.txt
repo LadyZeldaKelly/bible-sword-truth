@@ -14,3 +14,5 @@ CS3-watchers-v2   node HiBm8yGBmx3BYfyTGgXP session EAqhZtCuZign4ULI3BcN 190
 CS4-azazel-v2     node gwZmY7xUiGY4wqO1vRV4 session DVUH9bOgEb2vPhrH8xRA 190
 CS5-messengers-v2 node KPs6fa8Nqya1XhZpzGlO session jvnYhmZnGc5DTt2qonR7 190
 # round 2 spent: 3 x 190 = 570 (running Ep002 total 1,900 of 50,000)
+# narration sample (eleven_v4, voice rgKV3eVRorUoocUYMdpB, 1 take): Ch4 + Ch9 + Jude 6 + Tartaroō line
+sample node aA1DC64KSS1Wd1oLW57Q session TpCj9Xiw3VsfHQq9B6CT 789 (running Ep002 total 2,689 of 50,000)
