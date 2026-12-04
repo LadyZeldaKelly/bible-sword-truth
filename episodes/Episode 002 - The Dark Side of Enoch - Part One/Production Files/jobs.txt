@@ -1,0 +1,10 @@
+# Episode 002 ElevenLabs jobs — flow qpXsUnENcIXBKyy8VAWU "BST Ep002 — The Dark Side of Enoch, Part One" (second account)
+# approved allowance 50,000 (user, 4 Dec 2026); estimate ≈49,300
+# round 1: character sheets + 2 dark style frames (gpt-image-2.5-sunburst, 190 each)
+CS1-enoch        node zvEnwbIg8juuY803eAwr session r7QFgPQphSKS572dBUYs 190
+CS2-noah         node 9e31DfRwBgC03XzOYZ8z session s04QWD7kCKlsaQIoaJYy 190
+CS3-watchers     node TwbO0Aw8cHYBMue20qNh session S61mvUPGGBACJIR66Dxr 190
+CS4-azazel       node Mb0JYikFnGb3xlpoXqHJ session HFdqRBrTEZiQCZmpXQwy 190
+CS5-messengers   node OAfoJdMrdNfrd20A7APA session P4Rr5Yh2vmsWUzO4w6f8 190
+A02-hermon-night node NIVOUMftG50xr46BVqra session OXPo6cmqZ5EH3zxwDhCL 190
+A06-tubalcain    node rc0wmA2soMfl6RGG6gQF session w2aQBhZwTPMdOc3mraKz 190
