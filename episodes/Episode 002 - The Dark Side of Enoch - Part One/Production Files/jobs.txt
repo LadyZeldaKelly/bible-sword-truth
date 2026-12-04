@@ -34,3 +34,15 @@ sample node aA1DC64KSS1Wd1oLW57Q session TpCj9Xiw3VsfHQq9B6CT 789 (running Ep002
 14-ch13      node 7ffBXU5Sq40hlsCd0Rir session 0ITLUn8N8y3XW2rVeNYq 1835
 15-closing   node wvuKA2NtNWVPGKoHsleq session y8Sd9BNP3mz1RvDPeDhl 1850
 # narration total 28,837 → running Ep002 total 31,526 of 50,000
+# sound (eleven_text_to_sound_v2, 1 take each) total 590 — 4 Dec 2026
+amb-hermon-wind 10s loop node N8gue6iMBq8St9o1oV23 gen Z5FGjpquLrdDLmmmM3Br 100
+amb-rain-storm 10s loop node ObXzjIDwSvtgiivYnVzX gen IRis4Ek6zMpL8RKtjh1s 100
+amb-forge-fire 10s loop node 4ipFT1OSt5sF90UnWL45 gen xR5l89UXapkWe9GWNY5g 100
+sfx-thunder-distant 6s node IOCx1SrhFiax4nqSH46G gen sYAA1aihFPG8vmjlG1er 60
+sfx-thunder-clap 6s node eMaUFxLF1m4QbFTPcESy gen woDoWsj74NmhvDVBAexi 60
+sfx-anvil 4s node B3r64RTkHXuHrSDRfI5D gen XDkujdmBVg9MuwNr3Dsl 40
+sfx-chains 3s node RO7IHyaqOZ7QrRGsWreW gen Ws5KqLt72AMMJD0iusrJ 30
+sfx-stone-seal 3s node JeXj1xgN6RjZwwBsE9Bp gen hmz9f4BolYPD5bGcbuSW 30
+sfx-ark-building 5s node BIj9y5bIfrStX8wOzQ2e gen WnUnBxiBeLT1gpsF2yoc 50
+sfx-scroll-roll 2s node TbdI3ooQe3Fd2kCIgT00 gen S7buSC6ohJcInzNn73KY 20
+# Ep002 running total ≈ 49,249 of 50,000 — no further credits planned
