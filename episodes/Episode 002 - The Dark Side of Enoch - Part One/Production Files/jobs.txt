@@ -16,3 +16,21 @@ CS5-messengers-v2 node KPs6fa8Nqya1XhZpzGlO session jvnYhmZnGc5DTt2qonR7 190
 # round 2 spent: 3 x 190 = 570 (running Ep002 total 1,900 of 50,000)
 # narration sample (eleven_v4, voice rgKV3eVRorUoocUYMdpB, 1 take): Ch4 + Ch9 + Jude 6 + Tartaroō line
 sample node aA1DC64KSS1Wd1oLW57Q session TpCj9Xiw3VsfHQq9B6CT 789 (running Ep002 total 2,689 of 50,000)
+# full narration (approved 4 Dec), eleven_v4, voice rgKV3eVRorUoocUYMdpB, 1 take each
+00-opening   node nmczNYRTiboK06LAWGnZ session fJk0dRYVp3pu4NVsNPIn 1279
+01-ch1       node vdCS5WBtsrvmGnWdaQzG session b4cWceAeiky4IdxmWctz 1831
+02-ch2       node yE30NSuyFadHXfISzo7I session Efx4NcoaxIw6w6FcQ9Ap 1904
+03-ch3       node XzVz0gIWsXJwYIvoOw9n session 7nhiKmYBl6oeTwEXVjHG 2391
+04-ch4       node UdIbCVYcIhURvFuHRFd0 session C0fG2OXxuzZaBXKcZ6a5 1825
+05-ch5       node ZzGBvFcJlgLfrXLQarWU session PlYTCi0TpNOwd4mHcrZr 2216
+06-ch6       node VdGHxHQMZG68xUtZFqHH session ceoPmDzJ5JBboU2dVjj5 2271
+07-note      node jwdsJEDwo0B28myeDu4V session IlFKNlSVV419tPt1rswh 441 ([warmly] tag, not spoken)
+08-ch7       node CnbXEruOQsdxfkir76Jd session wYwKSFGolnBjr7aJ3Pyx 1949
+09-ch8       node XAFGre3OWwT4hSakUG33 session gUPyXoSn3xkIxTDzyRQG 1475
+10-ch9       node ZY3YcsnXYu95ryTLjY9o session XKA8USdUcerwBaePGfu7 1963
+11-ch10      node DOB0pJN4VXVKuEhtj0Wu session uxI2vFQWB4hJXSeEohxr 2419
+12-ch11      node 9wbdeTOGkSvT5ozz0Qeo session ARjtpJWR8MVgZYRK7WMu 1605
+13-ch12      node vdM8gN62nVT7mghIC1Cn session V2T7RAjSMc6qmBJsQfzX 1583
+14-ch13      node 7ffBXU5Sq40hlsCd0Rir session 0ITLUn8N8y3XW2rVeNYq 1835
+15-closing   node wvuKA2NtNWVPGKoHsleq session y8Sd9BNP3mz1RvDPeDhl 1850
+# narration total 28,837 → running Ep002 total 31,526 of 50,000
