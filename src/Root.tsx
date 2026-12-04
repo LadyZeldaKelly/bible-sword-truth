@@ -3,6 +3,8 @@ import { EnochThumb, EnochThumbB, EnochThumbC } from "./Thumb";
 import { SignatureOpening, SIG_FPS, SIG_FRAMES } from "./Signature";
 import { Enoch, ENOCH_FPS, ENOCH_FRAMES } from "./Enoch";
 import plan from "./enoch-shots.json";
+import { DarkEnoch, EP2_FPS, EP2_FRAMES } from "./DarkEnoch";
+import { DarkPreview, PREVIEW_FRAMES as EP2_PREVIEW_FRAMES } from "./DarkPreview";
 
 // preview = signature opening + Chapter One (ends where Chapter Two begins)
 const PREVIEW_FRAMES = Math.round((plan as { shots: { ch: number; start: number }[] }).shots.find((s) => s.ch === 2)!.start * ENOCH_FPS) + ENOCH_FPS;
@@ -15,6 +17,8 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Enoch-Thumb" component={EnochThumb} width={1280} height={720} />
       <Still id="Enoch-Thumb-B" component={EnochThumbB} width={1280} height={720} />
       <Still id="Enoch-Thumb-C" component={EnochThumbC} width={1280} height={720} />
+      <Composition id="DarkEnoch" component={DarkEnoch} durationInFrames={EP2_FRAMES} fps={EP2_FPS} width={1920} height={1080} />
+      <Composition id="DarkEnoch-Preview" component={DarkPreview} durationInFrames={EP2_PREVIEW_FRAMES} fps={EP2_FPS} width={1920} height={1080} />
       <Composition id="Signature-Opening" component={SignatureOpening} durationInFrames={SIG_FRAMES} fps={SIG_FPS} width={1920} height={1080} />
       <Composition id="Signature-Closing" component={SignatureOpening} durationInFrames={SIG_FRAMES} fps={SIG_FPS} width={1920} height={1080}
         defaultProps={{ reverse: true }} />

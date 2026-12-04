@@ -1,0 +1,2423 @@
+{
+ "fps": 24,
+ "opening": 14.0,
+ "total": 1824.88,
+ "voiceEnd": 1811.08,
+ "shots": [
+  {
+   "i": 0,
+   "kind": "img",
+   "ch": 0,
+   "start": 14.0,
+   "src": "../popup/HP5-hermon-landscape",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "end": 20.797
+  },
+  {
+   "i": 1,
+   "kind": "img",
+   "ch": 0,
+   "start": 20.797,
+   "src": "A01-sons-of-god-above",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "tag": "Genesis 6",
+   "tagKind": "scripture",
+   "end": 37.458
+  },
+  {
+   "i": 2,
+   "kind": "img",
+   "ch": 0,
+   "start": 37.458,
+   "src": "A02-hermon-night",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "end": 45.862
+  },
+  {
+   "i": 3,
+   "kind": "library",
+   "ch": 0,
+   "start": 45.862,
+   "zoom": [
+    1.15,
+    1.32
+   ],
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "end": 52.286
+  },
+  {
+   "i": 4,
+   "kind": "words",
+   "ch": 0,
+   "start": 52.286,
+   "bg": "../popup/HP5-hermon-landscape",
+   "words": [
+    "A mountain.",
+    "An oath.",
+    "Forbidden knowledge.",
+    "A rebellion."
+   ],
+   "reveal": [
+    0.0,
+    1.78,
+    2.76,
+    4.21
+   ],
+   "end": 61.624
+  },
+  {
+   "i": 5,
+   "kind": "presenter",
+   "ch": 0,
+   "start": 61.624,
+   "side": "right",
+   "end": 81.276
+  },
+  {
+   "i": 6,
+   "kind": "title",
+   "ch": 0,
+   "start": 81.276,
+   "bg": "A02-hermon-night",
+   "end": 85.405
+  },
+  {
+   "i": 7,
+   "kind": "img",
+   "ch": 1,
+   "start": 85.405,
+   "src": "A03-valley-dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    0.35,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter One",
+   "chapterTitle": "The World Before the Flood",
+   "end": 103.673
+  },
+  {
+   "i": 8,
+   "kind": "tree",
+   "ch": 1,
+   "start": 103.673,
+   "line": "cain",
+   "reveal": [
+    0.0,
+    4.06,
+    13.71
+   ],
+   "end": 117.383
+  },
+  {
+   "i": 9,
+   "kind": "kjv",
+   "ch": 1,
+   "start": 117.383,
+   "ref": "Genesis 4:20–22",
+   "verses": [
+    [
+     "20",
+     "And Adah bare Jabal: he was the father of such as dwell in tents, and [of such as have] cattle."
+    ],
+    [
+     "21",
+     "And his brother's name [was] Jubal: he was the father of all such as handle the harp and organ."
+    ],
+    [
+     "22",
+     "And Zillah, she also bare Tubal-cain, an instructer of every artificer in brass and iron: and the sister of Tubal-cain [was] Naamah."
+    ]
+   ],
+   "bg": "A04-jabal-tents",
+   "end": 143.653
+  },
+  {
+   "i": 10,
+   "kind": "img",
+   "ch": 1,
+   "start": 143.653,
+   "src": "A04-jabal-tents",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "end": 148.137
+  },
+  {
+   "i": 11,
+   "kind": "img",
+   "ch": 1,
+   "start": 148.137,
+   "src": "A05-jubal-music",
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 150.439
+  },
+  {
+   "i": 12,
+   "kind": "img",
+   "ch": 1,
+   "start": 150.439,
+   "src": "A06-tubalcain-forge",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.85,
+    0.35
+   ],
+   "end": 155.283
+  },
+  {
+   "i": 13,
+   "kind": "img",
+   "ch": 1,
+   "start": 155.283,
+   "src": "A07-cain-city-built",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Genesis 4:17",
+   "tagKind": "scripture",
+   "end": 166.933
+  },
+  {
+   "i": 14,
+   "kind": "img",
+   "ch": 1,
+   "start": 166.933,
+   "src": "A08-after-abel",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "end": 175.55
+  },
+  {
+   "i": 15,
+   "kind": "img",
+   "ch": 1,
+   "start": 175.55,
+   "src": "A09-city-generations",
+   "zoom": [
+    1.25,
+    1.3
+   ],
+   "pan": [
+    0.75,
+    0.95
+   ],
+   "focus": [
+    0.9,
+    0.5
+   ],
+   "end": 192.696
+  },
+  {
+   "i": 16,
+   "kind": "library",
+   "ch": 1,
+   "start": 192.696,
+   "zoom": [
+    1.3,
+    1.42
+   ],
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "end": 203.179
+  },
+  {
+   "i": 17,
+   "kind": "img",
+   "ch": 2,
+   "start": 203.179,
+   "src": "A10-enoch-ridge",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "chapter": "Chapter Two",
+   "chapterTitle": "The Man Who Walked With God",
+   "end": 206.279
+  },
+  {
+   "i": 18,
+   "kind": "tree",
+   "ch": 2,
+   "start": 206.279,
+   "line": "seth",
+   "reveal": [
+    0.0,
+    5.12,
+    10.96
+   ],
+   "end": 227.06
+  },
+  {
+   "i": 19,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 227.06,
+   "ref": "Genesis 5:23–24",
+   "verses": [
+    [
+     "23",
+     "And all the days of Enoch were three hundred sixty and five years:"
+    ],
+    [
+     "24",
+     "And Enoch walked with God: and he [was] not; for God took him."
+    ]
+   ],
+   "bg": "A10-enoch-ridge",
+   "end": 240.227
+  },
+  {
+   "i": 20,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 240.227,
+   "ref": "Hebrews 11:5",
+   "verses": [
+    [
+     "5",
+     "By faith Enoch was translated that he should not see death; and was not found, because God had translated him: for before his translation he had this testimony, that he pleased God."
+    ]
+   ],
+   "bg": "A11-empty-ridge",
+   "end": 258.509
+  },
+  {
+   "i": 21,
+   "kind": "img",
+   "ch": 2,
+   "start": 258.509,
+   "src": "A11-empty-ridge",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "end": 263.452
+  },
+  {
+   "i": 22,
+   "kind": "img",
+   "ch": 2,
+   "start": 263.452,
+   "src": "A12-elijah-whirlwind",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "2 Kings 2",
+   "tagKind": "scripture",
+   "end": 277.58
+  },
+  {
+   "i": 23,
+   "kind": "img",
+   "ch": 2,
+   "start": 277.58,
+   "src": "A13-qumran-cave-night",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 291.569
+  },
+  {
+   "i": 24,
+   "kind": "img",
+   "ch": 2,
+   "start": 291.569,
+   "src": "A14-aramaic-fragments",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Illustration · Aramaic fragments of 1 Enoch, Qumran",
+   "tagKind": "enoch",
+   "end": 309.82
+  },
+  {
+   "i": 25,
+   "kind": "card",
+   "ch": 2,
+   "start": 309.82,
+   "look": "section",
+   "label": "ANCIENT WRITING · NOT IN MOST BIBLES",
+   "title": "1 Enoch",
+   "lines": [
+    "The Book of the Watchers",
+    "chapters 1–36"
+   ],
+   "bg": "A14-aramaic-fragments",
+   "end": 324.411
+  },
+  {
+   "i": 26,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 324.411,
+   "ref": "Genesis 6:1–2",
+   "verses": [
+    [
+     "1",
+     "And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,"
+    ],
+    [
+     "2",
+     "That the sons of God saw the daughters of men that they [were] fair; and they took them wives of all which they chose."
+    ]
+   ],
+   "bg": "A15-daughters-of-men",
+   "chapter": "Chapter Three",
+   "chapterTitle": "Who Were the Sons of God?",
+   "end": 341.74
+  },
+  {
+   "i": 27,
+   "kind": "note",
+   "ch": 3,
+   "start": 341.74,
+   "side": "left",
+   "word": "בְּנֵי הָאֱלֹהִים",
+   "translit": "bene ha-Elohim",
+   "meaning": "“sons of God”",
+   "lines": [
+    "Genesis 6:2 · Job 1:6 · Job 2:1 · Job 38:7"
+   ],
+   "end": 355.294
+  },
+  {
+   "i": 28,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 355.294,
+   "ref": "Job 1:6",
+   "verses": [
+    [
+     "6",
+     "Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them."
+    ]
+   ],
+   "bg": "A16-heavenly-court",
+   "end": 365.793
+  },
+  {
+   "i": 29,
+   "kind": "img",
+   "ch": 3,
+   "start": 365.793,
+   "src": "A16-heavenly-court",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "tag": "Job 2:1",
+   "tagKind": "scripture",
+   "end": 369.568
+  },
+  {
+   "i": 30,
+   "kind": "img",
+   "ch": 3,
+   "start": 369.568,
+   "src": "A17-morning-stars",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "end": 376.373
+  },
+  {
+   "i": 31,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 376.373,
+   "ref": "Job 38:7",
+   "verses": [
+    [
+     "7",
+     "When the morning stars sang together, and all the sons of God shouted for joy?"
+    ]
+   ],
+   "bg": "A17-morning-stars",
+   "end": 386.759
+  },
+  {
+   "i": 32,
+   "kind": "card",
+   "ch": 3,
+   "start": 386.759,
+   "look": "interp",
+   "label": "INTERPRETATIONS · NOT SETTLED BY THE TEXT",
+   "title": "Who were the “sons of God”?",
+   "items": [
+    [
+     "Heavenly beings",
+     0.0
+    ],
+    [
+     "Descendants of Seth",
+     12.47
+    ],
+    [
+     "Powerful rulers or nobles",
+     15.91
+    ]
+   ],
+   "bg": "A16-heavenly-court",
+   "end": 412.798
+  },
+  {
+   "i": 33,
+   "kind": "img",
+   "ch": 3,
+   "start": 412.798,
+   "src": "A18-watchers-look-down",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "tag": "1 Enoch 6",
+   "tagKind": "enoch",
+   "end": 428.51
+  },
+  {
+   "i": 34,
+   "kind": "img",
+   "ch": 3,
+   "start": 428.51,
+   "src": "A19-nebuchadnezzar-balcony",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "end": 436.477
+  },
+  {
+   "i": 35,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 436.477,
+   "ref": "Daniel 4:13",
+   "verses": [
+    [
+     "13",
+     "I saw in the visions of my head upon my bed, and, behold, a watcher and an holy one came down from heaven;"
+    ]
+   ],
+   "bg": "A19-nebuchadnezzar-balcony",
+   "strongs": [
+    "עִיר",
+    "ʿîr",
+    "H5894 (Aramaic)",
+    "a watcher; wakeful, vigilant"
+   ],
+   "end": 449.593
+  },
+  {
+   "i": 36,
+   "kind": "card",
+   "ch": 3,
+   "start": 449.593,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Daniel 4:13",
+     "label": "SCRIPTURE",
+     "lines": [
+      "“a watcher and an holy one”"
+     ],
+     "at": 15.81
+    },
+    {
+     "head": "1 Enoch 6–16",
+     "label": "ANCIENT WRITING",
+     "lines": [
+      "Watchers who rebelled"
+     ],
+     "at": 19.05
+    }
+   ],
+   "bg": "A19-nebuchadnezzar-balcony",
+   "end": 474.983
+  },
+  {
+   "i": 37,
+   "kind": "img",
+   "ch": 4,
+   "start": 474.983,
+   "src": "A21-two-hundred-arrive",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "tag": "1 Enoch 6",
+   "tagKind": "enoch",
+   "chapter": "Chapter Four",
+   "chapterTitle": "The Oath upon Mount Hermon",
+   "end": 481.886
+  },
+  {
+   "i": 38,
+   "kind": "map",
+   "ch": 4,
+   "start": 481.886,
+   "m": "hermon",
+   "reveal": [
+    2.62,
+    5.72,
+    13.19
+   ],
+   "end": 495.074
+  },
+  {
+   "i": 39,
+   "kind": "img",
+   "ch": 4,
+   "start": 495.074,
+   "src": "A20-hermon-by-day",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "Deuteronomy 3:8–9 · Psalm 133:3",
+   "tagKind": "scripture",
+   "end": 503.639
+  },
+  {
+   "i": 40,
+   "kind": "img",
+   "ch": 4,
+   "start": 503.639,
+   "src": "A15-daughters-of-men",
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 508.681
+  },
+  {
+   "i": 41,
+   "kind": "img",
+   "ch": 4,
+   "start": 508.681,
+   "src": "A22-semjaza-addresses",
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "focus": [
+    0.25,
+    0.35
+   ],
+   "tag": "1 Enoch 6:3",
+   "tagKind": "enoch",
+   "end": 524.972
+  },
+  {
+   "i": 42,
+   "kind": "img",
+   "ch": 4,
+   "start": 524.972,
+   "src": "A23-the-oath",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "tag": "1 Enoch 6:4–5",
+   "tagKind": "enoch",
+   "end": 536.338
+  },
+  {
+   "i": 43,
+   "kind": "card",
+   "ch": 4,
+   "start": 536.338,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 6:6",
+   "lines": [
+    "“… and they called it Mount Hermon, because they had sworn and bound themselves by mutual imprecations upon it.”"
+   ],
+   "bg": "A20-hermon-by-day",
+   "end": 548.166
+  },
+  {
+   "i": 44,
+   "kind": "img",
+   "ch": 4,
+   "start": 548.166,
+   "src": "A24-empty-summit-dawn",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "end": 563.457
+  },
+  {
+   "i": 45,
+   "kind": "card",
+   "ch": 4,
+   "start": 563.457,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "A mistake",
+     "label": "",
+     "lines": [
+      "through ignorance"
+     ],
+     "at": 2.78
+    },
+    {
+     "head": "A deliberate choice",
+     "label": "",
+     "lines": [
+      "while understanding",
+      "that it is forbidden"
+     ],
+     "at": 6.14
+    }
+   ],
+   "bg": "A24-empty-summit-dawn",
+   "end": 585.207
+  },
+  {
+   "i": 46,
+   "kind": "img",
+   "ch": 5,
+   "start": 585.207,
+   "src": "A25-azazel-forge",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "tag": "1 Enoch 8",
+   "tagKind": "enoch",
+   "chapter": "Chapter Five",
+   "chapterTitle": "The Forbidden Knowledge",
+   "end": 597.294
+  },
+  {
+   "i": 47,
+   "kind": "img",
+   "ch": 5,
+   "start": 597.294,
+   "src": "A26-armoury",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "1 Enoch 8:1",
+   "tagKind": "enoch",
+   "end": 603.675
+  },
+  {
+   "i": 48,
+   "kind": "img",
+   "ch": 5,
+   "start": 603.675,
+   "src": "A27-ornaments",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "end": 609.916
+  },
+  {
+   "i": 49,
+   "kind": "img",
+   "ch": 5,
+   "start": 609.916,
+   "src": "A28-roots-enchantments",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "tag": "1 Enoch 8:3",
+   "tagKind": "enoch",
+   "end": 614.557
+  },
+  {
+   "i": 50,
+   "kind": "img",
+   "ch": 5,
+   "start": 614.557,
+   "src": "A29-star-platform",
+   "zoom": [
+    1.7,
+    1.78
+   ],
+   "focus": [
+    0.0,
+    0.5
+   ],
+   "end": 629.248
+  },
+  {
+   "i": 51,
+   "kind": "img",
+   "ch": 5,
+   "start": 629.248,
+   "src": "A30-honourable-craft",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 636.494
+  },
+  {
+   "i": 52,
+   "kind": "card",
+   "ch": 5,
+   "start": 636.494,
+   "look": "list",
+   "label": "",
+   "title": "Knowledge can be used …",
+   "items": [
+    [
+     "to build",
+     7.09
+    ],
+    [
+     "to heal",
+     9.21
+    ],
+    [
+     "to cultivate the earth",
+     11.19
+    ],
+    [
+     "… or to manipulate, dominate and destroy",
+     15.54
+    ]
+   ],
+   "bg": "A25-azazel-forge",
+   "end": 657.095
+  },
+  {
+   "i": 53,
+   "kind": "card",
+   "ch": 5,
+   "start": 657.095,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Genesis 4:22",
+     "label": "SCRIPTURE",
+     "lines": [
+      "Tubal-cain:",
+      "“an instructer of every",
+      "artificer in brass and iron”"
+     ],
+     "at": 0.0
+    },
+    {
+     "head": "1 Enoch 8:1",
+     "label": "ANCIENT WRITING",
+     "lines": [
+      "Azazel teaches",
+      "the working of metals"
+     ],
+     "at": 6.52
+    }
+   ],
+   "foot": [
+    "Genesis does not state a connection.",
+    15.41
+   ],
+   "bg": "A06-tubalcain-forge",
+   "end": 683.6
+  },
+  {
+   "i": 54,
+   "kind": "img",
+   "ch": 5,
+   "start": 683.6,
+   "src": "A31-mesopotamian-sages-relief",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.3,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Mesopotamian tradition",
+   "tagKind": "interp",
+   "end": 708.297
+  },
+  {
+   "i": 55,
+   "kind": "card",
+   "ch": 5,
+   "start": 708.297,
+   "look": "question",
+   "lines": [
+    "What happens when knowledge develops more rapidly than the wisdom necessary to govern its use?"
+   ],
+   "bg": "A25-azazel-forge",
+   "end": 722.705
+  },
+  {
+   "i": 56,
+   "kind": "kjv",
+   "ch": 6,
+   "start": 722.705,
+   "ref": "Genesis 6:4",
+   "verses": [
+    [
+     "4",
+     "There were giants in the earth in those days; and also after that, when the sons of God came in unto the daughters of men, and they bare [children] to them, the same [became] mighty men which [were] of old, men of renown."
+    ]
+   ],
+   "bg": "A32-giants-emerge",
+   "chapter": "Chapter Six",
+   "chapterTitle": "The Birth of the Giants",
+   "end": 740.813
+  },
+  {
+   "i": 57,
+   "kind": "note",
+   "ch": 6,
+   "start": 740.813,
+   "side": "right",
+   "word": "נְפִיל",
+   "translit": "nephiyl (Nephilim)",
+   "num": "H5303",
+   "meaning": "“giants” in the King James Bible",
+   "lines": [
+    "Origin and exact meaning debated",
+    "Greek translators also used a word for giants"
+   ],
+   "end": 770.894
+  },
+  {
+   "i": 58,
+   "kind": "img",
+   "ch": 6,
+   "start": 770.894,
+   "src": "A32-giants-emerge",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "tag": "1 Enoch 7",
+   "tagKind": "enoch",
+   "end": 784.313
+  },
+  {
+   "i": 59,
+   "kind": "img",
+   "ch": 6,
+   "start": 784.313,
+   "src": "A33-emptied-granaries",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "end": 793.475
+  },
+  {
+   "i": 60,
+   "kind": "img",
+   "ch": 6,
+   "start": 793.475,
+   "src": "A34-scorched-farmland",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 801.356
+  },
+  {
+   "i": 61,
+   "kind": "img",
+   "ch": 6,
+   "start": 801.356,
+   "src": "A35-renown-stele",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "tag": "Genesis 6:4 · “men of renown”",
+   "tagKind": "scripture",
+   "end": 812.618
+  },
+  {
+   "i": 62,
+   "kind": "img",
+   "ch": 6,
+   "start": 812.618,
+   "src": "A35-renown-stele",
+   "zoom": [
+    1.15,
+    1.15
+   ],
+   "pan": [
+    0.2,
+    0.8
+   ],
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "end": 828.926
+  },
+  {
+   "i": 63,
+   "kind": "img",
+   "ch": 6,
+   "start": 828.926,
+   "src": "A36-uruk-gilgamesh",
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "focus": [
+    0.8,
+    0.5
+   ],
+   "tag": "Mesopotamian literature · Gilgamesh",
+   "tagKind": "interp",
+   "end": 847.66
+  },
+  {
+   "i": 64,
+   "kind": "img",
+   "ch": 6,
+   "start": 847.66,
+   "src": "A37-book-of-giants-fragment",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Illustration · the Book of Giants, Qumran",
+   "tagKind": "enoch",
+   "end": 862.842
+  },
+  {
+   "i": 65,
+   "kind": "presenter",
+   "ch": 7,
+   "start": 862.842,
+   "side": "left",
+   "subscribe": true,
+   "end": 890.024
+  },
+  {
+   "i": 66,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 890.024,
+   "ref": "Genesis 6:5",
+   "verses": [
+    [
+     "5",
+     "And GOD saw that the wickedness of man [was] great in the earth, and [that] every imagination of the thoughts of his heart [was] only evil continually."
+    ]
+   ],
+   "bg": "A39-window-thoughts",
+   "chapter": "Chapter Seven",
+   "chapterTitle": "When the Earth Became Corrupt",
+   "end": 902.964
+  },
+  {
+   "i": 67,
+   "kind": "img",
+   "ch": 8,
+   "start": 902.964,
+   "src": "A39-window-thoughts",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    1.0,
+    0.5
+   ],
+   "end": 922.715
+  },
+  {
+   "i": 68,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 922.715,
+   "ref": "Genesis 6:11–12",
+   "verses": [
+    [
+     "11",
+     "The earth also was corrupt before God, and the earth was filled with violence."
+    ],
+    [
+     "12",
+     "And God looked upon the earth, and, behold, it was corrupt; for all flesh had corrupted his way upon the earth."
+    ]
+   ],
+   "bg": "A40-violence-distant",
+   "end": 937.715
+  },
+  {
+   "i": 69,
+   "kind": "note",
+   "ch": 8,
+   "start": 937.715,
+   "side": "left",
+   "word": "חָמָס",
+   "translit": "ḥāmās (chamac)",
+   "num": "H2555",
+   "meaning": "violence, wrong, injustice",
+   "lines": [
+    "Genesis 6:11, 13"
+   ],
+   "end": 951.345
+  },
+  {
+   "i": 70,
+   "kind": "img",
+   "ch": 8,
+   "start": 951.345,
+   "src": "A40-violence-distant",
+   "zoom": [
+    1.25,
+    1.3
+   ],
+   "focus": [
+    0.8,
+    0.55
+   ],
+   "end": 958.407
+  },
+  {
+   "i": 71,
+   "kind": "img",
+   "ch": 8,
+   "start": 958.407,
+   "src": "A38-night-market",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 976.793
+  },
+  {
+   "i": 72,
+   "kind": "img",
+   "ch": 8,
+   "start": 976.793,
+   "src": "A41-smith-choice",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "end": 989.276
+  },
+  {
+   "i": 73,
+   "kind": "card",
+   "ch": 8,
+   "start": 989.276,
+   "look": "question",
+   "lines": [
+    "The possession of knowledge does not eliminate the responsibility to determine how that knowledge will be used."
+   ],
+   "bg": "A41-smith-choice",
+   "end": 1002.32
+  },
+  {
+   "i": 74,
+   "kind": "img",
+   "ch": 8,
+   "start": 1002.32,
+   "src": "A42-hilltop-cry",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "end": 1010.792
+  },
+  {
+   "i": 75,
+   "kind": "img",
+   "ch": 9,
+   "start": 1010.792,
+   "src": "A43-four-look-down",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "tag": "1 Enoch 9",
+   "tagKind": "enoch",
+   "chapter": "Chapter Eight",
+   "chapterTitle": "The Cry That Reached Heaven",
+   "end": 1017.054
+  },
+  {
+   "i": 76,
+   "kind": "card",
+   "ch": 9,
+   "start": 1017.054,
+   "look": "names",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917) · 1 Enoch 9:1",
+   "items": [
+    [
+     "Michael",
+     0.0
+    ],
+    [
+     "Gabriel",
+     0.92
+    ],
+    [
+     "Raphael",
+     1.9
+    ],
+    [
+     "Uriel*",
+     2.76
+    ]
+   ],
+   "foot": [
+    "* some Greek copies give a different name here",
+    2.76
+   ],
+   "bg": "A43-four-look-down",
+   "end": 1028.579
+  },
+  {
+   "i": 77,
+   "kind": "img",
+   "ch": 9,
+   "start": 1028.579,
+   "src": "A46-cry-to-gates",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "end": 1043.485
+  },
+  {
+   "i": 78,
+   "kind": "img",
+   "ch": 9,
+   "start": 1043.485,
+   "src": "A44-blood-crieth-field",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "end": 1049.108
+  },
+  {
+   "i": 79,
+   "kind": "kjv",
+   "ch": 9,
+   "start": 1049.108,
+   "ref": "Genesis 4:10",
+   "verses": [
+    [
+     "10",
+     "And he said, What hast thou done? the voice of thy brother's blood crieth unto me from the ground."
+    ]
+   ],
+   "bg": "A44-blood-crieth-field",
+   "end": 1057.433
+  },
+  {
+   "i": 80,
+   "kind": "img",
+   "ch": 9,
+   "start": 1057.433,
+   "src": "A45-egypt-bricks",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "end": 1064.277
+  },
+  {
+   "i": 81,
+   "kind": "kjv",
+   "ch": 9,
+   "start": 1064.277,
+   "ref": "Exodus 3:7",
+   "verses": [
+    [
+     "7",
+     "And the LORD said, I have surely seen the affliction of my people which [are] in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows;"
+    ]
+   ],
+   "bg": "A45-egypt-bricks",
+   "end": 1074.801
+  },
+  {
+   "i": 82,
+   "kind": "card",
+   "ch": 9,
+   "start": 1074.801,
+   "look": "question",
+   "lines": [
+    "Injustice is not necessarily unseen simply because judgment does not occur immediately."
+   ],
+   "bg": "A46-cry-to-gates",
+   "end": 1087.462
+  },
+  {
+   "i": 83,
+   "kind": "img",
+   "ch": 9,
+   "start": 1087.462,
+   "src": "A16-heavenly-court",
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "end": 1106.768
+  },
+  {
+   "i": 84,
+   "kind": "card",
+   "ch": 10,
+   "start": 1106.768,
+   "look": "names",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917) · 1 Enoch 10",
+   "title": "Instructions to heavenly messengers",
+   "items": [
+    [
+     "Raphael — bind Azazel",
+     14.46
+    ],
+    [
+     "Gabriel — against the offspring",
+     28.81
+    ],
+    [
+     "Michael — bind Semjaza and his associates",
+     35.09
+    ],
+    [
+     "Another messenger — warn the son of Lamech",
+     60.06
+    ]
+   ],
+   "bg": "A47-raphael-binds-azazel",
+   "chapter": "Chapter Nine",
+   "chapterTitle": "The Intervention of the Archangels",
+   "end": 1121.23
+  },
+  {
+   "i": 85,
+   "kind": "img",
+   "ch": 10,
+   "start": 1121.23,
+   "src": "A47-raphael-binds-azazel",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "tag": "1 Enoch 10:4",
+   "tagKind": "enoch",
+   "end": 1127.593
+  },
+  {
+   "i": 86,
+   "kind": "img",
+   "ch": 10,
+   "start": 1127.593,
+   "src": "A48-dudael",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "Dudael · 1 Enoch 10:4–5",
+   "tagKind": "enoch",
+   "end": 1135.577
+  },
+  {
+   "i": 87,
+   "kind": "img",
+   "ch": 10,
+   "start": 1135.577,
+   "src": "A49-giants-clash-distant",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "tag": "1 Enoch 10:9",
+   "tagKind": "enoch",
+   "end": 1141.86
+  },
+  {
+   "i": 88,
+   "kind": "img",
+   "ch": 10,
+   "start": 1141.86,
+   "src": "A50-michael-binds-semjaza",
+   "zoom": [
+    1.4,
+    1.45
+   ],
+   "focus": [
+    1.0,
+    0.5
+   ],
+   "tag": "1 Enoch 10:11–12",
+   "tagKind": "enoch",
+   "end": 1148.001
+  },
+  {
+   "i": 89,
+   "kind": "card",
+   "ch": 10,
+   "start": 1148.001,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 10:12",
+   "lines": [
+    "“… bind them fast for seventy generations in the valleys of the earth, till the day of their judgement …”"
+   ],
+   "foot": [
+    "Not a prophetic calendar.",
+    6.38
+   ],
+   "bg": "A48-dudael",
+   "end": 1166.832
+  },
+  {
+   "i": 90,
+   "kind": "img",
+   "ch": 10,
+   "start": 1166.832,
+   "src": "A51-uriel-warns-noah",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "tag": "1 Enoch 10:1–3",
+   "tagKind": "enoch",
+   "end": 1181.784
+  },
+  {
+   "i": 91,
+   "kind": "card",
+   "ch": 10,
+   "start": 1181.784,
+   "look": "names",
+   "label": "WHERE THE NAMES APPEAR",
+   "items": [
+    [
+     "Michael — Daniel · Jude · Revelation",
+     3.46
+    ],
+    [
+     "Gabriel — Daniel · Luke",
+     8.65
+    ],
+    [
+     "Raphael — Tobit (Apocrypha of the 1611 KJV)",
+     12.21
+    ],
+    [
+     "Uriel — other ancient Jewish and Christian writings",
+     23.48
+    ]
+   ],
+   "bg": "A43-four-look-down",
+   "end": 1217.274
+  },
+  {
+   "i": 92,
+   "kind": "img",
+   "ch": 10,
+   "start": 1217.274,
+   "src": "A51-uriel-warns-noah",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "end": 1227.879
+  },
+  {
+   "i": 93,
+   "kind": "img",
+   "ch": 11,
+   "start": 1227.879,
+   "src": "A52-abandoned-habitation",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.6,
+    0.4
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Ten",
+   "chapterTitle": "The Angels Who Left Their Habitation",
+   "end": 1233.661
+  },
+  {
+   "i": 94,
+   "kind": "kjv",
+   "ch": 11,
+   "start": 1233.661,
+   "ref": "Jude 6",
+   "verses": [
+    [
+     "6",
+     "And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day."
+    ]
+   ],
+   "bg": "A52-abandoned-habitation",
+   "end": 1247.506
+  },
+  {
+   "i": 95,
+   "kind": "img",
+   "ch": 11,
+   "start": 1247.506,
+   "src": "A52-abandoned-habitation",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.8,
+    0.35
+   ],
+   "end": 1260.419
+  },
+  {
+   "i": 96,
+   "kind": "note",
+   "ch": 11,
+   "start": 1260.419,
+   "side": "right",
+   "word": "οἰκητήριον",
+   "translit": "oikētērion",
+   "num": "G3613",
+   "meaning": "a dwelling place, habitation",
+   "lines": [
+    "Jude 6"
+   ],
+   "end": 1272.604
+  },
+  {
+   "i": 97,
+   "kind": "card",
+   "ch": 11,
+   "start": 1272.604,
+   "look": "list",
+   "label": "JUDE 6",
+   "title": "What Jude does — and does not — say",
+   "items": [
+    [
+     "Does not name Mount Hermon",
+     0.0
+    ],
+    [
+     "Does not name Semjaza",
+     2.24
+    ],
+    [
+     "Does not give their number",
+     4.18
+    ],
+    [
+     "Does describe transgression, confinement and judgment",
+     7.18
+    ]
+   ],
+   "bg": "A52-abandoned-habitation",
+   "end": 1285.928
+  },
+  {
+   "i": 98,
+   "kind": "kjv",
+   "ch": 11,
+   "start": 1285.928,
+   "ref": "2 Peter 2:4",
+   "verses": [
+    [
+     "4",
+     "For if God spared not the angels that sinned, but cast [them] down to hell, and delivered [them] into chains of darkness, to be reserved unto judgment;"
+    ]
+   ],
+   "bg": "A53-tartarus-section",
+   "end": 1297.862
+  },
+  {
+   "i": 99,
+   "kind": "note",
+   "ch": 11,
+   "start": 1297.862,
+   "side": "left",
+   "word": "ταρταρόω",
+   "translit": "tartaroō",
+   "num": "G5020",
+   "meaning": "to cast into Tartarus",
+   "lines": [
+    "Its only New Testament occurrence: 2 Peter 2:4"
+   ],
+   "end": 1314.516
+  },
+  {
+   "i": 100,
+   "kind": "img",
+   "ch": 11,
+   "start": 1314.516,
+   "src": "A53-tartarus-section",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "end": 1323.403
+  },
+  {
+   "i": 101,
+   "kind": "kjv",
+   "ch": 11,
+   "start": 1323.403,
+   "ref": "2 Peter 2:5",
+   "verses": [
+    [
+     "5",
+     "And spared not the old world, but saved Noah the eighth [person], a preacher of righteousness, bringing in the flood upon the world of the ungodly;"
+    ]
+   ],
+   "bg": "A54-noah-preaches",
+   "end": 1333.991
+  },
+  {
+   "i": 102,
+   "kind": "img",
+   "ch": 11,
+   "start": 1333.991,
+   "src": "A54-noah-preaches",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "end": 1350.73
+  },
+  {
+   "i": 103,
+   "kind": "enoch",
+   "ch": 11,
+   "start": 1350.73,
+   "lines": [
+    "And behold! He cometh with ten thousands of His holy ones",
+    "To execute judgement upon all,",
+    "And to destroy all the ungodly:",
+    "And to convict all flesh",
+    "Of all the works of their ungodliness which they have ungodly committed,",
+    "And of all the hard things which ungodly sinners have spoken against Him."
+   ],
+   "bg": "A54-noah-preaches",
+   "end": 1378.658
+  },
+  {
+   "i": 104,
+   "kind": "img",
+   "ch": 12,
+   "start": 1378.658,
+   "src": "A55-watchers-appeal-enoch",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "tag": "1 Enoch 12–16",
+   "tagKind": "enoch",
+   "chapter": "Chapter Eleven",
+   "chapterTitle": "The Petition of the Watchers",
+   "end": 1396.773
+  },
+  {
+   "i": 105,
+   "kind": "img",
+   "ch": 12,
+   "start": 1396.773,
+   "src": "A56-enoch-writes",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "end": 1402.617
+  },
+  {
+   "i": 106,
+   "kind": "img",
+   "ch": 12,
+   "start": 1402.617,
+   "src": "A57-enoch-ascends-stair",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "end": 1406.34
+  },
+  {
+   "i": 107,
+   "kind": "img",
+   "ch": 12,
+   "start": 1406.34,
+   "src": "A58-petition-refused",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "tag": "1 Enoch 14:4",
+   "tagKind": "enoch",
+   "end": 1424.041
+  },
+  {
+   "i": 108,
+   "kind": "img",
+   "ch": 12,
+   "start": 1424.041,
+   "src": "A55-watchers-appeal-enoch",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.85,
+    0.65
+   ],
+   "end": 1438.188
+  },
+  {
+   "i": 109,
+   "kind": "img",
+   "ch": 12,
+   "start": 1438.188,
+   "src": "A57-enoch-ascends-stair",
+   "zoom": [
+    1.35,
+    1.25
+   ],
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "end": 1446.412
+  },
+  {
+   "i": 110,
+   "kind": "presenter",
+   "ch": 12,
+   "start": 1446.412,
+   "side": "right",
+   "end": 1475.177
+  },
+  {
+   "i": 111,
+   "kind": "img",
+   "ch": 13,
+   "start": 1475.177,
+   "src": "A59-noah-prays-roof",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "chapter": "Chapter Twelve",
+   "chapterTitle": "The Man Who Found Grace",
+   "end": 1480.351
+  },
+  {
+   "i": 112,
+   "kind": "kjv",
+   "ch": 13,
+   "start": 1480.351,
+   "ref": "Genesis 6:8–9",
+   "verses": [
+    [
+     "8",
+     "But Noah found grace in the eyes of the LORD."
+    ],
+    [
+     "9",
+     "These [are] the generations of Noah: Noah was a just man [and] perfect in his generations, [and] Noah walked with God."
+    ]
+   ],
+   "bg": "A59-noah-prays-roof",
+   "end": 1500.465
+  },
+  {
+   "i": 113,
+   "kind": "img",
+   "ch": 13,
+   "start": 1500.465,
+   "src": "A10-enoch-ridge",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "end": 1504.542
+  },
+  {
+   "i": 114,
+   "kind": "note",
+   "ch": 13,
+   "start": 1504.542,
+   "side": "right",
+   "word": "תָּמִים",
+   "translit": "tāmîm",
+   "num": "H8549",
+   "meaning": "complete, sound, without blemish",
+   "lines": [
+    "Genesis 6:9 · “perfect in his generations”"
+   ],
+   "end": 1521.81
+  },
+  {
+   "i": 115,
+   "kind": "card",
+   "ch": 13,
+   "start": 1521.81,
+   "look": "interp",
+   "label": "INTERPRETATIONS · NOT SETTLED BY THE TEXT",
+   "title": "“Perfect in his generations”",
+   "items": [
+    [
+     "His ancestry",
+     0.0
+    ],
+    [
+     "His integrity and righteousness",
+     6.98
+    ]
+   ],
+   "foot": [
+    "One English word does not settle the question.",
+    17.61
+   ],
+   "bg": "A59-noah-prays-roof",
+   "end": 1546.278
+  },
+  {
+   "i": 116,
+   "kind": "img",
+   "ch": 13,
+   "start": 1546.278,
+   "src": "A60-noah-instructions",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "end": 1556.043
+  },
+  {
+   "i": 117,
+   "kind": "kjv",
+   "ch": 13,
+   "start": 1556.043,
+   "ref": "Genesis 6:22",
+   "verses": [
+    [
+     "22",
+     "Thus did Noah; according to all that God commanded him, so did he."
+    ]
+   ],
+   "bg": "A61-building-ark",
+   "end": 1564.063
+  },
+  {
+   "i": 118,
+   "kind": "img",
+   "ch": 13,
+   "start": 1564.063,
+   "src": "A61-building-ark",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1569.326
+  },
+  {
+   "i": 119,
+   "kind": "img",
+   "ch": 13,
+   "start": 1569.326,
+   "src": "A62-storm-over-ark",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "end": 1579.531
+  },
+  {
+   "i": 120,
+   "kind": "img",
+   "ch": 14,
+   "start": 1579.531,
+   "src": "A63-ark-at-rest",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "chapter": "Chapter Thirteen",
+   "chapterTitle": "And Also After That",
+   "end": 1586.675
+  },
+  {
+   "i": 121,
+   "kind": "kjv",
+   "ch": 14,
+   "start": 1586.675,
+   "ref": "Genesis 6:4 (part)",
+   "verses": [
+    [
+     "4",
+     "There were giants in the earth in those days; and also after that …"
+    ]
+   ],
+   "bg": "A63-ark-at-rest",
+   "highlight": "and also after that",
+   "end": 1600.912
+  },
+  {
+   "i": 122,
+   "kind": "card",
+   "ch": 14,
+   "start": 1600.912,
+   "look": "questions",
+   "items": [
+    [
+     "After what?",
+     0.0
+    ],
+    [
+     "What period is being referenced?",
+     1.18
+    ],
+    [
+     "How should we understand giants in later Scripture?",
+     3.24
+    ]
+   ],
+   "bg": "A63-ark-at-rest",
+   "end": 1608.856
+  },
+  {
+   "i": 123,
+   "kind": "img",
+   "ch": 14,
+   "start": 1608.856,
+   "src": "A64-spies-canaan",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "tag": "Numbers 13",
+   "tagKind": "scripture",
+   "end": 1618.801
+  },
+  {
+   "i": 124,
+   "kind": "kjv",
+   "ch": 14,
+   "start": 1618.801,
+   "ref": "Numbers 13:33",
+   "verses": [
+    [
+     "33",
+     "And there we saw the giants, the sons of Anak, [which come] of the giants: and we were in our own sight as grasshoppers, and so we were in their sight."
+    ]
+   ],
+   "bg": "A64-spies-canaan",
+   "end": 1630.504
+  },
+  {
+   "i": 125,
+   "kind": "img",
+   "ch": 14,
+   "start": 1630.504,
+   "src": "A64-spies-canaan",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.25,
+    0.8
+   ],
+   "end": 1638.489
+  },
+  {
+   "i": 126,
+   "kind": "img",
+   "ch": 14,
+   "start": 1638.489,
+   "src": "A65-og-bedstead",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "tag": "Deuteronomy 3:11",
+   "tagKind": "scripture",
+   "end": 1645.014
+  },
+  {
+   "i": 127,
+   "kind": "map",
+   "ch": 14,
+   "start": 1645.014,
+   "m": "giants",
+   "reveal": [
+    0.0,
+    2.5,
+    9.82
+   ],
+   "end": 1654.835
+  },
+  {
+   "i": 128,
+   "kind": "img",
+   "ch": 14,
+   "start": 1654.835,
+   "src": "A66-gath-gate",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "2 Samuel 21 · 1 Chronicles 20",
+   "tagKind": "scripture",
+   "end": 1666.963
+  },
+  {
+   "i": 129,
+   "kind": "card",
+   "ch": 14,
+   "start": 1666.963,
+   "look": "questions",
+   "items": [
+    [
+     "What do these connections actually establish?",
+     0.0
+    ],
+    [
+     "The continuation of an ancient lineage?",
+     3.02
+    ],
+    [
+     "Different populations described in related terms?",
+     6.31
+    ]
+   ],
+   "bg": "A66-gath-gate",
+   "end": 1682.792
+  },
+  {
+   "i": 130,
+   "kind": "img",
+   "ch": 14,
+   "start": 1682.792,
+   "src": "A32-giants-emerge",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.75,
+    0.25
+   ],
+   "end": 1692.979
+  },
+  {
+   "i": 131,
+   "kind": "card",
+   "ch": 15,
+   "start": 1692.979,
+   "look": "recap",
+   "items": [
+    [
+     "The sons of God",
+     6.38
+    ],
+    [
+     "The oath on Mount Hermon",
+     10.15
+    ],
+    [
+     "Forbidden knowledge · the giants · corruption",
+     16.55
+    ],
+    [
+     "Jude and Second Peter",
+     23.33
+    ]
+   ],
+   "bg": "A67-world-renewed",
+   "chapter": "Closing",
+   "chapterTitle": "The Mystery Continues",
+   "end": 1724.094
+  },
+  {
+   "i": 132,
+   "kind": "img",
+   "ch": 15,
+   "start": 1724.094,
+   "src": "A67-world-renewed",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1744.369
+  },
+  {
+   "i": 133,
+   "kind": "card",
+   "ch": 15,
+   "start": 1744.369,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Scripture",
+     "label": "CANONICAL · EXPLICIT STATEMENTS",
+     "lines": [
+      "Genesis · Jude · 2 Peter"
+     ],
+     "at": 0.0
+    },
+    {
+     "head": "1 Enoch",
+     "label": "ANCIENT TRADITION · EXAMINED",
+     "lines": [
+      "an ancient perspective"
+     ],
+     "at": 7.1
+    }
+   ],
+   "bg": "A67-world-renewed",
+   "end": 1758.533
+  },
+  {
+   "i": 134,
+   "kind": "img",
+   "ch": 15,
+   "start": 1758.533,
+   "src": "A68-later-civilisations",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    0.25,
+    0.75
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1782.797
+  },
+  {
+   "i": 135,
+   "kind": "closing",
+   "ch": 15,
+   "start": 1782.797,
+   "end": 1792.231
+  },
+  {
+   "i": 136,
+   "kind": "presenter",
+   "ch": 15,
+   "start": 1792.231,
+   "side": "right",
+   "final": true,
+   "end": 1811.88
+  },
+  {
+   "i": 137,
+   "kind": "endcards",
+   "ch": 15,
+   "start": 1811.88,
+   "end": 1824.88
+  }
+ ]
+}
