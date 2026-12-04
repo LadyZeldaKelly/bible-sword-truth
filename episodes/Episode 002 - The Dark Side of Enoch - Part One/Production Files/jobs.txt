@@ -9,3 +9,7 @@ CS5-messengers   node OAfoJdMrdNfrd20A7APA session P4Rr5Yh2vmsWUzO4w6f8 190
 A02-hermon-night node NIVOUMftG50xr46BVqra session OXPo6cmqZ5EH3zxwDhCL 190
 A06-tubalcain    node rc0wmA2soMfl6RGG6gQF session w2aQBhZwTPMdOc3mraKz 190
 # round 1 spent: 7 x 190 = 1,330 (running Ep002 total 1,330 of 50,000)
+# round 2 (corrections, user 4 Dec): Watchers human height (distinct from giants); halos/stars/glow restrained
+CS3-watchers-v2   node HiBm8yGBmx3BYfyTGgXP session EAqhZtCuZign4ULI3BcN 190
+CS4-azazel-v2     node gwZmY7xUiGY4wqO1vRV4 session DVUH9bOgEb2vPhrH8xRA 190
+CS5-messengers-v2 node KPs6fa8Nqya1XhZpzGlO session jvnYhmZnGc5DTt2qonR7 190
