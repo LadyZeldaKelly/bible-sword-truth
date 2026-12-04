@@ -18,3 +18,5 @@ episodes/*/review/
 __pycache__/
 episodes/*/Production Files/work/
 episodes/*/Preview Renders/*-preview.mp4
+episodes/*/Final Documentary/*.mp4
+episodes/*/Final Documentary/stems/
