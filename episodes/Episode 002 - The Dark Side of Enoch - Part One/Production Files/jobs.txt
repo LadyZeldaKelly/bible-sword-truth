@@ -8,3 +8,4 @@ CS4-azazel       node Mb0JYikFnGb3xlpoXqHJ session HFdqRBrTEZiQCZmpXQwy 190
 CS5-messengers   node OAfoJdMrdNfrd20A7APA session P4Rr5Yh2vmsWUzO4w6f8 190
 A02-hermon-night node NIVOUMftG50xr46BVqra session OXPo6cmqZ5EH3zxwDhCL 190
 A06-tubalcain    node rc0wmA2soMfl6RGG6gQF session w2aQBhZwTPMdOc3mraKz 190
+# round 1 spent: 7 x 190 = 1,330 (running Ep002 total 1,330 of 50,000)
