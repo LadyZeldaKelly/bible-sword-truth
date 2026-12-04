@@ -1,4 +1,4 @@
-# Production order — Documentary 002 (received 4 Dec 2026, verbatim; message ended mid-sentence in §8)
+# Production order — Documentary 002 (received 4 Dec 2026 in two messages, verbatim)
 
 VALE HAVEN PRODUCTIONS
 Bible, Sword & Truth — Documentary 002
@@ -137,5 +137,88 @@ Maintain consistency in:
 * Paper construction style.
 * Distinguishing visual characteristics.
 Where Scripture does not provide a physical description, treat the design as an artistic interpretation.
-Do not automatically depict every angel as a wing
-[— message ended here —]
+Do not automatically depict every angel as a wing [continued in the second message below]
+
+EPISODE 002 — PRODUCTION ORDER CONTINUATION
+8. Character consistency — continued
+Do not automatically depict every angel as a winged human figure.
+The Watchers should appear imposing, mysterious and dignified rather than resembling cartoon villains.
+
+9. ElevenLabs narration
+Use the existing ElevenLabs voice: Best Lady Zelda.
+Do not substitute another voice.
+The narration should be serious, authoritative, measured, natural, mature and reflective.
+Avoid sing-song delivery, excessive pitch variation, artificial excitement, children's storytelling intonation, overly theatrical horror narration and unnatural pauses.
+Generate a short representative narration sample containing ordinary narration and Scripture before committing to the complete documentary.
+Available ElevenLabs balance: approximately 191,000 credits.
+Expected expenditure: approximately 40,000–49,000 credits.
+Proposed maximum production allowance: 50,000 credits, including samples and corrections. Confirm this allowance with Lady Zelda before proceeding.
+Generate narration in chapter-sized segments so corrections do not require regenerating the entire documentary.
+Preserve every approved narration segment.
+
+10. Mid-documentary subscription message
+Retain the approved subscription message following Chapter Six.
+Bring our established Lady Zelda presenter into the scene.
+The delivery should become slightly warmer and more conversational without abandoning the documentary's serious tone.
+Do not add additional subscription interruptions.
+
+11. Scripture and educational graphics
+Display relevant Scripture references clearly on screen.
+Use accurate spelling and readable typography.
+Maintain our established black, antique gold and ivory branding.
+Verify Hebrew, Aramaic and Greek terminology and concordance references before creating graphics.
+Allow sufficient reading time. Do not overcrowd the screen.
+
+12. Music and sound design
+Preserve separate audio tracks for narration, background music, environmental ambience and sound effects.
+Use restrained atmospheric sound design: wind, distant thunder, fire, turning pages and subtle environmental sounds.
+Do not overpower the narration.
+Lady Zelda retains final control over the musical score and may add her approved Suno music during editing in iMovie.
+Do not purchase music, sound effects or additional generation credits.
+
+13. Closing sequence
+Create a new visual sequence suggesting the transition from the antediluvian world to later biblical civilizations.
+Conclude with the camera withdrawing from the paper diorama and returning to the ancient library.
+The Bible closes.
+Display the forthcoming documentary title:
+The Dark Side of Enoch — Part Two: The Nephilim — Before the Flood and Afterward
+Preserve our closing identity:
+Bible, Sword & Truth
+We're here to teach the truth.
+© 2026 Vale Haven Productions.
+
+14. Technical specifications
+* Resolution: 1920 × 1080.
+* Aspect ratio: 16:9.
+* Frame rate: 24 fps.
+* Final video: H.264 MP4.
+* Audio: AAC.
+* Preserve original PNG visual assets.
+* Preserve individual narration files.
+* Preserve editable production files.
+* Generate accurate SRT subtitles.
+* Maintain iMovie compatibility.
+* Target duration: approximately 25–30 minutes, subject to actual narration length.
+Use our established local production workflow and existing software.
+No additional subscriptions, software installations, paid image generation, cloud rendering or external purchases without explicit approval.
+
+15. Quality control
+Verify script and Scripture accuracy, pronunciation, character consistency, visual variety, mobile readability, audio synchronization, narration clarity, smooth transitions and correct chapter order.
+Check specifically for excessive visual repetition, unapproved theological statements and unauthorized expenditures.
+Every major narrative scene should receive original artwork. Preserve established brand assets, but do not recycle entire sequences from Episode 001.
+
+16. Production approval sequence
+Complete script verification, project setup and production planning first.
+Present:
+1. A chapter-by-chapter storyboard.
+2. An original visual asset plan.
+3. Principal character reference sheets.
+4. A short ElevenLabs narration sample, after credit authorization.
+5. A 60–90 second representative documentary preview.
+6. Estimated credit expenditure and storage requirements.
+Obtain approval before committing to full narration generation and final rendering.
+If a capability is unavailable, report it honestly. Do not substitute an unapproved paid service.
+Lady Zelda retains final creative approval.
+The approved narration script will be supplied as a separate PDF. Save it within the Approved Script folder.
+Do not begin full production until the script has been verified and the production plan approved.
+Please confirm receipt of the complete production order and narration script.
