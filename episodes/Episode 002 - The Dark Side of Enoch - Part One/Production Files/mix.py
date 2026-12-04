@@ -24,6 +24,11 @@ A = {k: load(f"{ROOT}/public/ep002/sfx/amb-{k}.mp3", af=LN) for k in ("hermon-wi
 A.update({k: load(f"{ROOT}/public/sfx/amb-{k}.mp3", af=LN) for k in ("library", "desert-wind", "cave-drip")})
 ONE = {k: load(f"{ROOT}/public/ep002/sfx/sfx-{k}.mp3") for k in ("thunder-distant", "thunder-clap", "anvil", "chains", "stone-seal", "ark-building", "scroll-roll")}
 ONE.update({k: load(f"{ROOT}/public/sfx/{k}.mp3") for k in ("page-turn", "popup-fold", "book-close")})
+def onset(x, lead=0.06):
+    """trim leading near-silence so a cue time = the moment the main hit is heard (page-turn peaks 1.0 s in, popup-fold 1.4 s, book-close 1.2 s)"""
+    w = int(0.01 * SR); e = np.sqrt(np.convolve(x ** 2, np.ones(w) / w, "same"))
+    i = int(np.argmax(e > e.max() * 0.25)); return x[max(0, i - int(lead * SR)):]
+for k in ("page-turn", "popup-fold", "book-close"): ONE[k] = onset(ONE[k])
 
 amb = np.zeros(N, np.float32)
 sfx = np.zeros(N, np.float32)
@@ -39,8 +44,8 @@ def hit(name, t, gain_db):
 
 # ---- signature opening: library → Bible opens → pop-up rises → Hermon under storm clouds ----
 bed("library", 0, 9.5, -16)
-hit("page-turn", 4.3, -12)
-for t in (6.0, 6.6, 7.2, 7.8): hit("popup-fold", t, -14)
+hit("page-turn", 4.35, -12)                                   # cover tips open (4.1–4.7 s)
+for t in (6.3, 6.9, 7.5, 8.1): hit("popup-fold", t, -14)      # each layer snaps upright (rise starts 6.0 + 0.6·i)
 bed("hermon-wind", 8.5, 21.0, -20, fade=2.5)
 hit("thunder-distant", 11.0, -4)
 
@@ -72,8 +77,8 @@ for s in P["shots"]:
     if s.get("chapter"): hit("popup-fold", t0 + 0.1, -15)
     if k == "closing":
         bed("library", t0 + 9.0, s["end"] + 0.6, -20)
-        for t in (4.2, 4.8, 5.4, 6.0): hit("popup-fold", t0 + t, -16)   # layers fold back down
-        hit("book-close", t0 + 9.5, -10)
+        for t in (6.2, 6.8, 7.4, 8.0): hit("popup-fold", t0 + t, -16)   # each layer lies flat (reverse of the rise)
+        hit("book-close", t0 + 9.85, -10)                               # cover shuts (reverse 9.3–9.9 s)
     if k == "endcards": bed("library", t0, s["end"], -22, fade=3.0)
 
 # ---- write ----
