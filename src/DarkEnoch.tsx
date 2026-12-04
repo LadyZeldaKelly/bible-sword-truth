@@ -281,7 +281,7 @@ const Entrance: React.FC<{ s: Shot2; children: React.ReactNode }> = ({ s, childr
   return <AbsoluteFill style={{ opacity: interpolate(f, [0, XF * EP2_FPS], [0, 1], clamp) }}>{children}</AbsoluteFill>;
 };
 
-export const DarkEnoch: React.FC<{ withAudio?: boolean }> = ({ withAudio = true }) => {
+export const DarkEnoch: React.FC<{ withAudio?: boolean; hideBefore?: number }> = ({ withAudio = true, hideBefore = 0 }) => {
   const fps = EP2_FPS;
   return (
     <AbsoluteFill style={{ backgroundColor: D.black }}>
@@ -289,6 +289,7 @@ export const DarkEnoch: React.FC<{ withAudio?: boolean }> = ({ withAudio = true 
         <DarkSignature />
       </Sequence>
       {P.shots.map((s, k) => {
+        if (hideBefore > 0 && s.start < hideBefore - 0.05) return null;   // preview joins: no carry-over from earlier shots
         const from = Math.round(s.start * fps);
         const isLast = k === P.shots.length - 1;
         const dur = Math.round(s.end * fps) - from + (isLast ? 0 : Math.round(XF * fps));
