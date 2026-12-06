@@ -25,3 +25,72 @@ public/ep003/img: NP5, B31, B10 downloaded 6 Dec; sample → Narration/sample-ha
 13-ch12     node Iyd9iSS15nQ6IwpquOJW session jgJ3YP51s6iXKRB06o5F  1641
 14-closing  node dUHupiX7sQoaGj6w5Yr0 session RBaYrT3eKk9vRs54kACa  1745
 # narration total 31,668 → Ep003 running total 33,411
+
+# SCENE IMAGES (gpt-image-2.5-sunburst, 1 each) — 6 Dec 2026. B55 dropped: CC0 photo of K.3375 found (public/ep003/archive).
+NP1 node Go2w1TEVhbcOgf25ZzE9 session U9abZckdqb6Yv5Fi0kjw 190
+NP2 node CMpOel9KoHm5oMY6Zdja session jkLaKIiUa5U2NnSX1VVS 190
+NP3 node QWlHjDjpD5o4T4NtG4DZ session Is3ZMixoXYtWal8RFUd8 190
+NP4 node BUtsJi0NfxIXYP9Un7yu session waJzRvnimemuUSL2ex0W 190
+B01 node 38NExRFsyXPE7JFcEW41 session FOLi6tU7hQZTggIU49BR 190
+B02 node 2lrEFiewv5F5rOu7iAMp session QNemHJSeqjyulMHxpNsl 190
+B03 node XlqzjqTxhLq0Y4rNdVo2 session I97PKfDlWFy3fWbVEp21 190
+B04 node 9lfpDGubkvHSPaiV4qTh session gILhs1TuFW6WHQlIMtxe 190
+B05 node nAH8RqdP3TZidNa7BUvb session wCwcvsA3lG980ZfkgOH1 190
+B06 node 67OozODQw0bAzitNxNXY session 4XUoJ1voriXKrGiYHzgw 190
+B07 node DITeNpfIH54ww9StM11p session CvoIpFJTCplZOcyKOYSf 190
+B08 node qLTDTwD2jDfnOgVXJHJG session JQlOSGhbsUCJVbDwAeNU 190
+B09 node exLcNjsrPLUHboNOye9Z session dWiDXjlTiN4Ok3DUUYsq 190
+B11 node SMwgyQN7q2BA0CkKCHbA session hLt8jNOQOhVXvhGSyRMy 433 (CS2 ref)
+B12 node Vn1xrxK1tl1Ezlx3TONl session fQ5JruoaqtaCgyl8ICA9 190
+B13 node YXmRduWuCIeBFBIXewaW session ofFSrxzCxH7fX3KpBsrV 190
+B14 node 83gZAOHjPqZPPlIIdMTR session w9UhanvQgb9cW3V0ttpE 190
+B15 node WmhINE4jJMbmclAF8UMc session Q3OLGJc7DTIgvSirY8hM 190
+B16 node AyJYIrS063KrrSbJq8hQ session Ql4XDtwFYGhqAX7jRxO5 190
+B17 node pZ06Lwe3TAjpAIVfiSAt session SxbFeY7E3AEjMfTzJdGE 190
+B18 node OmJfFr37FQ9gXgqBUBFI session 9ptFwK9sD9PqtRFbp8hQ 190
+B19 node F29O9yvnZcHWr01VD26g session obzNh0lwMg7yHwO4RRob 190
+B20 node eBBFJOcKS1tR2Mj3qkNu session PwxgPNSgT77GidN5nQL6 190
+B21 node Y6IsUCvwisyrpkdbTPTr session eGUvGgg3HqNHDBw4665l 190
+B22 node ZC1YP8xXLA19cXHOoAoH session lQglpxt1i4TscJplOFr6 190
+B23 node 8RNR3g10QJzi5cuCfsWo session 0VhfDzt3CUDJ2EMrLTCw 190
+B24 node Mo3rf11Ax70kPwlIp0KI session fbSG1fbycf4zUq5OTyxK 190
+B25 node PPkVoMHnetSmQbiGgtXo session Ns4bgbyqevVt9ZFL7s1q 190
+B26 node vdztDbHonhYRzQ2B8mf1 session E6jSIGqjZcjRJeyiGd5f 190
+B27 node prTmh8p7XflxmoGsxhal session hDNcvR2kFI7WMW1jbE67 190
+B28 node HfRRP3T6v2BqQhPs9M3Q session N6zaGAMVe0crZEUI8dPK 190
+B29 node aT7XsXoVUFG9muhNA3FP session Np7jcTAPgDfokIe3yYS1 190
+B30 node O4M5dACExfW0R1Sl4dbu session OsP5TG1XXERXqP4WPwsW 190
+B32 node grXaOL9DbNJeNMvckqXl session pAT8g9d7WOl1vKEMgRNY 190
+B33 node F4Ey7xLZyzouS9I3lXT3 session Qgc2sKLFwg2pOc7nDzHn 190
+B34 node 0ufIu4KFynRN4K7a5dKx session s3uqT9JhwLzvVLcfuswG 190
+B35 node fdBBheJiLBMGL12xzDu8 session U1LekNmYj9Y02pn3RZ9C 190
+B36 node PR8h6Lx27pwDVR9A14mr session 0H5bc530YKhgjeHa8lWa 190
+B37 node CCPRBFyrKFdq1FVuSOD8 session qLEW8vKru4zOptZ0mJoo 190
+B38 node CuhbDe81lx9tUwkaxMlA session xK9XlX1m4PXihNqouwCd 190
+B39 node mYbWqZKhec25NnUwJOIj session oPDBcGhEaYZni3uk5UGf 190
+B40 node QyK5BI7Fr4St9qIGjUMn session kRSfNVffcBOVoSiF3AI9 190
+B41 node OrV5EiSTRFJDap9uSMc3 session 8cENGZ1SbJEf4TM9Znle 433 (CS1 ref)
+B42 node pUUWni5rQQsSZQ55qZxH session rgDARcly67vOdtOOsReK 190
+B43 node H4DkZYHsSCwY64TvivSL session Y7C8GJ1jzluwPudDuoop 190
+B44 node d9JqInJVvgugRY7VwfRg session 5B3wTYMDq6ILM9WhXgJa 190
+B45 node k7KeqCox1hqAlQnTwg85 session ueKjo03nke15HzRaBXTI 190
+B46 node YyLmYImUFxPB6clFqZXK session 7sBx8VQeqjCw59lGSNze 190
+B47 node UPLdgfrPF9FkFLRKTYef session oNN7a21gErl1bkOaVVhg 190
+B48 node H5jx7Wztr3StCLU2i7za session lNXSE2j45fGtbDSzp5DZ 190
+B49 node ATabgdlXULPsCtZBiWe6 session ZalDtxJbtepE7FXEBHeH 190
+B50 node XQWaHlPjXLHVpIIVVCVU session HxV5QTFt5CYk3gUhJ5fL 190
+B51 node UA58Z75iLb1mmcapiZmX session OP9gNxoFOFzqYiCJTQSd 433 (CS2 ref)
+B52 node YlFZpUSIREBTdLLmluni session 0udtyiLSI2y1me0ZaITN 190
+B53 node YuVc3VZqObOhaBuVN0xQ session pYEAnOx8hxEzE6PmfUKW 190
+B54 node P3GF3lqha80L85bxcbmW session yHp3DKGMO6JbobAzm6J4 190
+B56 node 5sC2LOQBUbsL3K6ctE3a session tEzNAhL6hzDUgHgnBjUE 190
+B57 node k8QEijrs98Olr943YVc2 session qh5oroSliHi1MukR9ppt 190
+B58 node PBl8zVcJKDjcyfSwu1Pb session KcC1G41egQnZyCMiKExx 190
+B59 node jjCk3eL9d8xGfF9yqB1i session 1b98oqF3sGyFk874qKhq 190
+B60 node MK8O3qCjybUeBRvExCxa session 6CZa62ARAH9R3Me7103h 190
+B61 node 1sDEeQuAbzpM5oNfT372 session v7UKZ50PQfJtfMs4rF33 190
+B62 node BCKp1uEwtGIt6RqdEQAE session JbdpQ6LyolqcS97yjiN3 190
+B63 node 6lVq7g674dWbfL4UvTkc session bNlzbhJmPwDmDehe6wUM 190
+B64 node HulEE8rVlqSq0ehOV1gT session i6lH6IFKY3hLc2VZPeEP 190
+B65 node rxIxzdt1eAUY9Alxb9mw session sAKQbwsQr3SbS882IuOE 190
+# images total 66 = 13,269 (B55 dropped) → Ep003 running total 46,680
