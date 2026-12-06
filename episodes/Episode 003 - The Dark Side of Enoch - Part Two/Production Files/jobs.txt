@@ -7,3 +7,21 @@ B10-noah-walks (ref CS2) node vOBO4IaLDRpWBBB8iPWZ session QkhHgIZmEZK7wGZa5k31 
 narration sample         node qYUZrq8rVp9tpWhJsiZo session EWkmKr2yyGxAgV8Fhd45 gen wuJ1CdjX5IbB3R0dhFB9 930 (eleven_v4, rgKV3eVRorUoocUYMdpB, 1 take)
 # running Ep003 total: 1,743
 public/ep003/img: NP5, B31, B10 downloaded 6 Dec; sample → Narration/sample-hard-names.mp3 (65.3 s). Sample cost 930 vs 700 planned (+230).
+
+# FULL NARRATION (eleven_v4, rgKV3eVRorUoocUYMdpB, 1 take) — 6 Dec 2026
+00-opening  node ASv4VymQ9KtC8HrLcmyk session EIydeV7BxTB92Em0meyN  984
+01-ch1      node BWExBXnLiK2qOyoY4Qfz session wibumOhP78fi8GkMVI4v  2347
+02-ch2      node h39hTseu0CmGapzPYvCc session zwt3FftHG21WAakCRiXu  2111
+03-ch3      node qfBrFwvtUmhAd2DMNsLG session xGjiOahVtQ8ojyWJhZTj  2150
+04-ch4      node QP4yCiuIxQET9Cp2qyUQ session 22ZCWDiGqUGphFLowD0H  2351
+05-ch5      node ob87iMQweXwWvuEk2dqx session QZbmjRD3d4yrvcUrQFSl  2156
+06-ch6      node rOrHsNQu4xSFiYvMx1as session 04ea2xlYL9f0FC2VnJgY  1673
+07-break    node qahWYJthpV6qtV2wTGAO session a5igvlvXCMf47m5Yf4Sf  986
+08-ch7      node 0JBnK44hUr8fqsMuhpkE session jDkIOnLRNCtgZr8xKwvR  3991
+09-ch8      node 0hnPG7H7WENSLVkJk8zS session PQqKZHLUUlwDFTyqeptt  1657
+10-ch9      node pWnizr1fmtY1RL8YrhAl session ji4XEzaAaOtxeQ0JYrfH  1958
+11-ch10     node KQUOy7Bjb7SjX97J72W9 session 3w1peLcnhAp3XgUWEJpD  1699
+12-ch11     node KLEW4K3pkqTALwUtGxPV session Kihq4DhKg0lugGxcS4GU  4219
+13-ch12     node Iyd9iSS15nQ6IwpquOJW session jgJ3YP51s6iXKRB06o5F  1641
+14-closing  node dUHupiX7sQoaGj6w5Yr0 session RBaYrT3eKk9vRs54kACa  1745
+# narration total 31,668 → Ep003 running total 33,411
