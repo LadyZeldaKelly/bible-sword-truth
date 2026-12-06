@@ -1,0 +1,3918 @@
+{
+ "fps": 24,
+ "opening": 12.18,
+ "openNames": [
+  [
+   11.06,
+   "THE ANAKIM"
+  ]
+ ],
+ "total": 2022.96,
+ "voiceEnd": 2004.16,
+ "shots": [
+  {
+   "i": 0,
+   "kind": "img",
+   "ch": 0,
+   "start": 12.18,
+   "src": "ep003/img/B03-valley-of-rephaim",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "name": "THE REPHAIM",
+   "end": 13.3
+  },
+  {
+   "i": 1,
+   "kind": "img",
+   "ch": 0,
+   "start": 13.3,
+   "src": "ep002/img/A65-og-bedstead",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "name": "KING OG OF BASHAN",
+   "end": 14.961
+  },
+  {
+   "i": 2,
+   "kind": "img",
+   "ch": 0,
+   "start": 14.961,
+   "src": "ep002/img/A66-gath-gate",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "name": "GOLIATH OF GATH",
+   "end": 16.521
+  },
+  {
+   "i": 3,
+   "kind": "img",
+   "ch": 0,
+   "start": 16.521,
+   "src": "ep003/img/B01-ark-after-flood",
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "end": 19.823
+  },
+  {
+   "i": 4,
+   "kind": "img",
+   "ch": 0,
+   "start": 19.823,
+   "src": "ep002/img/A23-the-oath",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "tag": "Part One · The Watchers",
+   "tagKind": "enoch",
+   "end": 23.984
+  },
+  {
+   "i": 5,
+   "kind": "img",
+   "ch": 0,
+   "start": 23.984,
+   "src": "ep002/img/A34-scorched-farmland",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 33.163
+  },
+  {
+   "i": 6,
+   "kind": "kjv",
+   "ch": 0,
+   "start": 33.163,
+   "ref": "Genesis 6:4 (part)",
+   "verses": [
+    [
+     "4",
+     "There were giants in the earth in those days; and also after that …"
+    ]
+   ],
+   "bg": "ep003/img/B05-men-multiply",
+   "highlight": "and also after that",
+   "end": 44.626
+  },
+  {
+   "i": 7,
+   "kind": "img",
+   "ch": 0,
+   "start": 44.626,
+   "src": "ep003/img/B42-judgment-storm-giants",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 52.308
+  },
+  {
+   "i": 8,
+   "kind": "img",
+   "ch": 0,
+   "start": 52.308,
+   "src": "ep002/img/A14-aramaic-fragments",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.35,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Illustration · Dead Sea Scrolls fragments",
+   "tagKind": "enoch",
+   "end": 59.329
+  },
+  {
+   "i": 9,
+   "kind": "presenter",
+   "ch": 0,
+   "start": 59.329,
+   "side": "right",
+   "end": 62.432
+  },
+  {
+   "i": 10,
+   "kind": "title",
+   "ch": 0,
+   "start": 62.432,
+   "bg": "ep003/img/NP5-landing-canaan-dusk",
+   "end": 68.457
+  },
+  {
+   "i": 11,
+   "kind": "img",
+   "ch": 1,
+   "start": 68.457,
+   "src": "ep003/img/B04-scribe-genesis",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "chapter": "Chapter One",
+   "chapterTitle": "And Also After That",
+   "end": 78.946
+  },
+  {
+   "i": 12,
+   "kind": "kjv",
+   "ch": 1,
+   "start": 78.946,
+   "ref": "Genesis 6:1–3",
+   "verses": [
+    [
+     "1",
+     "And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,"
+    ],
+    [
+     "2",
+     "That the sons of God saw the daughters of men that they [were] fair; and they took them wives of all which they chose."
+    ],
+    [
+     "3",
+     "And the LORD said, My spirit shall not always strive with man, for that he also [is] flesh: yet his days shall be an hundred and twenty years."
+    ]
+   ],
+   "bg": "ep003/img/B05-men-multiply",
+   "end": 105.143
+  },
+  {
+   "i": 13,
+   "kind": "kjv",
+   "ch": 1,
+   "start": 105.143,
+   "ref": "Genesis 6:4",
+   "verses": [
+    [
+     "4",
+     "There were giants in the earth in those days; and also after that, when the sons of God came in unto the daughters of men, and they bare [children] to them, the same [became] mighty men which [were] of old, men of renown."
+    ]
+   ],
+   "bg": "ep003/img/B06-mighty-men-stele",
+   "highlight": "and also after that",
+   "end": 118.497
+  },
+  {
+   "i": 14,
+   "kind": "card",
+   "ch": 1,
+   "start": 118.497,
+   "look": "list",
+   "label": "SCRIPTURE · GENESIS 6:1–4",
+   "title": "Key expressions",
+   "items": [
+    [
+     "the sons of God",
+     3.32
+    ],
+    [
+     "the daughters of men",
+     5.0
+    ],
+    [
+     "the giants",
+     6.66
+    ],
+    [
+     "the mighty men of old",
+     7.94
+    ],
+    [
+     "the men of renown",
+     9.79
+    ]
+   ],
+   "bg": "ep003/img/B05-men-multiply",
+   "end": 130.544
+  },
+  {
+   "i": 15,
+   "kind": "word",
+   "ch": 1,
+   "start": 130.544,
+   "word": "נְפִלִים",
+   "translit": "Nephilim",
+   "num": "H5303",
+   "meaning": "“giants” in Genesis 6:4 (KJV)",
+   "word2": [
+    "נָפַל",
+    "naphal",
+    "H5307",
+    "to fall"
+   ],
+   "bg": "ep003/img/B04-scribe-genesis",
+   "reveal": [
+    8.38
+   ],
+   "end": 147.913
+  },
+  {
+   "i": 16,
+   "kind": "img",
+   "ch": 1,
+   "start": 147.913,
+   "src": "ep002/img/A18-watchers-look-down",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "tag": "Interpretation · “the fallen ones”",
+   "tagKind": "interp",
+   "end": 153.435
+  },
+  {
+   "i": 17,
+   "kind": "img",
+   "ch": 1,
+   "start": 153.435,
+   "src": "ep003/img/B04-scribe-genesis",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "tag": "Origin and meaning debated",
+   "tagKind": "interp",
+   "end": 159.078
+  },
+  {
+   "i": 18,
+   "kind": "word",
+   "ch": 1,
+   "start": 159.078,
+   "word": "גִּבּוֹר",
+   "translit": "gibbor",
+   "num": "H1368",
+   "meaning": "a mighty man, a warrior; strength, power",
+   "lines": [
+    "Genesis 6:4 · “mighty men”"
+   ],
+   "bg": "ep003/img/B06-mighty-men-stele",
+   "end": 172.303
+  },
+  {
+   "i": 19,
+   "kind": "img",
+   "ch": 1,
+   "start": 172.303,
+   "src": "ep003/img/B06-mighty-men-stele",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "pan": [
+    0.3,
+    0.7
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 187.812
+  },
+  {
+   "i": 20,
+   "kind": "kjv",
+   "ch": 1,
+   "start": 187.812,
+   "ref": "Genesis 6:4 (part)",
+   "verses": [
+    [
+     "4",
+     "There were giants in the earth in those days; and also after that …"
+    ]
+   ],
+   "bg": "ep003/img/B07-after-that-crossroads",
+   "highlight": "and also after that",
+   "end": 191.936
+  },
+  {
+   "i": 21,
+   "kind": "card",
+   "ch": 1,
+   "start": 191.936,
+   "look": "interp",
+   "label": "INTERPRETATIONS · NOT SETTLED BY THE TEXT",
+   "title": "“And also after that”",
+   "items": [
+    [
+     "More than once?",
+     0.0
+    ],
+    [
+     "Continued after the first events?",
+     4.08
+    ],
+    [
+     "Appeared again after the Flood?",
+     8.41
+    ]
+   ],
+   "bg": "ep003/img/B07-after-that-crossroads",
+   "end": 203.958
+  },
+  {
+   "i": 22,
+   "kind": "img",
+   "ch": 1,
+   "start": 203.958,
+   "src": "ep003/img/B07-after-that-crossroads",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 208.121
+  },
+  {
+   "i": 23,
+   "kind": "img",
+   "ch": 1,
+   "start": 208.121,
+   "src": "ep002/img/A64-spies-canaan",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "end": 215.966
+  },
+  {
+   "i": 24,
+   "kind": "img",
+   "ch": 2,
+   "start": 215.966,
+   "src": "ep002/img/A21-two-hundred-arrive",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "tag": "1 Enoch · the Book of the Watchers",
+   "tagKind": "enoch",
+   "chapter": "Chapter Two",
+   "chapterTitle": "The Watchers and the Judgment",
+   "end": 223.712
+  },
+  {
+   "i": 25,
+   "kind": "img",
+   "ch": 2,
+   "start": 223.712,
+   "src": "ep002/img/A23-the-oath",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "tag": "1 Enoch 6",
+   "tagKind": "enoch",
+   "end": 232.119
+  },
+  {
+   "i": 26,
+   "kind": "img",
+   "ch": 2,
+   "start": 232.119,
+   "src": "ep002/img/A32-giants-emerge",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "end": 235.221
+  },
+  {
+   "i": 27,
+   "kind": "img",
+   "ch": 2,
+   "start": 235.221,
+   "src": "ep002/img/A33-emptied-granaries",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "tag": "1 Enoch 7",
+   "tagKind": "enoch",
+   "end": 240.865
+  },
+  {
+   "i": 28,
+   "kind": "img",
+   "ch": 2,
+   "start": 240.865,
+   "src": "ep002/img/A34-scorched-farmland",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.25,
+    0.6
+   ],
+   "end": 248.131
+  },
+  {
+   "i": 29,
+   "kind": "img",
+   "ch": 2,
+   "start": 248.131,
+   "src": "ep002/img/A46-cry-to-gates",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "tag": "1 Enoch 9",
+   "tagKind": "enoch",
+   "end": 252.894
+  },
+  {
+   "i": 30,
+   "kind": "img",
+   "ch": 2,
+   "start": 252.894,
+   "src": "ep002/img/A47-raphael-binds-azazel",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "tag": "1 Enoch 10",
+   "tagKind": "enoch",
+   "end": 261.462
+  },
+  {
+   "i": 31,
+   "kind": "img",
+   "ch": 2,
+   "start": 261.462,
+   "src": "ep002/img/A62-storm-over-ark",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 265.323
+  },
+  {
+   "i": 32,
+   "kind": "card",
+   "ch": 2,
+   "start": 265.323,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Genesis 6",
+     "label": "SCRIPTURE",
+     "lines": [
+      "a brief account"
+     ],
+     "at": 0.0
+    },
+    {
+     "head": "1 Enoch 6–10",
+     "label": "ANCIENT WRITING",
+     "lines": [
+      "a more elaborate account"
+     ],
+     "at": 1.6
+    }
+   ],
+   "foot": [
+    "Recognizable parallels",
+    4.22
+   ],
+   "bg": "ep002/img/A62-storm-over-ark",
+   "end": 273.346
+  },
+  {
+   "i": 33,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 273.346,
+   "ref": "Genesis 6:11–12",
+   "verses": [
+    [
+     "11",
+     "The earth also was corrupt before God, and the earth was filled with violence."
+    ],
+    [
+     "12",
+     "And God looked upon the earth, and, behold, it was corrupt; for all flesh had corrupted his way upon the earth."
+    ]
+   ],
+   "bg": "ep002/img/A40-violence-distant",
+   "end": 289.862
+  },
+  {
+   "i": 34,
+   "kind": "card",
+   "ch": 2,
+   "start": 289.862,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Genesis",
+     "label": "SCRIPTURE",
+     "lines": [
+      "corruption",
+      "violence",
+      "divine judgment"
+     ],
+     "at": 0.0
+    },
+    {
+     "head": "1 Enoch",
+     "label": "ANCIENT WRITING",
+     "lines": [
+      "expands upon",
+      "the circumstances"
+     ],
+     "at": 5.0
+    }
+   ],
+   "bg": "ep002/img/A40-violence-distant",
+   "end": 299.584
+  },
+  {
+   "i": 35,
+   "kind": "library",
+   "ch": 2,
+   "start": 299.584,
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "end": 309.485
+  },
+  {
+   "i": 36,
+   "kind": "card",
+   "ch": 2,
+   "start": 309.485,
+   "look": "section",
+   "label": "1 ENOCH · CANON",
+   "title": "1 Enoch",
+   "lines": [
+    "Scripture in the Ethiopian Orthodox Tewahedo tradition",
+    "Not in the canon used by most other Christian traditions"
+   ],
+   "bg": "ep003/img/B09-qumran-cliffs-day",
+   "end": 325.224
+  },
+  {
+   "i": 37,
+   "kind": "img",
+   "ch": 2,
+   "start": 325.224,
+   "src": "ep003/img/B09-qumran-cliffs-day",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "tag": "Illustration · Qumran, near the Dead Sea",
+   "tagKind": "enoch",
+   "end": 333.708
+  },
+  {
+   "i": 38,
+   "kind": "img",
+   "ch": 2,
+   "start": 333.708,
+   "src": "ep002/img/A13-qumran-cave-night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 344.292
+  },
+  {
+   "i": 39,
+   "kind": "img",
+   "ch": 3,
+   "start": 344.292,
+   "src": "ep003/img/B10-noah-walks",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "chapter": "Chapter Three",
+   "chapterTitle": "Noah and the Eight Survivors",
+   "end": 350.556
+  },
+  {
+   "i": 40,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 350.556,
+   "ref": "Genesis 6:9",
+   "verses": [
+    [
+     "9",
+     "These [are] the generations of Noah: Noah was a just man [and] perfect in his generations, [and] Noah walked with God."
+    ]
+   ],
+   "bg": "ep003/img/B10-noah-walks",
+   "highlight": "perfect in his generations",
+   "end": 365.819
+  },
+  {
+   "i": 41,
+   "kind": "note",
+   "ch": 3,
+   "start": 365.819,
+   "side": "right",
+   "word": "תָּמִים",
+   "translit": "tāmîm (tamim)",
+   "num": "H8549",
+   "meaning": "complete, sound, blameless, without blemish",
+   "lines": [
+    "Genesis 6:9 · “perfect in his generations”"
+   ],
+   "end": 377.729
+  },
+  {
+   "i": 42,
+   "kind": "img",
+   "ch": 3,
+   "start": 377.729,
+   "src": "ep002/img/A59-noah-prays-roof",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "tag": "Interpretation",
+   "tagKind": "interp",
+   "end": 397.742
+  },
+  {
+   "i": 43,
+   "kind": "card",
+   "ch": 3,
+   "start": 397.742,
+   "look": "interp",
+   "label": "TAMIM · STRONG'S H8549",
+   "title": "Used elsewhere in Scripture for …",
+   "items": [
+    [
+     "moral integrity",
+     3.38
+    ],
+    [
+     "physical soundness",
+     5.08
+    ]
+   ],
+   "foot": [
+    "The word itself does not establish an uncorrupted genetic bloodline.",
+    6.69
+   ],
+   "bg": "ep002/img/A59-noah-prays-roof",
+   "end": 409.709
+  },
+  {
+   "i": 44,
+   "kind": "img",
+   "ch": 3,
+   "start": 409.709,
+   "src": "ep003/img/B10-noah-walks",
+   "zoom": [
+    1.3,
+    1.22
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "tag": "An interpretation — not an explicit statement",
+   "tagKind": "interp",
+   "end": 414.71
+  },
+  {
+   "i": 45,
+   "kind": "img",
+   "ch": 3,
+   "start": 414.71,
+   "src": "ep003/img/B11-eight-on-deck",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 418.952
+  },
+  {
+   "i": 46,
+   "kind": "card",
+   "ch": 3,
+   "start": 418.952,
+   "look": "names",
+   "label": "SCRIPTURE · GENESIS 7:13 · 1 PETER 3:20",
+   "title": "Eight aboard the ark",
+   "items": [
+    [
+     "Noah",
+     0.0
+    ],
+    [
+     "his wife",
+     0.74
+    ],
+    [
+     "Shem, Ham and Japheth",
+     1.72
+    ],
+    [
+     "their three wives",
+     4.84
+    ]
+   ],
+   "bg": "ep003/img/B11-eight-on-deck",
+   "end": 425.454
+  },
+  {
+   "i": 47,
+   "kind": "img",
+   "ch": 3,
+   "start": 425.454,
+   "src": "ep003/img/B12-four-women-lamplight",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 433.401
+  },
+  {
+   "i": 48,
+   "kind": "img",
+   "ch": 3,
+   "start": 433.401,
+   "src": "ep003/img/B12-four-women-lamplight",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "tag": "Speculation",
+   "tagKind": "interp",
+   "end": 440.665
+  },
+  {
+   "i": 49,
+   "kind": "card",
+   "ch": 3,
+   "start": 440.665,
+   "look": "question",
+   "lines": [
+    "The absence of a genealogy is not evidence that such ancestry existed."
+   ],
+   "bg": "ep003/img/B12-four-women-lamplight",
+   "end": 445.667
+  },
+  {
+   "i": 50,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 445.667,
+   "ref": "Genesis 7:23",
+   "verses": [
+    [
+     "23",
+     "And every living substance was destroyed which was upon the face of the ground, both man, and cattle, and the creeping things, and the fowl of the heaven; and they were destroyed from the earth: and Noah only remained [alive], and they that [were] with him in the ark."
+    ]
+   ],
+   "bg": "ep003/img/B13-waters-cover",
+   "highlight": "and Noah only remained [alive]",
+   "end": 465.175
+  },
+  {
+   "i": 51,
+   "kind": "img",
+   "ch": 3,
+   "start": 465.175,
+   "src": "ep003/img/B13-waters-cover",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 468.257
+  },
+  {
+   "i": 52,
+   "kind": "img",
+   "ch": 3,
+   "start": 468.257,
+   "src": "ep002/img/A63-ark-at-rest",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "end": 474.98
+  },
+  {
+   "i": 53,
+   "kind": "img",
+   "ch": 3,
+   "start": 474.98,
+   "src": "ep003/img/B01-ark-after-flood",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "focus": [
+    0.8,
+    0.35
+   ],
+   "end": 479.683
+  },
+  {
+   "i": 54,
+   "kind": "img",
+   "ch": 4,
+   "start": 479.683,
+   "src": "ep003/img/B14-moses-sends-twelve",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Numbers 13",
+   "tagKind": "scripture",
+   "chapter": "Chapter Four",
+   "chapterTitle": "The Twelve Spies",
+   "end": 490.303
+  },
+  {
+   "i": 55,
+   "kind": "img",
+   "ch": 4,
+   "start": 490.303,
+   "src": "ep003/img/B15-spies-overlook",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 497.007
+  },
+  {
+   "i": 56,
+   "kind": "card",
+   "ch": 4,
+   "start": 497.007,
+   "look": "list",
+   "label": "SCRIPTURE · NUMBERS 13:18–20",
+   "title": "The spies' questions",
+   "items": [
+    [
+     "Strong or weak?",
+     0.0
+    ],
+    [
+     "Few or many?",
+     2.18
+    ],
+    [
+     "Fortified cities?",
+     4.0
+    ],
+    [
+     "Fertile land?",
+     5.86
+    ]
+   ],
+   "bg": "ep003/img/B15-spies-overlook",
+   "end": 504.612
+  },
+  {
+   "i": 57,
+   "kind": "img",
+   "ch": 4,
+   "start": 504.612,
+   "src": "ep003/img/B16-eshcol-grapes",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Numbers 13:23–25",
+   "tagKind": "scripture",
+   "end": 515.699
+  },
+  {
+   "i": 58,
+   "kind": "img",
+   "ch": 4,
+   "start": 515.699,
+   "src": "ep003/img/B17-walled-cities",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "end": 518.483
+  },
+  {
+   "i": 59,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 518.483,
+   "ref": "Numbers 13:28",
+   "verses": [
+    [
+     "28",
+     "Nevertheless the people [be] strong that dwell in the land, and the cities [are] walled, [and] very great: and moreover we saw the children of Anak there."
+    ]
+   ],
+   "bg": "ep003/img/B17-walled-cities",
+   "highlight": "the children of Anak",
+   "end": 533.592
+  },
+  {
+   "i": 60,
+   "kind": "img",
+   "ch": 4,
+   "start": 533.592,
+   "src": "ep003/img/B02-anakim-hebron",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "The Anakim · Hebron",
+   "tagKind": "scripture",
+   "end": 541.617
+  },
+  {
+   "i": 61,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 541.617,
+   "ref": "Numbers 13:33",
+   "verses": [
+    [
+     "33",
+     "And there we saw the giants, the sons of Anak, [which come] of the giants: and we were in our own sight as grasshoppers, and so we were in their sight."
+    ]
+   ],
+   "bg": "ep003/img/B18-anakim-at-gate",
+   "highlight": "the giants",
+   "strongs": [
+    "נְפִלִים",
+    "Nephilim",
+    "H5303",
+    "the word of Genesis 6:4"
+   ],
+   "end": 554.952
+  },
+  {
+   "i": 62,
+   "kind": "card",
+   "ch": 4,
+   "start": 554.952,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Genesis 6:4",
+     "label": "SCRIPTURE · BEFORE THE FLOOD",
+     "lines": [
+      "“There were giants",
+      "in the earth …”"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "Numbers 13:33",
+     "label": "SCRIPTURE · AFTER THE FLOOD",
+     "lines": [
+      "“And there we saw",
+      "the giants …”"
+     ],
+     "at": 2.56,
+     "kind": "scripture"
+    }
+   ],
+   "foot": [
+    "Nephilim — only these two verses in the Hebrew Bible",
+    7.3
+   ],
+   "bg": "ep003/img/B18-anakim-at-gate",
+   "end": 567.481
+  },
+  {
+   "i": 63,
+   "kind": "img",
+   "ch": 4,
+   "start": 567.481,
+   "src": "ep003/img/B05-men-multiply",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Before the Flood",
+   "tagKind": "scripture",
+   "end": 570.964
+  },
+  {
+   "i": 64,
+   "kind": "img",
+   "ch": 4,
+   "start": 570.964,
+   "src": "ep003/img/B18-anakim-at-gate",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "tag": "After the Flood",
+   "tagKind": "scripture",
+   "end": 574.692
+  },
+  {
+   "i": 65,
+   "kind": "img",
+   "ch": 4,
+   "start": 574.692,
+   "src": "ep003/img/B15-spies-overlook",
+   "zoom": [
+    1.25,
+    1.3
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "end": 581.277
+  },
+  {
+   "i": 66,
+   "kind": "img",
+   "ch": 4,
+   "start": 581.277,
+   "src": "ep003/img/B21-caleb-joshua",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Caleb and Joshua · Numbers 13:30 · 14:6–9",
+   "tagKind": "scripture",
+   "end": 587.082
+  },
+  {
+   "i": 67,
+   "kind": "img",
+   "ch": 4,
+   "start": 587.082,
+   "src": "ep003/img/B20-evil-report",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 595.688
+  },
+  {
+   "i": 68,
+   "kind": "img",
+   "ch": 4,
+   "start": 595.688,
+   "src": "ep003/img/B20-evil-report",
+   "zoom": [
+    1.28,
+    1.34
+   ],
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "tag": "“an evil report” · Numbers 13:32",
+   "tagKind": "scripture",
+   "end": 603.67
+  },
+  {
+   "i": 69,
+   "kind": "img",
+   "ch": 4,
+   "start": 603.67,
+   "src": "ep003/img/B02-anakim-hebron",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "end": 608.432
+  },
+  {
+   "i": 70,
+   "kind": "img",
+   "ch": 4,
+   "start": 608.432,
+   "src": "ep003/img/B19-grasshopper-scale",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "tag": "“as grasshoppers” · Numbers 13:33",
+   "tagKind": "scripture",
+   "end": 614.895
+  },
+  {
+   "i": 71,
+   "kind": "card",
+   "ch": 4,
+   "start": 614.895,
+   "look": "questions",
+   "items": [
+    [
+     "An actual ancestral connection to the Nephilim?",
+     0.0
+    ],
+    [
+     "Or the reputation of those ancient beings?",
+     4.38
+    ]
+   ],
+   "foot": [
+    "The passage raises the question. It does not resolve it.",
+    10.74
+   ],
+   "bg": "ep003/img/B19-grasshopper-scale",
+   "end": 631.533
+  },
+  {
+   "i": 72,
+   "kind": "map",
+   "ch": 5,
+   "start": 631.533,
+   "m": "peoples",
+   "reveal": [
+    3.0,
+    4.6,
+    6.2,
+    7.8
+   ],
+   "chapter": "Chapter Five",
+   "chapterTitle": "The Many Names of the Giants",
+   "end": 643.263
+  },
+  {
+   "i": 73,
+   "kind": "img",
+   "ch": 5,
+   "start": 643.263,
+   "src": "ep003/img/B02-anakim-hebron",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Anakim · Hebron and southern Canaan",
+   "tagKind": "scripture",
+   "end": 656.093
+  },
+  {
+   "i": 74,
+   "kind": "img",
+   "ch": 5,
+   "start": 656.093,
+   "src": "ep003/img/B22-moab-plateau-emim",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Emim · Moab",
+   "tagKind": "scripture",
+   "end": 658.513
+  },
+  {
+   "i": 75,
+   "kind": "kjv",
+   "ch": 5,
+   "start": 658.513,
+   "ref": "Deuteronomy 2:10–11",
+   "verses": [
+    [
+     "10",
+     "The Emims dwelt therein in times past, a people great, and many, and tall, as the Anakims;"
+    ],
+    [
+     "11",
+     "Which also were accounted giants, as the Anakims; but the Moabites call them Emims."
+    ]
+   ],
+   "bg": "ep003/img/B22-moab-plateau-emim",
+   "highlight": "the Moabites call them Emims",
+   "end": 680.597
+  },
+  {
+   "i": 76,
+   "kind": "img",
+   "ch": 5,
+   "start": 680.597,
+   "src": "ep003/img/B23-ammon-ruins-zamzummim",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Zamzummim · Ammon",
+   "tagKind": "scripture",
+   "end": 683.777
+  },
+  {
+   "i": 77,
+   "kind": "kjv",
+   "ch": 5,
+   "start": 683.777,
+   "ref": "Deuteronomy 2:20–21",
+   "verses": [
+    [
+     "20",
+     "(That also was accounted a land of giants: giants dwelt therein in old time; and the Ammonites call them Zamzummims;"
+    ],
+    [
+     "21",
+     "A people great, and many, and tall, as the Anakims; but the LORD destroyed them before them; and they succeeded them, and dwelt in their stead:"
+    ]
+   ],
+   "bg": "ep003/img/B23-ammon-ruins-zamzummim",
+   "highlight": "the Ammonites call them Zamzummims",
+   "end": 705.284
+  },
+  {
+   "i": 78,
+   "kind": "img",
+   "ch": 5,
+   "start": 705.284,
+   "src": "ep003/img/B23-ammon-ruins-zamzummim",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "end": 715.73
+  },
+  {
+   "i": 79,
+   "kind": "img",
+   "ch": 5,
+   "start": 715.73,
+   "src": "ep003/img/B03-valley-of-rephaim",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Rephaim",
+   "tagKind": "scripture",
+   "end": 717.593
+  },
+  {
+   "i": 80,
+   "kind": "word",
+   "ch": 5,
+   "start": 717.593,
+   "word": "רְפָאִים",
+   "translit": "Rephaim",
+   "num": "H7497",
+   "meaning": "an ancient people of great stature",
+   "word2": [
+    "",
+    "related terms",
+    "",
+    "the departed dead"
+   ],
+   "bg": "ep003/img/B24-dolmens-bashan",
+   "reveal": [
+    11.56
+   ],
+   "end": 734.196
+  },
+  {
+   "i": 81,
+   "kind": "img",
+   "ch": 5,
+   "start": 734.196,
+   "src": "ep003/img/B24-dolmens-bashan",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 743.818
+  },
+  {
+   "i": 82,
+   "kind": "note",
+   "ch": 5,
+   "start": 743.818,
+   "side": "left",
+   "title": "“Giants” in the King James Bible",
+   "meaning": "One English word — several Hebrew names",
+   "lines": [
+    "Nephilim · Anakim · Emim · Zamzummim · Rephaim"
+   ],
+   "end": 753.931
+  },
+  {
+   "i": 83,
+   "kind": "card",
+   "ch": 5,
+   "start": 753.931,
+   "look": "names",
+   "label": "SCRIPTURE · WHERE THE NAMES APPEAR",
+   "title": "Related — not one identical population",
+   "items": [
+    [
+     "Nephilim — Genesis 6:4 · Numbers 13:33",
+     0.4
+    ],
+    [
+     "Anakim — Hebron · Numbers 13",
+     1.6
+    ],
+    [
+     "Emim — Moab · Deuteronomy 2:10–11",
+     2.8
+    ],
+    [
+     "Zamzummim — Ammon · Deuteronomy 2:20–21",
+     4.0
+    ],
+    [
+     "Rephaim — Bashan · Deuteronomy 3:11",
+     5.2
+    ]
+   ],
+   "bg": "ep003/img/B24-dolmens-bashan",
+   "end": 764.3
+  },
+  {
+   "i": 84,
+   "kind": "presenter",
+   "ch": 5,
+   "start": 764.3,
+   "side": "right",
+   "end": 773.317
+  },
+  {
+   "i": 85,
+   "kind": "img",
+   "ch": 6,
+   "start": 773.317,
+   "src": "ep003/img/B25-bashan-plateau",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.3,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Six",
+   "chapterTitle": "King Og of Bashan",
+   "end": 779.081
+  },
+  {
+   "i": 86,
+   "kind": "img",
+   "ch": 6,
+   "start": 779.081,
+   "src": "ep003/img/B25-bashan-plateau",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "tag": "Bashan · east of the Jordan",
+   "tagKind": "scripture",
+   "end": 783.783
+  },
+  {
+   "i": 87,
+   "kind": "img",
+   "ch": 6,
+   "start": 783.783,
+   "src": "ep003/img/B29-israel-march-bashan",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 788.426
+  },
+  {
+   "i": 88,
+   "kind": "img",
+   "ch": 6,
+   "start": 788.426,
+   "src": "ep003/img/B26-og-throne",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 795.21
+  },
+  {
+   "i": 89,
+   "kind": "kjv",
+   "ch": 6,
+   "start": 795.21,
+   "ref": "Deuteronomy 3:11",
+   "verses": [
+    [
+     "11",
+     "For only Og king of Bashan remained of the remnant of giants; behold, his bedstead [was] a bedstead of iron; [is] it not in Rabbath of the children of Ammon? nine cubits [was] the length thereof, and four cubits the breadth of it, after the cubit of a man."
+    ]
+   ],
+   "bg": "ep002/img/A65-og-bedstead",
+   "highlight": "nine cubits [was] the length thereof, and four cubits the breadth of it",
+   "end": 812.409
+  },
+  {
+   "i": 90,
+   "kind": "bed",
+   "ch": 6,
+   "start": 812.409,
+   "reveal": [
+    2.1,
+    3.98,
+    16.66
+   ],
+   "end": 832.65
+  },
+  {
+   "i": 91,
+   "kind": "img",
+   "ch": 6,
+   "start": 832.65,
+   "src": "ep003/img/B26-og-throne",
+   "zoom": [
+    1.2,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "The bedstead's dimensions — not the man's",
+   "tagKind": "interp",
+   "end": 845.459
+  },
+  {
+   "i": 92,
+   "kind": "card",
+   "ch": 6,
+   "start": 845.459,
+   "look": "list",
+   "label": "MEASUREMENT",
+   "title": "The cubit",
+   "items": [
+    [
+     "a forearm's length, elbow to fingertip",
+     0.3
+    ],
+    [
+     "18 inches = a conventional estimate",
+     0.9
+    ],
+    [
+     "lengths varied by time and place",
+     1.5
+    ]
+   ],
+   "bg": "ep002/img/A65-og-bedstead",
+   "end": 847.961
+  },
+  {
+   "i": 93,
+   "kind": "img",
+   "ch": 6,
+   "start": 847.961,
+   "src": "ep003/img/B28-funerary-chamber",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Some scholars: a funerary object?",
+   "tagKind": "interp",
+   "end": 856.058
+  },
+  {
+   "i": 94,
+   "kind": "img",
+   "ch": 6,
+   "start": 856.058,
+   "src": "ep003/img/B27-rabbah-ammon",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Rabbath of the children of Ammon",
+   "tagKind": "scripture",
+   "end": 864.062
+  },
+  {
+   "i": 95,
+   "kind": "img",
+   "ch": 6,
+   "start": 864.062,
+   "src": "ep003/img/B24-dolmens-bashan",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "tag": "Og · the remnant of the Rephaim",
+   "tagKind": "scripture",
+   "end": 874.708
+  },
+  {
+   "i": 96,
+   "kind": "img",
+   "ch": 6,
+   "start": 874.708,
+   "src": "ep002/img/A66-gath-gate",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "end": 881.072
+  },
+  {
+   "i": 97,
+   "kind": "presenter",
+   "ch": 7,
+   "start": 881.072,
+   "side": "right",
+   "warm": true,
+   "end": 888.683
+  },
+  {
+   "i": 98,
+   "kind": "library",
+   "ch": 7,
+   "start": 888.683,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "warm": true,
+   "end": 898.869
+  },
+  {
+   "i": 99,
+   "kind": "presenter",
+   "ch": 7,
+   "start": 898.869,
+   "side": "left",
+   "warm": true,
+   "end": 909.785
+  },
+  {
+   "i": 100,
+   "kind": "presenter",
+   "ch": 7,
+   "start": 909.785,
+   "side": "left",
+   "warm": true,
+   "stay": true,
+   "promo": "subscribe",
+   "end": 918.99
+  },
+  {
+   "i": 101,
+   "kind": "presenter",
+   "ch": 7,
+   "start": 918.99,
+   "side": "left",
+   "warm": true,
+   "stay": true,
+   "promo": "like",
+   "end": 927.895
+  },
+  {
+   "i": 102,
+   "kind": "presenter",
+   "ch": 7,
+   "start": 927.895,
+   "side": "left",
+   "warm": true,
+   "stay": true,
+   "promo": "comments",
+   "end": 930.937
+  },
+  {
+   "i": 103,
+   "kind": "presenter",
+   "ch": 7,
+   "start": 930.937,
+   "side": "left",
+   "warm": true,
+   "stay": true,
+   "promo": "question",
+   "end": 934.039
+  },
+  {
+   "i": 104,
+   "kind": "library",
+   "ch": 7,
+   "start": 934.039,
+   "zoom": [
+    1.12,
+    1.4
+   ],
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "end": 938.237
+  },
+  {
+   "i": 105,
+   "kind": "img",
+   "ch": 8,
+   "start": 938.237,
+   "src": "ep003/img/B30-elah-two-hills",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.3,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Seven",
+   "chapterTitle": "Goliath and the Giants of Gath",
+   "end": 943.758
+  },
+  {
+   "i": 106,
+   "kind": "img",
+   "ch": 8,
+   "start": 943.758,
+   "src": "ep003/img/B31-goliath-low",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "end": 954.72
+  },
+  {
+   "i": 107,
+   "kind": "img",
+   "ch": 8,
+   "start": 954.72,
+   "src": "ep002/img/A66-gath-gate",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Gath",
+   "tagKind": "scripture",
+   "end": 965.706
+  },
+  {
+   "i": 108,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 965.706,
+   "ref": "1 Samuel 17:4",
+   "verses": [
+    [
+     "4",
+     "And there went out a champion out of the camp of the Philistines, named Goliath, of Gath, whose height [was] six cubits and a span."
+    ]
+   ],
+   "bg": "ep003/img/B31-goliath-low",
+   "highlight": "six cubits and a span",
+   "end": 977.655
+  },
+  {
+   "i": 109,
+   "kind": "bars",
+   "ch": 8,
+   "start": 977.655,
+   "stage": 1,
+   "end": 984.821
+  },
+  {
+   "i": 110,
+   "kind": "img",
+   "ch": 8,
+   "start": 984.821,
+   "src": "ep003/img/B32-scribe-copies-samuel",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Illustration · 4QSamᵃ, Dead Sea Scrolls",
+   "tagKind": "enoch",
+   "end": 997.862
+  },
+  {
+   "i": 111,
+   "kind": "bars",
+   "ch": 8,
+   "start": 997.862,
+   "stage": 2,
+   "reveal": [
+    6.34,
+    15.38
+   ],
+   "end": 1023.739
+  },
+  {
+   "i": 112,
+   "kind": "card",
+   "ch": 8,
+   "start": 1023.739,
+   "look": "names",
+   "label": "SCRIPTURE · 2 SAMUEL 21 · 1 CHRONICLES 20",
+   "title": "Warriors associated with the giants of Gath",
+   "items": [
+    [
+     "Ishbi-benob",
+     0.8
+    ],
+    [
+     "Saph (Sippai)",
+     1.6
+    ],
+    [
+     "Lahmi, the brother of Goliath",
+     2.4
+    ],
+    [
+     "a man with six fingers and six toes",
+     3.2
+    ]
+   ],
+   "bg": "ep002/img/A66-gath-gate",
+   "end": 1032.562
+  },
+  {
+   "i": 113,
+   "kind": "img",
+   "ch": 8,
+   "start": 1032.562,
+   "src": "ep003/img/B33-ishbi-benob",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Ishbi-benob · 2 Samuel 21:16–17",
+   "tagKind": "scripture",
+   "end": 1044.385
+  },
+  {
+   "i": 114,
+   "kind": "img",
+   "ch": 8,
+   "start": 1044.385,
+   "src": "ep003/img/B34-gob-battle",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Saph · Sippai (1 Chronicles 20:4) · Sibbechai",
+   "tagKind": "scripture",
+   "end": 1053.111
+  },
+  {
+   "i": 115,
+   "kind": "img",
+   "ch": 8,
+   "start": 1053.111,
+   "src": "ep003/img/B35-elhanan-lahmi",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Lahmi · Elhanan · 1 Chronicles 20:5",
+   "tagKind": "scripture",
+   "end": 1060.737
+  },
+  {
+   "i": 116,
+   "kind": "note",
+   "ch": 8,
+   "start": 1060.737,
+   "side": "left",
+   "title": "Elhanan and Goliath",
+   "meaning": "2 Samuel 21:19 · 1 Chronicles 20:5",
+   "lines": [],
+   "end": 1062.879
+  },
+  {
+   "i": 117,
+   "kind": "elhanan",
+   "ch": 8,
+   "start": 1062.879,
+   "stage": 1,
+   "reveal": [
+    6.71,
+    10.99
+   ],
+   "end": 1083.923
+  },
+  {
+   "i": 118,
+   "kind": "img",
+   "ch": 8,
+   "start": 1083.923,
+   "src": "ep003/img/B35-elhanan-lahmi",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "tag": "The Hebrew text of 2 Samuel 21:19",
+   "tagKind": "scripture",
+   "end": 1089.766
+  },
+  {
+   "i": 119,
+   "kind": "elhanan",
+   "ch": 8,
+   "start": 1089.766,
+   "stage": 2,
+   "reveal": [
+    5.52
+   ],
+   "end": 1104.687
+  },
+  {
+   "i": 120,
+   "kind": "img",
+   "ch": 8,
+   "start": 1104.687,
+   "src": "ep003/img/B32-scribe-copies-samuel",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "tag": "One proposed explanation — debated",
+   "tagKind": "interp",
+   "end": 1110.65
+  },
+  {
+   "i": 121,
+   "kind": "presenter",
+   "ch": 8,
+   "start": 1110.65,
+   "side": "right",
+   "end": 1122.576
+  },
+  {
+   "i": 122,
+   "kind": "img",
+   "ch": 8,
+   "start": 1122.576,
+   "src": "ep003/img/B36-man-of-stature-gath",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1128.079
+  },
+  {
+   "i": 123,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 1128.079,
+   "ref": "2 Samuel 21:20",
+   "verses": [
+    [
+     "20",
+     "And there was yet a battle in Gath, where was a man of [great] stature, that had on every hand six fingers, and on every foot six toes, four and twenty in number; and he also was born to the giant."
+    ]
+   ],
+   "bg": "ep003/img/B36-man-of-stature-gath",
+   "highlight": "six fingers, and on every foot six toes",
+   "end": 1145.778
+  },
+  {
+   "i": 124,
+   "kind": "six",
+   "ch": 8,
+   "start": 1145.778,
+   "reveal": [
+    5.38,
+    8.71
+   ],
+   "end": 1159.195
+  },
+  {
+   "i": 125,
+   "kind": "img",
+   "ch": 8,
+   "start": 1159.195,
+   "src": "ep003/img/B36-man-of-stature-gath",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "end": 1166.878
+  },
+  {
+   "i": 126,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 1166.878,
+   "ref": "2 Samuel 21:22",
+   "verses": [
+    [
+     "22",
+     "These four were born to the giant in Gath, and fell by the hand of David, and by the hand of his servants."
+    ]
+   ],
+   "bg": "ep003/img/B37-fallen-standards",
+   "highlight": "These four were born to the giant in Gath",
+   "end": 1169.299
+  },
+  {
+   "i": 127,
+   "kind": "img",
+   "ch": 8,
+   "start": 1169.299,
+   "src": "ep003/img/B37-fallen-standards",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "pan": [
+    0.6,
+    0.4
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1188.884
+  },
+  {
+   "i": 128,
+   "kind": "img",
+   "ch": 9,
+   "start": 1188.884,
+   "src": "ep003/img/B09-qumran-cliffs-day",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "chapter": "Chapter Eight",
+   "chapterTitle": "The Book of Giants",
+   "end": 1195.387
+  },
+  {
+   "i": 129,
+   "kind": "img",
+   "ch": 9,
+   "start": 1195.387,
+   "src": "ep002/img/A37-book-of-giants-fragment",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Illustration · the Book of Giants, Qumran",
+   "tagKind": "enoch",
+   "end": 1203.411
+  },
+  {
+   "i": 130,
+   "kind": "card",
+   "ch": 9,
+   "start": 1203.411,
+   "look": "section",
+   "label": "DEAD SEA SCROLLS · ARAMAIC",
+   "title": "The Book of Giants",
+   "lines": [
+    "a distinct ancient work",
+    "part of the wider Enochic tradition"
+   ],
+   "bg": "ep002/img/A37-book-of-giants-fragment",
+   "end": 1212.215
+  },
+  {
+   "i": 131,
+   "kind": "card",
+   "ch": 9,
+   "start": 1212.215,
+   "look": "names",
+   "label": "ARAMAIC MANUSCRIPTS · QUMRAN",
+   "items": [
+    [
+     "4Q203",
+     4.99
+    ],
+    [
+     "4Q530",
+     6.97
+    ],
+    [
+     "4Q531",
+     8.71
+    ]
+   ],
+   "bg": "ep002/img/A37-book-of-giants-fragment",
+   "end": 1223.269
+  },
+  {
+   "i": 132,
+   "kind": "img",
+   "ch": 9,
+   "start": 1223.269,
+   "src": "ep002/img/A32-giants-emerge",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "end": 1236.673
+  },
+  {
+   "i": 133,
+   "kind": "img",
+   "ch": 9,
+   "start": 1236.673,
+   "src": "ep003/img/B38-giants-dreams-fire",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1239.414
+  },
+  {
+   "i": 134,
+   "kind": "img",
+   "ch": 9,
+   "start": 1239.414,
+   "src": "ep003/img/B39-dream-garden-uprooted",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1243.155
+  },
+  {
+   "i": 135,
+   "kind": "img",
+   "ch": 9,
+   "start": 1243.155,
+   "src": "ep003/img/B40-dream-tablet-water",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "The manuscripts are fragmentary",
+   "tagKind": "interp",
+   "end": 1257.389
+  },
+  {
+   "i": 136,
+   "kind": "card",
+   "ch": 9,
+   "start": 1257.389,
+   "look": "names",
+   "label": "THE BOOK OF GIANTS · NAMES IN THE FRAGMENTS",
+   "items": [
+    [
+     "Ohyah",
+     3.04
+    ],
+    [
+     "Hahyah",
+     3.76
+    ],
+    [
+     "Mahaway",
+     4.5
+    ]
+   ],
+   "bg": "ep003/img/B38-giants-dreams-fire",
+   "end": 1263.172
+  },
+  {
+   "i": 137,
+   "kind": "img",
+   "ch": 9,
+   "start": 1263.172,
+   "src": "ep003/img/B38-giants-dreams-fire",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "end": 1268.834
+  },
+  {
+   "i": 138,
+   "kind": "img",
+   "ch": 9,
+   "start": 1268.834,
+   "src": "ep003/img/B41-mahaway-to-enoch",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "end": 1272.937
+  },
+  {
+   "i": 139,
+   "kind": "img",
+   "ch": 9,
+   "start": 1272.937,
+   "src": "ep003/img/B42-judgment-storm-giants",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1283.092
+  },
+  {
+   "i": 140,
+   "kind": "words",
+   "ch": 9,
+   "start": 1283.092,
+   "bg": "ep003/img/B42-judgment-storm-giants",
+   "words": [
+    "Divine judgment."
+   ],
+   "reveal": [
+    0.0
+   ],
+   "end": 1284.892
+  },
+  {
+   "i": 141,
+   "kind": "img",
+   "ch": 9,
+   "start": 1284.892,
+   "src": "ep003/img/B38-giants-dreams-fire",
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "pan": [
+    0.25,
+    0.45
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 1295.975
+  },
+  {
+   "i": 142,
+   "kind": "img",
+   "ch": 10,
+   "start": 1295.975,
+   "src": "ep002/img/A37-book-of-giants-fragment",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "chapter": "Chapter Nine",
+   "chapterTitle": "Gilgamesh",
+   "end": 1299.696
+  },
+  {
+   "i": 143,
+   "kind": "img",
+   "ch": 10,
+   "start": 1299.696,
+   "src": "ep003/img/B43-uruk-walls-dawn",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.3,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1307.96
+  },
+  {
+   "i": 144,
+   "kind": "img",
+   "ch": 10,
+   "start": 1307.96,
+   "src": "ep003/img/B44-gilgamesh-relief",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Mesopotamian literature",
+   "tagKind": "interp",
+   "end": 1312.861
+  },
+  {
+   "i": 145,
+   "kind": "img",
+   "ch": 10,
+   "start": 1312.861,
+   "src": "ep003/img/B43-uruk-walls-dawn",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "tag": "Uruk · historical existence uncertain",
+   "tagKind": "interp",
+   "end": 1325.723
+  },
+  {
+   "i": 146,
+   "kind": "img",
+   "ch": 10,
+   "start": 1325.723,
+   "src": "ep003/img/B44-gilgamesh-relief",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "tag": "Epic of Gilgamesh · two-thirds divine, one-third human",
+   "tagKind": "interp",
+   "end": 1342.034
+  },
+  {
+   "i": 147,
+   "kind": "card",
+   "ch": 10,
+   "start": 1342.034,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Genesis 6:4",
+     "label": "SCRIPTURE",
+     "lines": [
+      "mighty men of old",
+      "men of renown"
+     ],
+     "at": 2.28,
+     "kind": "scripture"
+    },
+    {
+     "head": "1 Enoch",
+     "label": "ANCIENT WRITING",
+     "lines": [
+      "offspring of heavenly",
+      "beings and women"
+     ],
+     "at": 6.7,
+     "kind": "enoch"
+    },
+    {
+     "head": "Gilgamesh",
+     "label": "MESOPOTAMIAN LITERATURE",
+     "lines": [
+      "heroes of divine and",
+      "human ancestry"
+     ],
+     "at": 12.29,
+     "kind": "interp"
+    }
+   ],
+   "foot": [
+    "Similar themes — not identical events",
+    22.04
+   ],
+   "bg": "ep003/img/B44-gilgamesh-relief",
+   "end": 1370.88
+  },
+  {
+   "i": 148,
+   "kind": "img",
+   "ch": 10,
+   "start": 1370.88,
+   "src": "ep002/img/A37-book-of-giants-fragment",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "tag": "Gilgamesh is named in the Book of Giants",
+   "tagKind": "enoch",
+   "end": 1386.659
+  },
+  {
+   "i": 149,
+   "kind": "img",
+   "ch": 10,
+   "start": 1386.659,
+   "src": "ep003/img/B45-cedar-forest-humbaba",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "Hobabish — linked by scholars with Humbaba · readings disputed",
+   "tagKind": "interp",
+   "end": 1401.502
+  },
+  {
+   "i": 150,
+   "kind": "img",
+   "ch": 10,
+   "start": 1401.502,
+   "src": "ep003/img/B46-traditions-routes",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.3,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1420.761
+  },
+  {
+   "i": 151,
+   "kind": "img",
+   "ch": 11,
+   "start": 1420.761,
+   "src": "ep003/img/B47-gilgamesh-mourns",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Ten",
+   "chapterTitle": "Two Flood Accounts",
+   "end": 1434.887
+  },
+  {
+   "i": 152,
+   "kind": "img",
+   "ch": 11,
+   "start": 1434.887,
+   "src": "ep003/img/B48-waters-of-death",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1441.577
+  },
+  {
+   "i": 153,
+   "kind": "img",
+   "ch": 11,
+   "start": 1441.577,
+   "src": "ep003/img/B49-utnapishtim-vessel",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Epic of Gilgamesh · Tablet XI",
+   "tagKind": "interp",
+   "end": 1447.76
+  },
+  {
+   "i": 154,
+   "kind": "img",
+   "ch": 11,
+   "start": 1447.76,
+   "src": "ep003/img/B50-three-birds",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "tag": "A dove · a swallow · a raven",
+   "tagKind": "interp",
+   "end": 1457.624
+  },
+  {
+   "i": 155,
+   "kind": "img",
+   "ch": 11,
+   "start": 1457.624,
+   "src": "ep003/img/B51-noah-raven",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "tag": "Genesis 8:7",
+   "tagKind": "scripture",
+   "end": 1462.546
+  },
+  {
+   "i": 156,
+   "kind": "img",
+   "ch": 11,
+   "start": 1462.546,
+   "src": "ep003/img/B52-dove-olive-leaf",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Genesis 8:8–11",
+   "tagKind": "scripture",
+   "end": 1471.743
+  },
+  {
+   "i": 157,
+   "kind": "card",
+   "ch": 11,
+   "start": 1471.743,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Genesis 8",
+     "label": "SCRIPTURE",
+     "lines": [
+      "a raven",
+      "a dove",
+      "the dove with an olive leaf"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "Gilgamesh XI",
+     "label": "MESOPOTAMIAN LITERATURE",
+     "lines": [
+      "a dove",
+      "a swallow",
+      "a raven"
+     ],
+     "at": 0.0,
+     "kind": "interp"
+    }
+   ],
+   "foot": [
+    "Different theology · remarkable similarities",
+    5.48
+   ],
+   "bg": "ep003/img/B50-three-birds",
+   "end": 1479.948
+  },
+  {
+   "i": 158,
+   "kind": "photo",
+   "ch": 11,
+   "start": 1479.948,
+   "src": "ep003/archive/K3375-flood-tablet-cc0",
+   "presenter": true,
+   "end": 1491.075
+  },
+  {
+   "i": 159,
+   "kind": "img",
+   "ch": 11,
+   "start": 1491.075,
+   "src": "ep003/img/B53-nineveh-library",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.6,
+    0.75
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "tag": "Nineveh · Library of Ashurbanipal (reconstruction)",
+   "tagKind": "interp",
+   "end": 1499.671
+  },
+  {
+   "i": 160,
+   "kind": "img",
+   "ch": 11,
+   "start": 1499.671,
+   "src": "ep003/img/B54-smith-1872",
+   "zoom": [
+    1.18,
+    1.26
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "tag": "Illustration · George Smith, 1872",
+   "tagKind": "interp",
+   "end": 1511.481
+  },
+  {
+   "i": 161,
+   "kind": "photo",
+   "ch": 11,
+   "start": 1511.481,
+   "src": "ep003/archive/K3375-flood-tablet-cc0",
+   "caption": "Evidence of a literary tradition — not geological proof",
+   "end": 1521.089
+  },
+  {
+   "i": 162,
+   "kind": "img",
+   "ch": 11,
+   "start": 1521.089,
+   "src": "ep003/img/B44-gilgamesh-relief",
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "end": 1525.412
+  },
+  {
+   "i": 163,
+   "kind": "img",
+   "ch": 11,
+   "start": 1525.412,
+   "src": "ep003/img/B53-nineveh-library",
+   "zoom": [
+    1.3,
+    1.22
+   ],
+   "focus": [
+    0.75,
+    0.6
+   ],
+   "end": 1533.541
+  },
+  {
+   "i": 164,
+   "kind": "img",
+   "ch": 12,
+   "start": 1533.541,
+   "src": "ep003/img/B07-after-that-crossroads",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Eleven",
+   "chapterTitle": "Five Explanations",
+   "end": 1536.302
+  },
+  {
+   "i": 165,
+   "kind": "kjv",
+   "ch": 12,
+   "start": 1536.302,
+   "ref": "Genesis 6:4 (part)",
+   "verses": [
+    [
+     "4",
+     "There were giants in the earth in those days; and also after that …"
+    ]
+   ],
+   "bg": "ep003/img/B05-men-multiply",
+   "highlight": "and also after that",
+   "end": 1538.864
+  },
+  {
+   "i": 166,
+   "kind": "img",
+   "ch": 12,
+   "start": 1538.864,
+   "src": "ep003/img/B31-goliath-low",
+   "zoom": [
+    1.2,
+    1.26
+   ],
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "end": 1540.304
+  },
+  {
+   "i": 167,
+   "kind": "img",
+   "ch": 12,
+   "start": 1540.304,
+   "src": "ep002/img/A37-book-of-giants-fragment",
+   "zoom": [
+    1.1,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1541.805
+  },
+  {
+   "i": 168,
+   "kind": "img",
+   "ch": 12,
+   "start": 1541.805,
+   "src": "ep003/img/B43-uruk-walls-dawn",
+   "zoom": [
+    1.1,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1545.447
+  },
+  {
+   "i": 169,
+   "kind": "img",
+   "ch": 12,
+   "start": 1545.447,
+   "src": "ep003/img/B01-ark-after-flood",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "end": 1549.349
+  },
+  {
+   "i": 170,
+   "kind": "five",
+   "ch": 12,
+   "start": 1549.349,
+   "upto": -1,
+   "bg": "ep003/img/B07-after-that-crossroads",
+   "end": 1554.031
+  },
+  {
+   "i": 171,
+   "kind": "five",
+   "ch": 12,
+   "start": 1554.031,
+   "upto": 0,
+   "bg": "ep003/img/B56-second-descent",
+   "end": 1556.9
+  },
+  {
+   "i": 172,
+   "kind": "img",
+   "ch": 12,
+   "start": 1556.9,
+   "src": "ep003/img/B56-second-descent",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "Theory 1 · a second incursion",
+   "tagKind": "interp",
+   "end": 1573.851
+  },
+  {
+   "i": 173,
+   "kind": "img",
+   "ch": 12,
+   "start": 1573.851,
+   "src": "ep003/img/B18-anakim-at-gate",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "end": 1580.675
+  },
+  {
+   "i": 174,
+   "kind": "img",
+   "ch": 12,
+   "start": 1580.675,
+   "src": "ep003/img/B56-second-descent",
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "tag": "Scripture does not describe a second descent",
+   "tagKind": "scripture",
+   "end": 1594.909
+  },
+  {
+   "i": 175,
+   "kind": "five",
+   "ch": 12,
+   "start": 1594.909,
+   "upto": 1,
+   "bg": "ep003/img/B11-eight-on-deck",
+   "end": 1598.03
+  },
+  {
+   "i": 176,
+   "kind": "img",
+   "ch": 12,
+   "start": 1598.03,
+   "src": "ep003/img/B11-eight-on-deck",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Theory 2 · a surviving bloodline",
+   "tagKind": "interp",
+   "end": 1611.575
+  },
+  {
+   "i": 177,
+   "kind": "img",
+   "ch": 12,
+   "start": 1611.575,
+   "src": "ep003/img/B12-four-women-lamplight",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Speculation",
+   "tagKind": "interp",
+   "end": 1620.597
+  },
+  {
+   "i": 178,
+   "kind": "card",
+   "ch": 12,
+   "start": 1620.597,
+   "look": "question",
+   "lines": [
+    "We cannot turn the absence of information into proof of an event."
+   ],
+   "bg": "ep003/img/B12-four-women-lamplight",
+   "end": 1627.518
+  },
+  {
+   "i": 179,
+   "kind": "five",
+   "ch": 12,
+   "start": 1627.518,
+   "upto": 2,
+   "bg": "ep003/img/B57-regional-flood",
+   "end": 1630.938
+  },
+  {
+   "i": 180,
+   "kind": "img",
+   "ch": 12,
+   "start": 1630.938,
+   "src": "ep003/img/B57-regional-flood",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Theory 3 · a regional Flood",
+   "tagKind": "interp",
+   "end": 1640.301
+  },
+  {
+   "i": 181,
+   "kind": "word",
+   "ch": 12,
+   "start": 1640.301,
+   "word": "אֶרֶץ",
+   "translit": "ʾereṣ (erets)",
+   "num": "H776",
+   "meaning": "earth · land · country · territory",
+   "lines": [
+    "The meaning depends on the context"
+   ],
+   "bg": "ep003/img/B57-regional-flood",
+   "end": 1650.445
+  },
+  {
+   "i": 182,
+   "kind": "img",
+   "ch": 12,
+   "start": 1650.445,
+   "src": "ep003/img/B13-waters-cover",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "end": 1656.788
+  },
+  {
+   "i": 183,
+   "kind": "kjv",
+   "ch": 12,
+   "start": 1656.788,
+   "ref": "Genesis 7:23",
+   "verses": [
+    [
+     "23",
+     "And every living substance was destroyed which was upon the face of the ground, both man, and cattle, and the creeping things, and the fowl of the heaven; and they were destroyed from the earth: and Noah only remained [alive], and they that [were] with him in the ark."
+    ]
+   ],
+   "bg": "ep003/img/B13-waters-cover",
+   "highlight": "every living substance was destroyed",
+   "end": 1666.267
+  },
+  {
+   "i": 184,
+   "kind": "img",
+   "ch": 12,
+   "start": 1666.267,
+   "src": "ep003/img/B57-regional-flood",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "tag": "Modern scholarship",
+   "tagKind": "interp",
+   "end": 1683.48
+  },
+  {
+   "i": 185,
+   "kind": "five",
+   "ch": 12,
+   "start": 1683.48,
+   "upto": 3,
+   "bg": "ep003/img/B58-storyteller-memory",
+   "end": 1687.964
+  },
+  {
+   "i": 186,
+   "kind": "img",
+   "ch": 12,
+   "start": 1687.964,
+   "src": "ep003/img/B19-grasshopper-scale",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "end": 1697.512
+  },
+  {
+   "i": 187,
+   "kind": "img",
+   "ch": 12,
+   "start": 1697.512,
+   "src": "ep003/img/B58-storyteller-memory",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Theory 4 · a descriptive name",
+   "tagKind": "interp",
+   "end": 1713.301
+  },
+  {
+   "i": 188,
+   "kind": "kjv",
+   "ch": 12,
+   "start": 1713.301,
+   "ref": "Numbers 13:33",
+   "verses": [
+    [
+     "33",
+     "And there we saw the giants, the sons of Anak, [which come] of the giants: and we were in our own sight as grasshoppers, and so we were in their sight."
+    ]
+   ],
+   "bg": "ep003/img/B18-anakim-at-gate",
+   "highlight": "the sons of Anak, [which come] of the giants",
+   "end": 1727.065
+  },
+  {
+   "i": 189,
+   "kind": "five",
+   "ch": 12,
+   "start": 1727.065,
+   "upto": 4,
+   "bg": "ep003/img/B59-many-peoples",
+   "end": 1732.029
+  },
+  {
+   "i": 190,
+   "kind": "img",
+   "ch": 12,
+   "start": 1732.029,
+   "src": "ep003/img/B59-many-peoples",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.3,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Theory 5 · different tall populations",
+   "tagKind": "interp",
+   "end": 1737.314
+  },
+  {
+   "i": 191,
+   "kind": "card",
+   "ch": 12,
+   "start": 1737.314,
+   "look": "names",
+   "label": "HEBREW TERMS TRANSLATED “GIANTS” (KJV)",
+   "items": [
+    [
+     "Anakim",
+     6.17
+    ],
+    [
+     "Rephaim",
+     7.37
+    ],
+    [
+     "Nephilim",
+     8.57
+    ]
+   ],
+   "bg": "ep003/img/B59-many-peoples",
+   "end": 1747.092
+  },
+  {
+   "i": 192,
+   "kind": "img",
+   "ch": 12,
+   "start": 1747.092,
+   "src": "ep003/img/B59-many-peoples",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "end": 1765.848
+  },
+  {
+   "i": 193,
+   "kind": "img",
+   "ch": 12,
+   "start": 1765.848,
+   "src": "ep003/img/B18-anakim-at-gate",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "Numbers 13:33 · Nephilim",
+   "tagKind": "scripture",
+   "end": 1772.673
+  },
+  {
+   "i": 194,
+   "kind": "five",
+   "ch": 12,
+   "start": 1772.673,
+   "upto": 5,
+   "bg": "ep003/img/B07-after-that-crossroads",
+   "end": 1779.516
+  },
+  {
+   "i": 195,
+   "kind": "presenter",
+   "ch": 12,
+   "start": 1779.516,
+   "side": "right",
+   "end": 1790.242
+  },
+  {
+   "i": 196,
+   "kind": "img",
+   "ch": 13,
+   "start": 1790.242,
+   "src": "ep002/img/A52-abandoned-habitation",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.6,
+    0.4
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Twelve",
+   "chapterTitle": "Angels in Chains",
+   "end": 1795.305
+  },
+  {
+   "i": 197,
+   "kind": "kjv",
+   "ch": 13,
+   "start": 1795.305,
+   "ref": "2 Peter 2:4–5",
+   "verses": [
+    [
+     "4",
+     "For if God spared not the angels that sinned, but cast [them] down to hell, and delivered [them] into chains of darkness, to be reserved unto judgment;"
+    ],
+    [
+     "5",
+     "And spared not the old world, but saved Noah the eighth [person], a preacher of righteousness, bringing in the flood upon the world of the ungodly;"
+    ]
+   ],
+   "bg": "ep002/img/A54-noah-preaches",
+   "end": 1818.199
+  },
+  {
+   "i": 198,
+   "kind": "card",
+   "ch": 13,
+   "start": 1818.199,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "2 Peter 2:4",
+     "label": "SCRIPTURE",
+     "lines": [
+      "the angels that sinned"
+     ],
+     "at": 1.46,
+     "kind": "scripture"
+    },
+    {
+     "head": "2 Peter 2:5",
+     "label": "SCRIPTURE",
+     "lines": [
+      "Noah and the old world"
+     ],
+     "at": 4.12,
+     "kind": "scripture"
+    }
+   ],
+   "arrow": true,
+   "bg": "ep002/img/A54-noah-preaches",
+   "end": 1826.002
+  },
+  {
+   "i": 199,
+   "kind": "note",
+   "ch": 13,
+   "start": 1826.002,
+   "side": "right",
+   "word": "ταρταρόω",
+   "translit": "tartaroō",
+   "num": "G5020",
+   "meaning": "to cast into Tartarus",
+   "lines": [
+    "KJV: “cast them down to hell” · 2 Peter 2:4",
+    "Its only New Testament occurrence"
+   ],
+   "end": 1843.343
+  },
+  {
+   "i": 200,
+   "kind": "img",
+   "ch": 13,
+   "start": 1843.343,
+   "src": "ep002/img/A53-tartarus-section",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "end": 1847.924
+  },
+  {
+   "i": 201,
+   "kind": "kjv",
+   "ch": 13,
+   "start": 1847.924,
+   "ref": "Jude 6",
+   "verses": [
+    [
+     "6",
+     "And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day."
+    ]
+   ],
+   "bg": "ep003/img/B61-chains-darkness",
+   "highlight": "left their own habitation",
+   "end": 1861.278
+  },
+  {
+   "i": 202,
+   "kind": "img",
+   "ch": 13,
+   "start": 1861.278,
+   "src": "ep002/img/A52-abandoned-habitation",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.8,
+    0.35
+   ],
+   "end": 1869.64
+  },
+  {
+   "i": 203,
+   "kind": "img",
+   "ch": 13,
+   "start": 1869.64,
+   "src": "ep003/img/B61-chains-darkness",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.5,
+    0.5
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "end": 1878.921
+  },
+  {
+   "i": 204,
+   "kind": "img",
+   "ch": 13,
+   "start": 1878.921,
+   "src": "ep003/img/B65-two-orders",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1885.002
+  },
+  {
+   "i": 205,
+   "kind": "card",
+   "ch": 13,
+   "start": 1885.002,
+   "look": "questions",
+   "items": [
+    [
+     "Are fallen angels and demons the same beings?",
+     0.0
+    ],
+    [
+     "Or did ancient writers understand them as distinct?",
+     3.87
+    ]
+   ],
+   "bg": "ep003/img/B65-two-orders",
+   "end": 1893.199
+  },
+  {
+   "i": 206,
+   "kind": "img",
+   "ch": 14,
+   "start": 1893.199,
+   "src": "ep003/img/B01-ark-after-flood",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Closing",
+   "chapterTitle": "The Mystery Remains",
+   "end": 1899.162
+  },
+  {
+   "i": 207,
+   "kind": "img",
+   "ch": 14,
+   "start": 1899.162,
+   "src": "ep003/img/B17-walled-cities",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "end": 1901.443
+  },
+  {
+   "i": 208,
+   "kind": "img",
+   "ch": 14,
+   "start": 1901.443,
+   "src": "ep003/img/B02-anakim-hebron",
+   "zoom": [
+    1.1,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1904.345
+  },
+  {
+   "i": 209,
+   "kind": "img",
+   "ch": 14,
+   "start": 1904.345,
+   "src": "ep003/img/B26-og-throne",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1905.966
+  },
+  {
+   "i": 210,
+   "kind": "img",
+   "ch": 14,
+   "start": 1905.966,
+   "src": "ep003/img/B31-goliath-low",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "end": 1910.253
+  },
+  {
+   "i": 211,
+   "kind": "img",
+   "ch": 14,
+   "start": 1910.253,
+   "src": "ep002/img/A37-book-of-giants-fragment",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1920.88
+  },
+  {
+   "i": 212,
+   "kind": "img",
+   "ch": 14,
+   "start": 1920.88,
+   "src": "ep003/img/B63-giants-fall-spirits",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "1 Enoch 15 · Enochic tradition",
+   "tagKind": "enoch",
+   "end": 1931.628
+  },
+  {
+   "i": 213,
+   "kind": "card",
+   "ch": 14,
+   "start": 1931.628,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 15:8",
+   "lines": [
+    "“… the giants, who are produced from the spirits and flesh, shall be called evil spirits upon the earth, and on the earth shall be their dwelling.”"
+   ],
+   "foot": [
+    "Enochic tradition — not Scripture",
+    4.54
+   ],
+   "bg": "ep003/img/B63-giants-fall-spirits",
+   "end": 1939.208
+  },
+  {
+   "i": 214,
+   "kind": "img",
+   "ch": 14,
+   "start": 1939.208,
+   "src": "ep002/img/A50-michael-binds-semjaza",
+   "zoom": [
+    1.4,
+    1.45
+   ],
+   "focus": [
+    1.0,
+    0.5
+   ],
+   "end": 1941.85
+  },
+  {
+   "i": 215,
+   "kind": "img",
+   "ch": 14,
+   "start": 1941.85,
+   "src": "ep002/img/A49-giants-clash-distant",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "end": 1944.973
+  },
+  {
+   "i": 216,
+   "kind": "img",
+   "ch": 14,
+   "start": 1944.973,
+   "src": "ep003/img/B62-wandering-spirits",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "According to 1 Enoch",
+   "tagKind": "enoch",
+   "end": 1949.096
+  },
+  {
+   "i": 217,
+   "kind": "img",
+   "ch": 14,
+   "start": 1949.096,
+   "src": "ep003/img/B61-chains-darkness",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "end": 1957.943
+  },
+  {
+   "i": 218,
+   "kind": "img",
+   "ch": 14,
+   "start": 1957.943,
+   "src": "ep003/img/B62-wandering-spirits",
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "tag": "Matthew 12:43–45 · Luke 11:24–26",
+   "tagKind": "scripture",
+   "end": 1960.905
+  },
+  {
+   "i": 219,
+   "kind": "img",
+   "ch": 14,
+   "start": 1960.905,
+   "src": "ep003/img/B64-gadara-tombs",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Mark 5 · Luke 8",
+   "tagKind": "scripture",
+   "end": 1968.128
+  },
+  {
+   "i": 220,
+   "kind": "img",
+   "ch": 14,
+   "start": 1968.128,
+   "src": "ep003/img/B65-two-orders",
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1974.793
+  },
+  {
+   "i": 221,
+   "kind": "closing",
+   "ch": 14,
+   "start": 1974.793,
+   "reveal": [
+    3.2
+   ],
+   "end": 1983.4
+  },
+  {
+   "i": 222,
+   "kind": "presenter",
+   "ch": 14,
+   "start": 1983.4,
+   "side": "right",
+   "final": true,
+   "end": 2004.96
+  },
+  {
+   "i": 223,
+   "kind": "endcards",
+   "ch": 14,
+   "start": 2004.96,
+   "end": 2022.96
+  }
+ ]
+}

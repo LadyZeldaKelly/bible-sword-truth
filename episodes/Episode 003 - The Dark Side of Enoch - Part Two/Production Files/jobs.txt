@@ -94,3 +94,13 @@ B63 node 6lVq7g674dWbfL4UvTkc session bNlzbhJmPwDmDehe6wUM 190
 B64 node HulEE8rVlqSq0ehOV1gT session i6lH6IFKY3hLc2VZPeEP 190
 B65 node rxIxzdt1eAUY9Alxb9mw session sAKQbwsQr3SbS882IuOE 190
 # images total 66 = 13,269 (B55 dropped) → Ep003 running total 46,680
+# B08 ethiopian-scribe NOT USED (haloed icons on wall + codex); kept on disk, regenerate only with approval
+# sound (eleven_text_to_sound_v2, 1 take each) total 410 — 6 Dec 2026
+amb-grass-wind 10s loop node MGOCabyGwDUdr9dtzgCn session hHGYVZsaqEtTXBpUfDmN 100
+amb-lake-night 10s loop node DfVJU0MUERwyXd9CracC session evvxjdZkC5KezqJKxm85 100
+amb-army-camp 10s loop node 4YrlWEBzTzeHShWAwScP session 5Y9boCnmjRD5qi8KSgnd 100
+sfx-bird-wings 3s node odiB9T9LxNwgIkGIcjCW session 7GyhHyZTb3YXIvm2p7wD 30
+sfx-dove-call 3s node Ux7JfjtBh6iSDY2KFeED session tvdlHsR3WfhgiZTvEM2f 30
+sfx-raven-call 3s node ojozXSg87EMdoq7B0cjW session Z0RKbr44bh95gmN4xuzC 30
+sfx-clay-tablet 2s node 3JSRqE80TGriiHrP7noe session MARMvux4IjDb26SKHFG8 20
+# → Ep003 running total 47,090 (allowance 50,000) — nothing further planned
