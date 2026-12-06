@@ -1,0 +1,72 @@
+code,file,subject/slug,reference,status,qa_notes
+B01,B01-ark-after-flood.png,ark-after-flood,,downloaded,ok
+B02,B02-anakim-hebron.png,anakim-hebron,,downloaded,ok
+B03,B03-valley-of-rephaim.png,valley-of-rephaim,,downloaded,ok
+B04,B04-scribe-genesis.png,scribe-genesis,,downloaded,ok
+B05,B05-men-multiply.png,men-multiply,,downloaded,ok
+B06,B06-mighty-men-stele.png,mighty-men-stele,,downloaded,"Greek-style hoplite relief (anachronistic); use briefly, zoom on figures"
+B07,B07-after-that-crossroads.png,after-that-crossroads,,downloaded,ok
+B08,B08-ethiopian-scribe.png,ethiopian-scribe,,not used,NOT USED: haloed icons on wall + in codex (no depictions of saints/Christ); regenerate only if approved (190)
+B09,B09-qumran-cliffs-day.png,qumran-cliffs-day,,downloaded,ok
+B11,B11-eight-on-deck.png,eight-on-deck,CS2 Noah,downloaded,ok
+B12,B12-four-women-lamplight.png,four-women-lamplight,,downloaded,ok
+B13,B13-waters-cover.png,waters-cover,,downloaded,ok
+B14,B14-moses-sends-twelve.png,moses-sends-twelve,,downloaded,ok
+B15,B15-spies-overlook.png,spies-overlook,,downloaded,ok
+B16,B16-eshcol-grapes.png,eshcol-grapes,,downloaded,ok
+B17,B17-walled-cities.png,walled-cities,,downloaded,ok
+B18,B18-anakim-at-gate.png,anakim-at-gate,,downloaded,lion/bull banners; acceptable
+B19,B19-grasshopper-scale.png,grasshopper-scale,,downloaded,ok
+B20,B20-evil-report.png,evil-report,,downloaded,ok
+B21,B21-caleb-joshua.png,caleb-joshua,,downloaded,ok
+B22,B22-moab-plateau-emim.png,moab-plateau-emim,,downloaded,ok
+B23,B23-ammon-ruins-zamzummim.png,ammon-ruins-zamzummim,,downloaded,ok
+B24,B24-dolmens-bashan.png,dolmens-bashan,,downloaded,ok
+B25,B25-bashan-plateau.png,bashan-plateau,,downloaded,ok
+B26,B26-og-throne.png,og-throne,,downloaded,ok
+B27,B27-rabbah-ammon.png,rabbah-ammon,,downloaded,ok
+B28,B28-funerary-chamber.png,funerary-chamber,,downloaded,ok
+B29,B29-israel-march-bashan.png,israel-march-bashan,,downloaded,ok
+B30,B30-elah-two-hills.png,elah-two-hills,,downloaded,ok
+B32,B32-scribe-copies-samuel.png,scribe-copies-samuel,,downloaded,ok
+B33,B33-ishbi-benob.png,ishbi-benob,,downloaded,ok
+B34,B34-gob-battle.png,gob-battle,,downloaded,ok
+B35,B35-elhanan-lahmi.png,elhanan-lahmi,,downloaded,ok
+B36,B36-man-of-stature-gath.png,man-of-stature-gath,,downloaded,banners; acceptable
+B37,B37-fallen-standards.png,fallen-standards,,downloaded,ok
+B38,B38-giants-dreams-fire.png,giants-dreams-fire,,downloaded,ok
+B39,B39-dream-garden-uprooted.png,dream-garden-uprooted,,downloaded,ok
+B40,B40-dream-tablet-water.png,dream-tablet-water,,downloaded,ok
+B41,B41-mahaway-to-enoch.png,mahaway-to-enoch,CS1 Enoch,downloaded,ok
+B42,B42-judgment-storm-giants.png,judgment-storm-giants,,downloaded,ok
+B43,B43-uruk-walls-dawn.png,uruk-walls-dawn,,downloaded,ok
+B44,B44-gilgamesh-relief.png,gilgamesh-relief,,downloaded,ok
+B45,B45-cedar-forest-humbaba.png,cedar-forest-humbaba,,downloaded,ok
+B46,B46-traditions-routes.png,traditions-routes,,downloaded,ok
+B47,B47-gilgamesh-mourns.png,gilgamesh-mourns,,downloaded,ok
+B48,B48-waters-of-death.png,waters-of-death,,downloaded,ok
+B49,B49-utnapishtim-vessel.png,utnapishtim-vessel,,downloaded,ok
+B50,B50-three-birds.png,three-birds,,downloaded,ok
+B51,B51-noah-raven.png,noah-raven,CS2 Noah,downloaded,ok
+B52,B52-dove-olive-leaf.png,dove-olive-leaf,,downloaded,ok
+B53,B53-nineveh-library.png,nineveh-library,,downloaded,pseudo-cuneiform glyphs on left wall; frame right
+B54,B54-smith-1872.png,smith-1872,,downloaded,small museum poster text top-left; frame on Smith + tablet
+B55,,flood-tablet-illus,,missing,dropped (not generated)
+B56,B56-second-descent.png,second-descent,,downloaded,ok
+B57,B57-regional-flood.png,regional-flood,,downloaded,ok
+B58,B58-storyteller-memory.png,storyteller-memory,,downloaded,ok
+B59,B59-many-peoples.png,many-peoples,,downloaded,ok
+B60,,which-road,,missing,pending generation
+B61,B61-chains-darkness.png,chains-darkness,,downloaded,ok
+B62,B62-wandering-spirits.png,wandering-spirits,,downloaded,ok
+B63,B63-giants-fall-spirits.png,giants-fall-spirits,,downloaded,sun/moon emblem at top; frame lower (keep celestial symbols restrained)
+B64,B64-gadara-tombs.png,gadara-tombs,,downloaded,ok
+B65,B65-two-orders.png,two-orders,,downloaded,ok
+NP1,NP1-popup-ark-mountains.png,popup-ark-mountains,,downloaded,ok
+NP2,NP2-popup-canaan-city.png,popup-canaan-city,,downloaded,lion banners; small in pop-up
+NP3,NP3-popup-hills-vines.png,popup-hills-vines,,downloaded,Greek-style temple + sailboats; keep small/back layer
+NP4,NP4-popup-people.png,popup-people,,downloaded,frieze not isolated; use as card
+K3375,public/ep003/archive/K3375-flood-tablet-cc0.png,British Museum Flood Tablet (photo),,downloaded,"CC0, Credit: BabelStone (Own work), Wikimedia Commons"
+B10,B10-noah-walks.png,noah-walks (test round),CS2,downloaded,ok
+B31,B31-goliath-low.png,goliath-low (test round),,downloaded,ok
+NP5,NP5-landing-canaan-dusk.png,landing-canaan-dusk (test round),,downloaded,domed building; frame out

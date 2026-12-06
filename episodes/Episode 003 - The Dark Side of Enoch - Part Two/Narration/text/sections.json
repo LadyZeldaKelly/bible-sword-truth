@@ -1,0 +1,62 @@
+[
+ {
+  "name": "00-opening",
+  "chars": 984
+ },
+ {
+  "name": "01-ch1",
+  "chars": 2347
+ },
+ {
+  "name": "02-ch2",
+  "chars": 2111
+ },
+ {
+  "name": "03-ch3",
+  "chars": 2150
+ },
+ {
+  "name": "04-ch4",
+  "chars": 2351
+ },
+ {
+  "name": "05-ch5",
+  "chars": 2156
+ },
+ {
+  "name": "06-ch6",
+  "chars": 1673
+ },
+ {
+  "name": "07-break",
+  "chars": 986
+ },
+ {
+  "name": "08-ch7",
+  "chars": 3991
+ },
+ {
+  "name": "09-ch8",
+  "chars": 1657
+ },
+ {
+  "name": "10-ch9",
+  "chars": 1958
+ },
+ {
+  "name": "11-ch10",
+  "chars": 1699
+ },
+ {
+  "name": "12-ch11",
+  "chars": 4219
+ },
+ {
+  "name": "13-ch12",
+  "chars": 1641
+ },
+ {
+  "name": "14-closing",
+  "chars": 1745
+ }
+]
