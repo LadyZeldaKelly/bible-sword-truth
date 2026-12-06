@@ -1,0 +1,130 @@
+Bible, Sword & Truth — Production Brief
+Project
+The Darker Side of Enoch — Part Two
+The Book of Enoch: How Did the Nephilim Return After the Flood?
+
+
+Production objective
+Create an original educational biblical documentary using the supplied narration. Maintain visual
+continuity with the previous Bible, Sword & Truth documentaries.
+
+
+Technical specifications
+    • 1920 × 1080 resolution.
+    • 16:9 horizontal format.
+    • Target duration approximately 25–30 minutes, adjusted to the actual narration.
+    • Use the completed narration as the master timing reference.
+    • Keep narration, music, sound effects and captions on separate tracks.
+    • Do not rewrite, shorten or replace the narration without approval.
+    • Never narrate bracketed production instructions.
+
+
+Visual identity
+Sophisticated animated paper-cut dioramas and layered illustrations intended for an adult documentary
+audience.
+Use parchment, aged ivory, muted gold, charcoal, dark brown, sandstone and restrained burgundy.
+Maintain the appearance of an ancient historical manuscript brought to life.
+Avoid childish cartoon styling, exaggerated expressions, photorealistic horror and graphic violence.
+
+
+Presenter continuity
+Use the established Bible, Sword & Truth female presenter character.
+    • Dark brown hair arranged in a bun.
+    • Minimal facial features.
+    • Cream-colored robe.
+    • Burgundy mantle.
+    • Gold brooch.
+    • Rope belt.
+    • Bible with a gold cross.
+Preserve the approved character reference and proportions.
+The presenter should appear during the introduction, channel break, educational notes where
+appropriate, and closing.
+
+
+Visual pacing
+Create a new visual composition approximately every 6–12 seconds, depending upon narration and
+subject matter.
+Use subtle parallax, layered paper animation, slow camera movement, atmospheric transitions and
+restrained environmental movement.
+Do not simply repeat the same image throughout an entire chapter.
+Longer Scripture passages may use animated manuscript pages with highlighted verses and relevant
+background illustrations.
+
+
+Historical accuracy
+Clearly distinguish:
+    • Biblical accounts.
+    • Enochic literary traditions.
+    • Ancient manuscript evidence.
+    • Historical reconstruction.
+    • Modern scholarly interpretations.
+    • Speculative theological explanations.
+Never present a generated archaeological artifact as an authentic photograph.
+Use appropriately sourced images for genuine artifacts where available.
+Label reconstructed ancient scenes as illustrations when necessary.
+
+
+Important educational graphics
+Prepare separate graphics for:
+    1. Genesis 6:4, highlighting “and also after that.”
+    2. Hebrew terminology: Nephilim, Naphal, Gibbor and Tamim.
+    3. Noah's eight surviving family members.
+    4. The twelve spies entering Canaan.
+    5. A geographical map showing Canaan, Moab, Ammon and Bashan.
+    6. The different ancient populations described as giants.
+    7. King Og's bedstead, approximately 13 feet 6 inches by 6 feet, based on an assumed 18-inch
+       cubit.
+    8. Goliath's two manuscript height readings.
+    9. The additional warriors associated with the giants of Gath.
+    10.Polydactyly, showing exactly six fingers and six toes in the relevant illustration.
+    11.Dead Sea Scroll manuscript designations 4Q203, 4Q530 and 4Q531.
+    12.Ancient Uruk and the Gilgamesh literary tradition.
+    13.The Flood Tablet, K.3375.
+    14.Comparison of the Noah and Utnapishtim bird narratives.
+    15.The five proposed explanations for giants after the Flood.
+    16.The Greek term Tartaroō, Strong's G5020.
+All Scripture references and terminology must be checked for spelling and accuracy before rendering.
+
+
+Mid-documentary channel break
+Place immediately following Chapter Six, King Og of Bashan.
+Return to the established ancient library setting.
+Use the presenter character, open Bible, subtle subscribe animation and warm instrumental music.
+The transition should feel natural and remain consistent with the documentary.
+
+
+Audio direction
+Use restrained cinematic instrumental music.
+Suggested instruments include low strings, soft ancient-style percussion, subtle flute, atmospheric
+drones and occasional choral textures without intelligible lyrics.
+Music must never compete with Scripture readings or narration.
+Avoid excessive dramatic impacts, horror screams and repetitive sound effects.
+
+
+Closing
+Create a suspenseful but educational transition into Part Three:
+THE DARKER SIDE OF ENOCH
+PART III
+THE ORIGIN OF DEMONS
+Include a 15–20 second YouTube end screen.
+
+
+Workflow requirements
+First analyze the complete narration.
+Create a numbered scene-by-scene production plan containing:
+    • Chapter number.
+    • Narration excerpt.
+    • Estimated start and end times.
+    • Visual description.
+    • Image generation prompt.
+    • Animation or camera direction.
+    • On-screen text.
+    • Music and sound effects.
+    • Historical or textual accuracy requirements.
+    • Reusable asset references.
+Do not generate or render assets until the production plan has been reviewed and approved.
+When using numbered storyboard references for image generation, explicitly instruct the image
+generator to omit all storyboard numbers, labels, titles and reference-only captions from the finished
+image.
+No additional paid services, API expenses, subscriptions or installations without explicit approval.
+
