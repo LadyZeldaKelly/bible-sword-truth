@@ -9,3 +9,4 @@
   Subtitle: keep BOTH — on-screen title card keeps the continuity subtitle announced in Part One ("Part Two: The Nephilim — Before the Flood and Afterward");
   YouTube title uses the brief's "The Book of Enoch: How Did the Nephilim Return After the Flood?".
   2 Sam 21:19 Elhanan: the user will send a revised narration line BEFORE recording — do not record the Goliath/Elhanan paragraph until it arrives.
+- Elhanan graphic direction (user, 6 Dec): show 2 Samuel 21:19 KJV preserving the italics; highlight ONLY "the brother of" in gold; transition to 1 Chronicles 20:5 for comparison; caption "Italicized words — supplied by the translators"; never imply a copying error is conclusively established.
