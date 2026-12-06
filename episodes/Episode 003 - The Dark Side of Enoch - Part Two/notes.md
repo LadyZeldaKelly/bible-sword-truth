@@ -5,3 +5,7 @@
   allowance = up to 50,000 credits incl. samples/corrections — estimate shown before any spending;
   Flood Tablet K.3375 = freely licensed (Wikimedia Commons) photo if one exists, credited in the description; else a labelled illustration.
 - Brief requirements: plan first (numbered scenes with excerpt, times, visual, prompt, camera, on-screen text, sound, accuracy notes, reuse); 16 educational graphics; channel break after Ch6 (King Og); closing → "THE DARKER SIDE OF ENOCH · PART III · THE ORIGIN OF DEMONS" + 15–20 s end screen; never narrate bracketed directions.
+- Decisions (user, 6 Dec, after verification): series name on screen = "The Darker Side of Enoch" (Part One stays as published).
+  Subtitle: keep BOTH — on-screen title card keeps the continuity subtitle announced in Part One ("Part Two: The Nephilim — Before the Flood and Afterward");
+  YouTube title uses the brief's "The Book of Enoch: How Did the Nephilim Return After the Flood?".
+  2 Sam 21:19 Elhanan: the user will send a revised narration line BEFORE recording — do not record the Goliath/Elhanan paragraph until it arrives.

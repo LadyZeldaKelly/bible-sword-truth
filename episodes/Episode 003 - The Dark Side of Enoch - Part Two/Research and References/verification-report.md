@@ -21,6 +21,9 @@ Gilgamesh: king of Uruk, possibly a historical ruler of the 3rd millennium BC; "
 Flood Tablet K.3375: 7th century BC, Nineveh, Library of Ashurbanipal; identified by George Smith in 1872. Enoch preserved in the Ethiopian Orthodox Tewahedo canon. 1 Enoch 7 (giants consume), 9, 10, 15 (spirits of the giants become evil spirits) — as described.
 
 ## For Lady Zelda (no narration changes made)
-1. **2 Samuel 21:19 (Elhanan).** The narration is right about the Hebrew text: it reads that Elhanan killed Goliath. But the KJV adds "[the brother of]" in italics (a translators' addition), so a viewer reading a KJV will see "slew the brother of Goliath" in 2 Samuel too. Proposal (graphics only): show 2 Sam 21:19 KJV with the italic words marked "words added by the KJV translators", beside 1 Chr 20:5.
+1. **2 Samuel 21:19 (Elhanan) — RESOLVED 6 Dec.** Lady Zelda replaced the paragraph with a "note worth knowing" on the KJV italics (Approved Script/narration.txt). Checked: the KJV prints "[the brother of]" as supplied words; the Hebrew reads that Elhanan slew Goliath; 1 Chr 20:5 names Lahmi the brother of Goliath; a scribal error is a common scholarly explanation (debated). Graphic: 2 Sam 21:19 with the supplied words in italics + 1 Chr 20:5.
 2. **Closing (1 Enoch 15).** The spirits of the giants are presented as Enoch's account and as questions, which keeps within the standing rule (no definitive claims about the origin of demons or the spirits of the Nephilim). On screen it will be labelled "1 Enoch 15 · Enochic tradition".
 3. **Modern geology line** ("Modern geological evidence does not support a worldwide Flood…") is mainstream science; kept as written, labelled as modern scholarship, not Scripture.
+
+## Master narration
+Approved Script/narration.txt = script.pdf with the revised Elhanan passage (4,947 words, 31,495 characters ≈ 32–33 min). This file is the recording text.
