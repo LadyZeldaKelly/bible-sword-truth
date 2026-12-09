@@ -2,3 +2,19 @@
 # Stage A authorised 9 Dec 2026 (≈600)
 narration sample  node rpICqjV2G1wrJQEmi3Zj session uSiNwXWlcjQwAm7eLZrD gen qHB0xv2l1gu7TwYntYxy 582 (eleven_v4, rgKV3eVRorUoocUYMdpB, 1 take) → Narration/sample-pronunciation.mp3 (36.6 s)
 # running Ep004 total: 582
+# Stage B authorised 9 Dec 2026 ("I authorize full narration") — 13 sections, eleven_v4, rgKV3eVRorUoocUYMdpB, 1 take each
+01-opening          node EIzyfWB6WVsFFZ2QQzxE session 92iGXtZdd99wmeGmyY3z gen OrUmZz9T92PxUyiBe64R 1370
+02-watchers-jude    node F0U724Xe9KTGqpWyKq6H session XKsSTKyg71seOVqsJiiO gen RkzXK1fJsPWlAXlwAemd 1499
+03-peter-tartarus   node NWN7PsdRuPXO321a7cyo session zB1ahBbk4YMs8Wh67uLL gen PfMIafk6g9pwfO0lqoPy 1555
+04-giants           node NVDEq40YXNklpRm12P89 session r8DzaJks6oj5ySbIzrW0 gen LtZtqOIgUUdxE41YactN 1174
+05-enoch-15         node tmRRehGL0e2rsf66qkxl session zzNcXAsOe8vJaYQ7cEM8 gen lcTBFUxb2bCZ10dtX21L 1793
+06-dwelling         node HhGJA7VefT36V3uxvOsb session LSGRp4Edrw1KWlTM4hEG gen rHVCGaj7V9H8REl2qApE 1887
+07-subscribe        node 2r2sV6i8LyRmLSrgXeai session umVutfZ7OhvfibtYmmxQ gen WACL4Eo744zdCm6DNiNM 828
+08-matthew-12       node ZSbGa0TwT4HtCYNzAiaM session JZI1YYlaYlFpsmRww6dM gen yarV65P21VlQubJmLh7a 1634
+09-legion           node oL35JpGgmdEqBR8a9087 session kEDpAozd42VKkkx3wpMZ gen D6ljpeVGBj5xZa3mBGdF 1730
+10-before-the-time  node 7Kw6VpsCUjuTWKDg2Cto session m0NF7Qo63Gk0Mp2gaWYd gen M7I6Kye1lCbyxljBUMxE 1417
+11-three-stages     node BzaQAxtWEfeVhEPPiNDb session 7dr2b2vv8f34YVxqRNjB gen HQafXP0KHRc59bpzPF0O 1745
+12-discernment      node vk5DOuvdCAXhBj98Ghwa session s6XINPrb39ZkOMClRrYx gen NrbyrtqVByDTgGIuu9RJ 1378
+13-closing          node Cj3nSKAtg5LU34i3KI0D session 8Ns85w8ey9C0s9lT5Qbl gen E5P61houaa6lMtgVrisQ 1525
+# Stage B total: 19,535 (estimate ≈19,700) → files in Narration/NN-*.mp3
+# running Ep004 total: 20,117

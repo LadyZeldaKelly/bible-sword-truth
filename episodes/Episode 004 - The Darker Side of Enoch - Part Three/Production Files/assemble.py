@@ -1,0 +1,28 @@
+"""Assemble Episode 004 narration: each section loudness-normalised (-18 LUFS), narration starts 4 s into the
+signature opening (begin promptly, as in Part One), 1.4 s between sections.
+Writes work/voiceover.wav, ../../../public/ep004/voiceover.mp3, clip-offsets.json."""
+import json, os, subprocess
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+SR = 48000
+LEAD, GAP, TAIL = 4.0, 1.4, 2.0
+S = json.load(open("../Approved Script/sections.json"))
+FILES = sorted(f for f in os.listdir("../Narration") if f.endswith(".mp3") and f[:2].isdigit())
+assert len(FILES) == len(S), (len(FILES), len(S))
+dur = lambda p: float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
+def silence(sec, path): subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", f"{sec:.3f}", path], check=True)
+parts, offs, t = [], [], LEAD
+silence(LEAD, "work/sil-lead.wav"); parts.append("work/sil-lead.wav")
+for i, (f, s) in enumerate(zip(FILES, S)):
+    if i:
+        p = f"work/sil-{i:02d}.wav"; silence(GAP, p); parts.append(p); t += GAP
+    out = f"work/n-{i:02d}.wav"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"../Narration/{f}", "-af", "loudnorm=I=-18:TP=-2:LRA=11,aresample=48000", "-ac", "1", "-ar", str(SR), out], check=True)
+    d = dur(out); offs.append({"n": i, "file": f, "title": s["title"], "start": round(t, 3), "dur": round(d, 3)}); parts.append(out); t += d
+silence(TAIL, "work/sil-tail.wav"); parts.append("work/sil-tail.wav"); t += TAIL
+open("work/list.txt", "w").write("".join(f"file '{os.path.basename(p)}'\n" for p in parts))
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "work/list.txt", "-c", "copy", "work/voiceover.wav"], check=True)
+os.makedirs("../../../public/ep004", exist_ok=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "work/voiceover.wav", "-c:a", "libmp3lame", "-b:a", "192k", "../../../public/ep004/voiceover.mp3"], check=True)
+json.dump({"lead": LEAD, "sections": offs, "total": round(t, 3)}, open("clip-offsets.json", "w"), indent=1, ensure_ascii=False)
+for o in offs: print(f"{o['start']:7.1f} {o['dur']:6.1f}  {o['title']}")
+print(f"total {t:.1f}s = {int(t//60)}:{t%60:04.1f}")
