@@ -1,0 +1,153 @@
+--- slide 1
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+The Darker Side of Enoch | Part Three
+DEMONS: WHERE DID THEY COME FROM?
+Production direction and script roadmap for Claude Code
+Narrator: Lady Zelda Kelly
+Landscape documentary • layered paper diorama • 20–25 minute provisional runtime
+PRODUCTION HANDOFF  •  09 DEC 2026                                      01
+--- slide 2
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Creative mandate
+Personal investigation, not a sermon or horror spectacle.
+Lead with Zelda’s lifelong belief and questions; distinguish belief, textual claims and interpretation.
+Preserve the established paper diorama identity.
+No fearmongering, jump scares or graphic violence.
+The approved full narration remains the source of truth; do not invent quotations.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      02
+--- slide 3
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Script corrections before recording
+Add 1 Enoch 15:11 after the discussion of earthly dwelling: Charles describes hunger and thirst despite taking no food; translations vary.
+Matthew 12:45: read the complete verse or label the excerpt; retain the context of Jesus’ generation.
+Identify KJV and R. H. Charles editions on screen. Verify every quotation against the chosen edition.
+Do not imply all fallen angels were imprisoned or that the Gospels identify demons as dead giants.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      03
+--- slide 4
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Narration arc | sections 1–4
+1. Introduction: lifelong belief; not a demon around every corner; are fallen angels and demons identical?
+2. Jude 1:6: angels leave their habitation and are confined.
+3. 2 Peter 2:4: Tartarus and confinement; ask how other spirits remain active.
+4. Death of the giants: what happened to their spiritual existence?
+PRODUCTION HANDOFF  •  09 DEC 2026                                      04
+--- slide 5
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Narration arc | sections 5–7
+5. 1 Enoch 15:8–9: evil spirits proceed from the bodies of giants.
+6. 1 Enoch 15:10–11: earthly dwelling, hunger and thirst; ask whether former physical existence matters.
+7. Midpoint invitation: like, subscribe and share interpretations; transition to the New Testament.
+Keep questions conversational: “Where could this take my study?”
+PRODUCTION HANDOFF  •  09 DEC 2026                                      05
+--- slide 6
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Narration arc | sections 8–10
+8. Matthew 12:43–45: restless spirit seeks rest and returns to its “house.”
+9. Mark 5:9–13 and Luke 8:31: Legion, swine and the abyss.
+10. Matthew 8:29 and 1 Enoch 16:1: appointed judgment.
+The proposed connection to the giants is an interpretation, not an explicit Gospel identification.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      06
+--- slide 7
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Narration arc | sections 11–13
+11. Distinguish Watchers, giants and their disembodied spirits in Enoch; note canon differences and Jude 1:14–15.
+12. Discernment: fear is not evidence; consider ordinary explanations.
+13. Ask about memories, desires and future judgment.
+Closing: “Never allow fear to become a substitute for understanding.”
+PRODUCTION HANDOFF  •  09 DEC 2026                                      07
+--- slide 8
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Visual identity
+1920 × 1080, 16:9 landscape.
+Layered three-dimensional paper-cut diorama; visible foreground, middle ground and background.
+Parchment, charcoal, antique gold, bronze, desaturated midnight blue.
+Slow pans, parallax and restrained directional light.
+Historically inspired ancient Near Eastern settings; no modern fantasy armor.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      08
+--- slide 9
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Three distinct visual classifications
+WATCHERS — tall masculine heavenly figures, ancient robes, imposing wings, recognizable human features.
+GIANTS — enormous physical humanlike figures, no wings; establish scale with people and buildings.
+EVIL SPIRITS — translucent incomplete humanlike silhouettes, layered shadow and wisps; no horns, tails or wings.
+These designs are artistic interpretations, not literal scriptural descriptions.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      09
+--- slide 10
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Opening sequence | first 30–45 seconds
+001 • Closed ancient book, candle; personal belief.
+002 • Empty stone corridor; no entity emerges.
+003 • Watcher opposite disembodied spirit; central question.
+004 • Manuscript opens; investigation begins.
+005 • Ancient mountains; title reveal added in editing.
+Begin with narration, not the title.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      10
+--- slide 11
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Visual allocation | 117 proposed beats
+01 Introduction — 8   |   02 Heavenly estate — 10
+03 Imprisoned angels — 8   |   04 Death of giants — 10
+05 Origin of evil spirits — 12   |   06 Earthbound spirits — 10
+07 Subscribe — 3   |   08 Restless spirit — 10
+09 Legion — 14   |   10 Appointed time — 8
+11 Classifications — 8   |   12 Discernment — 8   |   13 Conclusion — 8
+PRODUCTION HANDOFF  •  09 DEC 2026                                      11
+--- slide 12
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Key explanatory sequence
+WATCHERS + EARTHLY WOMEN
+↓
+GIANTS — spirit and flesh
+↓ Physical death
+EVIL SPIRITS — remain upon the Earth
+Animate sequentially in HyperFrames; label “According to 1 Enoch 15–16.”
+PRODUCTION HANDOFF  •  09 DEC 2026                                      12
+--- slide 13
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Scripture cards and typography
+Create scripture overlays in editing, never inside generated images.
+Dark parchment or charcoal background; warm ivory type; muted gold emphasis.
+Show book, chapter, verse and translation; label excerpts.
+Hold long enough to read; synchronize highlights to narration.
+Example: 1 Enoch 15:9 • R. H. Charles • Excerpt.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      13
+--- slide 14
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Sound direction
+Opening: quiet atmospheric strings. Watchers: wind and distant resonance.
+Confinement: subtle chains. Giants: low rumble. Spirits: air and restrained tonal effects.
+Scripture: minimal music. Legion: wind, water, distant animals.
+Judgment: fade toward silence. Conclusion: reflective instrumental.
+No screams, growls or jump scares. Use silence for key questions.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      14
+--- slide 15
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Master image prompt | reusable
+Cinematic biblical historical illustration in sophisticated three-dimensional layered paper-cut diorama style. Intricate hand-cut paper textures, dimensional layers, realistic depth, restrained directional lighting, ancient parchment, muted bronze, charcoal, antique gold and desaturated midnight blue. Historically inspired ancient Near Eastern environments. Serious theological documentary atmosphere. Consistent character designs and proportions.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      15
+--- slide 16
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Negative prompt | append to every scene
+16:9 landscape. No modern objects unless requested. No cartoon exaggeration, graphic violence, blood, conventional horned red devils or modern fantasy armor.
+No text, lettering, captions, watermarks, scene numbers or storyboard labels.
+Maintain established visual identity. Use reference assets consistently; add all text in editing.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      16
+--- slide 17
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Claude Code workflow
+1. Finalize corrected narration and verify quotations.
+2. Record 13 separate sections; assemble and measure actual audio.
+3. Create timestamped scene manifest and reference character assets.
+4. Generate scenes; reuse backgrounds and layers where appropriate.
+5. Animate in HyperFrames; use Higgsfield drafts selectively, only with approval for paid generation.
+6. Add scripture overlays, music and effects; review and render.
+PRODUCTION HANDOFF  •  09 DEC 2026                                      17
+--- slide 18
+VALEHAVEN PRODUCTIONS  /  ENOCH III
+Handoff rules and deliverables
+Do not start paid generation or render until Zelda approves the narration and scene plan.
+Proposed deliverables: numbered scene manifest, individual image prompts, asset inventory, scripture overlay text, audio cue sheet and final 1080p video.
+Actual timing comes from recorded narration, not estimated duration.
+Verify quotations, visual continuity, asset rights and final export.
+Reference: https://ccel.org/ccel/charles/otpseudepig/files/enoch/ENOCH_1.HTM
+PRODUCTION HANDOFF  •  09 DEC 2026                                      18
