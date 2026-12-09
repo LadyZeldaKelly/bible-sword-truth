@@ -18,3 +18,8 @@ narration sample  node rpICqjV2G1wrJQEmi3Zj session uSiNwXWlcjQwAm7eLZrD gen qHB
 13-closing          node Cj3nSKAtg5LU34i3KI0D session 8Ns85w8ey9C0s9lT5Qbl gen E5P61houaa6lMtgVrisQ 1525
 # Stage B total: 19,535 (estimate ≈19,700) → files in Narration/NN-*.mp3
 # running Ep004 total: 20,117
+# Stage C authorised 9 Dec 2026 — spirit design sheet + 1 test scene (gpt-image-2.5-sunburst, text-only, 190 each)
+S1-spirit-design-sheet   node ByDo2fqaS0byPNH5YB3f session LKEmtYAZXOTaxgu12Zug gen eF0G20uCkJtJBst7JSSJ 190 → public/ep004/img/S1-spirit-design-sheet.png
+T1-watcher-meets-spirit  node iepmUZz4HuySChLKzpBf session sGbb3hTLR1INRUnbBSDi gen qDz5T4fn2DKqzt5yVVeo 190 → public/ep004/img/T1-watcher-meets-spirit.png (Intro beat "Watcher facing a disembodied spirit")
+# price check (estimate only, not charged): image with S1 as reference (connect_from) = 433 each; empty node ecHx0uT97vd6jEleSJBo left on the flow
+# running Ep004 total: 20,497
