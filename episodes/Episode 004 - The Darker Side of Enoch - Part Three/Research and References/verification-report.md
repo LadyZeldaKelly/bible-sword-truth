@@ -7,7 +7,7 @@
 | 2 Peter 2:4 | exact (KJV italics: cast [them], delivered [them]) | KJV, italics kept |
 | Matthew 12:43 | exact, full verse | KJV |
 | Matthew 12:44 | exact (findeth [it]) | KJV |
-| Matthew 12:45 | exact but EXCERPT — narration stops at "dwell there:"; verse continues "and the last [state] of that man is worse than the first. Even so shall it be also unto this wicked generation." | Card labelled "Matthew 12:45 · KJV · Excerpt" (production deck: read full verse OR label excerpt — see open item 1) |
+| Matthew 12:45 | exact but EXCERPT — narration stops at "dwell there:"; verse continues "and the last [state] of that man is worse than the first. Even so shall it be also unto this wicked generation." | RESOLVED 9 Dec: complete verse added to the narration and card |
 | Mark 5:9 | exact excerpt ("My name [is] Legion: for we are many.") | "Excerpt" |
 | Mark 5:10 | exact, full verse | KJV |
 | Mark 5:12 | exact, full verse | KJV |
@@ -32,5 +32,5 @@
 - No factual discrepancies found. The script frames the giants-to-demons link as Enoch's account / her interpretation, and says the Gospels do not identify the demons as the giants' spirits — consistent with the deck's rule.
 
 ## Open items for Lady Zelda
-1. Matthew 12:45 — keep the narration as written with the card labelled "Excerpt" (default), or record the full verse (adds one sentence to the narration; needs her approval).
+1. Matthew 12:45 — RESOLVED 9 Dec: complete KJV verse added (Lady Zelda).
 2. Pronunciation to check in the narration sample: "Enoch" (EE-nuk), "Tewahedo", "Tartarus", "garnished".
