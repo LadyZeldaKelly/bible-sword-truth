@@ -1,0 +1,4 @@
+# Episode 004 ElevenLabs jobs — second account, flow qpXsUnENcIXBKyy8VAWU
+# Stage A authorised 9 Dec 2026 (≈600)
+narration sample  node rpICqjV2G1wrJQEmi3Zj session uSiNwXWlcjQwAm7eLZrD gen qHB0xv2l1gu7TwYntYxy 582 (eleven_v4, rgKV3eVRorUoocUYMdpB, 1 take) → Narration/sample-pronunciation.mp3 (36.6 s)
+# running Ep004 total: 582
