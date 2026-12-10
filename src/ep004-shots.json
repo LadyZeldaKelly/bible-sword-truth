@@ -1,0 +1,2441 @@
+{
+ "fps": 24,
+ "opening": 12.176,
+ "total": 1245.407,
+ "voiceEnd": 1220.08,
+ "shots": [
+  {
+   "i": 0,
+   "kind": "img",
+   "ch": 0,
+   "start": 12.176,
+   "src": "ep004/img/D05-lamp-lit-lane",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 23.945
+  },
+  {
+   "i": 1,
+   "kind": "img",
+   "ch": 0,
+   "start": 23.945,
+   "src": "ep004/img/D01-empty-stone-corridor",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 26.247
+  },
+  {
+   "i": 2,
+   "kind": "library",
+   "ch": 0,
+   "start": 26.247,
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "end": 32.012
+  },
+  {
+   "i": 3,
+   "kind": "card",
+   "ch": 0,
+   "start": 32.012,
+   "look": "questions",
+   "items": [
+    [
+     "Were demons the fallen angels?",
+     0.0
+    ],
+    [
+     "Or were the fallen angels demons?",
+     2.34
+    ],
+    [
+     "One and the same — or two different entities?",
+     4.83
+    ]
+   ],
+   "bg": "ep004/img/D02-watcher-meets-spirit",
+   "end": 41.924
+  },
+  {
+   "i": 4,
+   "kind": "img",
+   "ch": 0,
+   "start": 41.924,
+   "src": "ep004/img/D02-watcher-meets-spirit",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 47.93
+  },
+  {
+   "i": 5,
+   "kind": "img",
+   "ch": 0,
+   "start": 47.93,
+   "src": "ep004/img/D04-hermon-night",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 58.05
+  },
+  {
+   "i": 6,
+   "kind": "img",
+   "ch": 0,
+   "start": 58.05,
+   "src": "ep004/img/D03-enoch-writes",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "1 Enoch",
+   "tagKind": "enoch",
+   "end": 67.714
+  },
+  {
+   "i": 7,
+   "kind": "presenter",
+   "ch": 0,
+   "start": 67.714,
+   "side": "right",
+   "warm": true,
+   "end": 78.238
+  },
+  {
+   "i": 8,
+   "kind": "library",
+   "ch": 0,
+   "start": 78.238,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "warm": true,
+   "end": 86.137
+  },
+  {
+   "i": 9,
+   "kind": "title",
+   "ch": 0,
+   "start": 86.137,
+   "bg": "ep004/img/DP5-popup-landing",
+   "end": 97.562
+  },
+  {
+   "i": 10,
+   "kind": "img",
+   "ch": 1,
+   "start": 97.562,
+   "src": "ep004/img/D07-two-hundred-arrive",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "1 Enoch · the Watchers",
+   "tagKind": "enoch",
+   "chapter": "Chapter One",
+   "chapterTitle": "The Angels Who Left Their Heavenly Estate",
+   "end": 106.965
+  },
+  {
+   "i": 11,
+   "kind": "img",
+   "ch": 1,
+   "start": 106.965,
+   "src": "ep004/img/D08-daughters-of-men",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 111.327
+  },
+  {
+   "i": 12,
+   "kind": "card",
+   "ch": 1,
+   "start": 111.327,
+   "look": "compare",
+   "arrow": true,
+   "cols": [
+    {
+     "head": "The heavenly realm",
+     "label": "1 ENOCH",
+     "lines": [
+      "the Watchers"
+     ],
+     "at": 0.0,
+     "kind": "enoch"
+    },
+    {
+     "head": "The earthly realm",
+     "label": "1 ENOCH",
+     "lines": [
+      "the daughters of men"
+     ],
+     "at": 2.48,
+     "kind": "enoch"
+    }
+   ],
+   "foot": [
+    "A boundary crossed",
+    2.48
+   ],
+   "bg": "ep004/img/D08-daughters-of-men",
+   "end": 116.134
+  },
+  {
+   "i": 13,
+   "kind": "img",
+   "ch": 1,
+   "start": 116.134,
+   "src": "ep004/img/D10-abandoned-habitation",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 121.778
+  },
+  {
+   "i": 14,
+   "kind": "kjv",
+   "ch": 1,
+   "start": 121.778,
+   "ref": "Jude 1:6",
+   "verses": [
+    [
+     "6",
+     "And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day."
+    ]
+   ],
+   "bg": "ep004/img/D11-chains-under-darkness",
+   "highlight": "left their own habitation",
+   "end": 139.41
+  },
+  {
+   "i": 15,
+   "kind": "card",
+   "ch": 1,
+   "start": 139.41,
+   "look": "list",
+   "label": "SCRIPTURE · JUDE 1:6",
+   "title": "Three things",
+   "items": [
+    [
+     "a first estate",
+     5.72
+    ],
+    [
+     "they left their own habitation",
+     7.92
+    ],
+    [
+     "chains under darkness",
+     10.3
+    ]
+   ],
+   "bg": "ep004/img/D10-abandoned-habitation",
+   "end": 153.694
+  },
+  {
+   "i": 16,
+   "kind": "img",
+   "ch": 1,
+   "start": 153.694,
+   "src": "ep004/img/D06-heavenly-court",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 160.079
+  },
+  {
+   "i": 17,
+   "kind": "img",
+   "ch": 1,
+   "start": 160.079,
+   "src": "ep004/img/D11-chains-under-darkness",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Jude 1:6",
+   "tagKind": "scripture",
+   "end": 166.684
+  },
+  {
+   "i": 18,
+   "kind": "img",
+   "ch": 1,
+   "start": 166.684,
+   "src": "ep004/img/D12-spirits-roaming-earth",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 178.49
+  },
+  {
+   "i": 19,
+   "kind": "card",
+   "ch": 1,
+   "start": 178.49,
+   "look": "questions",
+   "items": [
+    [
+     "Other fallen angels?",
+     0.0
+    ],
+    [
+     "Or something else entirely?",
+     1.94
+    ]
+   ],
+   "bg": "ep004/img/D12-spirits-roaming-earth",
+   "end": 187.217
+  },
+  {
+   "i": 20,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 187.217,
+   "ref": "2 Peter 2:4",
+   "verses": [
+    [
+     "4",
+     "For if God spared not the angels that sinned, but cast [them] down to hell, and delivered [them] into chains of darkness, to be reserved unto judgment;"
+    ]
+   ],
+   "bg": "ep004/img/D13-tartarus-deep",
+   "highlight": "cast [them] down to hell",
+   "chapter": "Chapter Two",
+   "chapterTitle": "The Imprisoned Angels",
+   "end": 201.403
+  },
+  {
+   "i": 21,
+   "kind": "img",
+   "ch": 2,
+   "start": 201.403,
+   "src": "ep004/img/D13-tartarus-deep",
+   "zoom": [
+    1.14,
+    1.2
+   ],
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "end": 209.93
+  },
+  {
+   "i": 22,
+   "kind": "greek",
+   "ch": 2,
+   "start": 209.93,
+   "word": "ταρταρόω",
+   "translit": "tartaroō",
+   "num": "G5020",
+   "meaning": "to cast down to Tartarus",
+   "lines": [
+    "2 Peter 2:4 · KJV “cast them down to hell”",
+    "Its only occurrence in the New Testament"
+   ],
+   "bg": "ep004/img/D13-tartarus-deep",
+   "end": 222.934
+  },
+  {
+   "i": 23,
+   "kind": "img",
+   "ch": 2,
+   "start": 222.934,
+   "src": "ep004/img/D14-greek-deep-place",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "Ancient Greek tradition — not Scripture",
+   "tagKind": "interp",
+   "end": 229.297
+  },
+  {
+   "i": 24,
+   "kind": "card",
+   "ch": 2,
+   "start": 229.297,
+   "look": "interp",
+   "label": "TARTARUS · TERMINOLOGY",
+   "title": "Greek tradition and the biblical account",
+   "items": [
+    [
+     "not necessarily identical",
+     0.0
+    ],
+    [
+     "but the choice of word is interesting",
+     6.78
+    ]
+   ],
+   "bg": "ep004/img/D14-greek-deep-place",
+   "end": 239.302
+  },
+  {
+   "i": 25,
+   "kind": "img",
+   "ch": 2,
+   "start": 239.302,
+   "src": "ep004/img/D11-chains-under-darkness",
+   "zoom": [
+    1.26,
+    1.32
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "tag": "Jude 1:6 · 2 Peter 2:4",
+   "tagKind": "scripture",
+   "end": 247.287
+  },
+  {
+   "i": 26,
+   "kind": "img",
+   "ch": 2,
+   "start": 247.287,
+   "src": "ep004/img/D15-galilee-doorway-shadow",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 255.509
+  },
+  {
+   "i": 27,
+   "kind": "card",
+   "ch": 2,
+   "start": 255.509,
+   "look": "list",
+   "label": "SCRIPTURE · THE GOSPELS",
+   "title": "Evil spirits in the ministry of Jesus",
+   "items": [
+    [
+     "interacting with human beings",
+     0.0
+    ],
+    [
+     "speaking",
+     2.78
+    ],
+    [
+     "possessing individuals",
+     4.34
+    ],
+    [
+     "commanded to depart",
+     6.84
+    ]
+   ],
+   "bg": "ep004/img/D15-galilee-doorway-shadow",
+   "end": 265.171
+  },
+  {
+   "i": 28,
+   "kind": "img",
+   "ch": 2,
+   "start": 265.171,
+   "src": "ep004/img/D16-tombs-by-the-lake",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 278.769
+  },
+  {
+   "i": 29,
+   "kind": "img",
+   "ch": 2,
+   "start": 278.769,
+   "src": "ep004/img/D03-enoch-writes",
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "tag": "1 Enoch",
+   "tagKind": "enoch",
+   "end": 283.212
+  },
+  {
+   "i": 30,
+   "kind": "img",
+   "ch": 3,
+   "start": 283.212,
+   "src": "ep004/img/D17-giants-clash",
+   "zoom": [
+    1.14,
+    1.2
+   ],
+   "focus": [
+    0.72,
+    0.45
+   ],
+   "tag": "According to 1 Enoch",
+   "tagKind": "enoch",
+   "chapter": "Chapter Three",
+   "chapterTitle": "The Death of the Giants",
+   "end": 293.556
+  },
+  {
+   "i": 31,
+   "kind": "img",
+   "ch": 3,
+   "start": 293.556,
+   "src": "ep004/img/D09-giants-emerge",
+   "zoom": [
+    1.14,
+    1.2
+   ],
+   "focus": [
+    0.72,
+    0.45
+   ],
+   "end": 298.139
+  },
+  {
+   "i": 32,
+   "kind": "img",
+   "ch": 3,
+   "start": 298.139,
+   "src": "ep004/img/D24-scorched-farmland",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 304.387
+  },
+  {
+   "i": 33,
+   "kind": "img",
+   "ch": 3,
+   "start": 304.387,
+   "src": "ep004/img/D18-judgment-storm",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 309.528
+  },
+  {
+   "i": 34,
+   "kind": "img",
+   "ch": 3,
+   "start": 309.528,
+   "src": "ep004/img/D19-storm-over-city",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 315.169
+  },
+  {
+   "i": 35,
+   "kind": "img",
+   "ch": 3,
+   "start": 315.169,
+   "src": "ep004/img/D20-fallen-giant-dusk",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 317.89
+  },
+  {
+   "i": 36,
+   "kind": "img",
+   "ch": 3,
+   "start": 317.89,
+   "src": "ep004/img/D22-heaven-earth-split-sky",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 327.112
+  },
+  {
+   "i": 37,
+   "kind": "card",
+   "ch": 3,
+   "start": 327.112,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Heavenly beings",
+     "label": "ACCORDING TO 1 ENOCH",
+     "lines": [
+      "spiritual and heavenly"
+     ],
+     "at": 2.02,
+     "kind": "enoch"
+    },
+    {
+     "head": "Earthly women",
+     "label": "ACCORDING TO 1 ENOCH",
+     "lines": [
+      "physical and earthly"
+     ],
+     "at": 6.12,
+     "kind": "enoch"
+    }
+   ],
+   "bg": "ep004/img/D22-heaven-earth-split-sky",
+   "end": 336.056
+  },
+  {
+   "i": 38,
+   "kind": "img",
+   "ch": 3,
+   "start": 336.056,
+   "src": "ep004/img/D21-spirit-rises-from-giant",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 341.458
+  },
+  {
+   "i": 39,
+   "kind": "card",
+   "ch": 3,
+   "start": 341.458,
+   "look": "questions",
+   "items": [
+    [
+     "Did it cease to exist?",
+     0.0
+    ],
+    [
+     "Did it return to the heavenly realm?",
+     1.74
+    ],
+    [
+     "Or did it remain here?",
+     3.88
+    ]
+   ],
+   "bg": "ep004/img/D21-spirit-rises-from-giant",
+   "end": 347.34
+  },
+  {
+   "i": 40,
+   "kind": "img",
+   "ch": 3,
+   "start": 347.34,
+   "src": "ep004/img/D25-barren-plain-night",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 356.884
+  },
+  {
+   "i": 41,
+   "kind": "img",
+   "ch": 4,
+   "start": 356.884,
+   "src": "ep004/img/D28-watchers-appeal-to-enoch",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "1 Enoch 15",
+   "tagKind": "enoch",
+   "chapter": "Chapter Four",
+   "chapterTitle": "Enoch Fifteen — The Origin of Evil Spirits",
+   "end": 363.419
+  },
+  {
+   "i": 42,
+   "kind": "card",
+   "ch": 4,
+   "start": 363.419,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 15:8",
+   "lines": [
+    "“And now, the giants, who are produced from the spirits and flesh, shall be called evil spirits upon the earth, and on the earth shall be their dwelling.”"
+   ],
+   "bg": "ep004/img/D26-spirit-hero",
+   "end": 375.186
+  },
+  {
+   "i": 43,
+   "kind": "img",
+   "ch": 4,
+   "start": 375.186,
+   "src": "ep004/img/D26-spirit-hero",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Artistic interpretation · an evil spirit",
+   "tagKind": "interp",
+   "end": 389.428
+  },
+  {
+   "i": 44,
+   "kind": "card",
+   "ch": 4,
+   "start": 389.428,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 15:9",
+   "lines": [
+    "“Evil spirits have proceeded from their bodies; because they are born from men and from the holy Watchers is their beginning and primal origin; they shall be evil spirits on earth, and evil spirits shall they be called.”"
+   ],
+   "bg": "ep004/img/D30-spirits-over-ruins",
+   "end": 404.583
+  },
+  {
+   "i": 45,
+   "kind": "img",
+   "ch": 4,
+   "start": 404.583,
+   "src": "ep004/img/D29-petition-refused",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 420.143
+  },
+  {
+   "i": 46,
+   "kind": "img",
+   "ch": 4,
+   "start": 420.143,
+   "src": "ep004/img/D27-watcher-father-giant-son",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 428.467
+  },
+  {
+   "i": 47,
+   "kind": "card",
+   "ch": 4,
+   "start": 428.467,
+   "look": "compare",
+   "arrow": true,
+   "cols": [
+    {
+     "head": "The Watchers",
+     "label": "1 ENOCH 15",
+     "lines": [
+      "the fathers"
+     ],
+     "at": 0.0,
+     "kind": "enoch"
+    },
+    {
+     "head": "The giants",
+     "label": "1 ENOCH 15",
+     "lines": [
+      "their offspring"
+     ],
+     "at": 2.04,
+     "kind": "enoch"
+    },
+    {
+     "head": "Evil spirits",
+     "label": "1 ENOCH 15",
+     "lines": [
+      "proceeded from",
+      "the giants' bodies"
+     ],
+     "at": 4.24,
+     "kind": "enoch"
+    }
+   ],
+   "bg": "ep004/img/D27-watcher-father-giant-son",
+   "end": 438.093
+  },
+  {
+   "i": 48,
+   "kind": "card",
+   "ch": 4,
+   "start": 438.093,
+   "look": "list",
+   "label": "ACCORDING TO 1 ENOCH",
+   "title": "Different origins",
+   "items": [
+    [
+     "Fallen angels — the heavenly realm",
+     6.61
+    ],
+    [
+     "Giants — heavenly beings and earthly women",
+     9.8
+    ],
+    [
+     "Evil spirits — from the bodies of the giants",
+     14.7
+    ]
+   ],
+   "bg": "ep004/img/D30-spirits-over-ruins",
+   "end": 456.853
+  },
+  {
+   "i": 49,
+   "kind": "img",
+   "ch": 4,
+   "start": 456.853,
+   "src": "ep004/img/D30-spirits-over-ruins",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 459.975
+  },
+  {
+   "i": 50,
+   "kind": "img",
+   "ch": 4,
+   "start": 459.975,
+   "src": "ep004/img/D31-raphael-binds-azazel",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "tag": "1 Enoch 10 · Azazel bound",
+   "tagKind": "enoch",
+   "end": 468.499
+  },
+  {
+   "i": 51,
+   "kind": "img",
+   "ch": 5,
+   "start": 468.499,
+   "src": "ep004/img/D32-abandoned-giants-city",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Five",
+   "chapterTitle": "Why Would These Spirits Remain on Earth?",
+   "end": 473.924
+  },
+  {
+   "i": 52,
+   "kind": "card",
+   "ch": 5,
+   "start": 473.924,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 15:10",
+   "lines": [
+    "“[As for the spirits of heaven, in heaven shall be their dwelling, but as for the spirits of the earth which were born upon the earth, on the earth shall be their dwelling.]”"
+   ],
+   "bg": "ep004/img/D33-spirits-sky-sealed",
+   "foot": [
+    "Brackets as printed by Charles",
+    7.69
+   ],
+   "end": 491.414
+  },
+  {
+   "i": 53,
+   "kind": "img",
+   "ch": 5,
+   "start": 491.414,
+   "src": "ep004/img/D33-spirits-sky-sealed",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 508.138
+  },
+  {
+   "i": 54,
+   "kind": "card",
+   "ch": 5,
+   "start": 508.138,
+   "look": "question",
+   "lines": [
+    "Not every spirit associated with the Earth is necessarily demonic."
+   ],
+   "bg": "ep004/img/D37-village-lamps-night",
+   "end": 521.488
+  },
+  {
+   "i": 55,
+   "kind": "img",
+   "ch": 5,
+   "start": 521.488,
+   "src": "ep004/img/D37-village-lamps-night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 535.31
+  },
+  {
+   "i": 56,
+   "kind": "img",
+   "ch": 5,
+   "start": 535.31,
+   "src": "ep004/img/D34-spirit-empty-table",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 546.856
+  },
+  {
+   "i": 57,
+   "kind": "card",
+   "ch": 5,
+   "start": 546.856,
+   "look": "question",
+   "lines": [
+    "What would such an entity desire?"
+   ],
+   "bg": "ep004/img/D34-spirit-empty-table",
+   "end": 549.257
+  },
+  {
+   "i": 58,
+   "kind": "card",
+   "ch": 5,
+   "start": 549.257,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 15:11 · excerpt",
+   "lines": [
+    "“… they take no food, but nevertheless hunger and thirst …”"
+   ],
+   "bg": "ep004/img/D35-spirit-dry-well",
+   "foot": [
+    "Excerpt · translations vary",
+    4.64
+   ],
+   "end": 559.633
+  },
+  {
+   "i": 59,
+   "kind": "img",
+   "ch": 5,
+   "start": 559.633,
+   "src": "ep004/img/D35-spirit-dry-well",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 567.039
+  },
+  {
+   "i": 60,
+   "kind": "img",
+   "ch": 5,
+   "start": 567.039,
+   "src": "ep004/img/D36-untouched-bread",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 571.082
+  },
+  {
+   "i": 61,
+   "kind": "img",
+   "ch": 5,
+   "start": 571.082,
+   "src": "ep004/img/D38-distant-violence",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 582.753
+  },
+  {
+   "i": 62,
+   "kind": "presenter",
+   "ch": 6,
+   "start": 582.753,
+   "side": "right",
+   "promo": "subscribe",
+   "warm": true,
+   "end": 593.062
+  },
+  {
+   "i": 63,
+   "kind": "presenter",
+   "ch": 6,
+   "start": 593.062,
+   "side": "right",
+   "promo": "comments",
+   "warm": true,
+   "stay": true,
+   "end": 596.124
+  },
+  {
+   "i": 64,
+   "kind": "presenter",
+   "ch": 6,
+   "start": 596.124,
+   "side": "right",
+   "promo": "question",
+   "warm": true,
+   "stay": true,
+   "end": 606.188
+  },
+  {
+   "i": 65,
+   "kind": "library",
+   "ch": 6,
+   "start": 606.188,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "warm": true,
+   "end": 618.757
+  },
+  {
+   "i": 66,
+   "kind": "card",
+   "ch": 6,
+   "start": 618.757,
+   "look": "section",
+   "label": "SCRIPTURE",
+   "title": "The New Testament",
+   "lines": [
+    "Matthew · Mark · Luke"
+   ],
+   "bg": "ep004/img/D50-fishing-boats-dawn",
+   "end": 629.358
+  },
+  {
+   "i": 67,
+   "kind": "kjv",
+   "ch": 7,
+   "start": 629.358,
+   "ref": "Matthew 12:43",
+   "verses": [
+    [
+     "43",
+     "When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none."
+    ]
+   ],
+   "bg": "ep004/img/D39-spirit-dry-places",
+   "highlight": "seeking rest, and findeth none",
+   "chapter": "Chapter Six",
+   "chapterTitle": "The Restless Spirit",
+   "end": 644.561
+  },
+  {
+   "i": 68,
+   "kind": "kjv",
+   "ch": 7,
+   "start": 644.561,
+   "ref": "Matthew 12:44",
+   "verses": [
+    [
+     "44",
+     "Then he saith, I will return into my house from whence I came out; and when he is come, he findeth [it] empty, swept, and garnished."
+    ]
+   ],
+   "bg": "ep004/img/D40-swept-garnished-house",
+   "highlight": "my house",
+   "end": 656.09
+  },
+  {
+   "i": 69,
+   "kind": "kjv",
+   "ch": 7,
+   "start": 656.09,
+   "ref": "Matthew 12:45",
+   "verses": [
+    [
+     "45",
+     "Then goeth he, and taketh with himself seven other spirits more wicked than himself, and they enter in and dwell there: and the last [state] of that man is worse than the first. Even so shall it be also unto this wicked generation."
+    ]
+   ],
+   "bg": "ep004/img/D42-seven-shadows",
+   "end": 673.117
+  },
+  {
+   "i": 70,
+   "kind": "img",
+   "ch": 7,
+   "start": 673.117,
+   "src": "ep004/img/D39-spirit-dry-places",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 687.107
+  },
+  {
+   "i": 71,
+   "kind": "img",
+   "ch": 7,
+   "start": 687.107,
+   "src": "ep004/img/D40-swept-garnished-house",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Matthew 12:44 · “my house”",
+   "tagKind": "scripture",
+   "end": 690.909
+  },
+  {
+   "i": 72,
+   "kind": "img",
+   "ch": 7,
+   "start": 690.909,
+   "src": "ep004/img/D41-spirit-returns-doorway",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 698.955
+  },
+  {
+   "i": 73,
+   "kind": "img",
+   "ch": 7,
+   "start": 698.955,
+   "src": "ep004/img/D43-courtyard-dusk",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 712.54
+  },
+  {
+   "i": 74,
+   "kind": "img",
+   "ch": 7,
+   "start": 712.54,
+   "src": "ep004/img/D42-seven-shadows",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 717.701
+  },
+  {
+   "i": 75,
+   "kind": "card",
+   "ch": 7,
+   "start": 717.701,
+   "look": "question",
+   "lines": [
+    "Scripture does not explicitly state this motive."
+   ],
+   "foot": [
+    "A question arising from Lady Zelda's study",
+    5.86
+   ],
+   "bg": "ep004/img/D41-spirit-returns-doorway",
+   "end": 726.203
+  },
+  {
+   "i": 76,
+   "kind": "img",
+   "ch": 7,
+   "start": 726.203,
+   "src": "ep004/img/D41-spirit-returns-doorway",
+   "zoom": [
+    1.26,
+    1.32
+   ],
+   "focus": [
+    0.62,
+    0.42
+   ],
+   "end": 735.342
+  },
+  {
+   "i": 77,
+   "kind": "img",
+   "ch": 8,
+   "start": 735.342,
+   "src": "ep004/img/D44-gadarene-tombs",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Seven",
+   "chapterTitle": "The Demons Who Entered the Swine",
+   "end": 740.204
+  },
+  {
+   "i": 78,
+   "kind": "img",
+   "ch": 8,
+   "start": 740.204,
+   "src": "ep004/img/D45-man-among-tombs",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Mark 5",
+   "tagKind": "scripture",
+   "end": 746.127
+  },
+  {
+   "i": 79,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 746.127,
+   "ref": "Mark 5:9",
+   "verses": [
+    [
+     "9",
+     "And he asked him, What [is] thy name? And he answered, saying, My name [is] Legion: for we are many."
+    ]
+   ],
+   "bg": "ep004/img/D45-man-among-tombs",
+   "highlight": "My name [is] Legion: for we are many",
+   "end": 753.511
+  },
+  {
+   "i": 80,
+   "kind": "img",
+   "ch": 8,
+   "start": 753.511,
+   "src": "ep004/img/D46-swine-on-hillside",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 762.38
+  },
+  {
+   "i": 81,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 762.38,
+   "ref": "Mark 5:10",
+   "verses": [
+    [
+     "10",
+     "And he besought him much that he would not send them away out of the country."
+    ]
+   ],
+   "bg": "ep004/img/D44-gadarene-tombs",
+   "highlight": "out of the country",
+   "end": 770.064
+  },
+  {
+   "i": 82,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 770.064,
+   "ref": "Mark 5:12",
+   "verses": [
+    [
+     "12",
+     "And all the devils besought him, saying, Send us into the swine, that we may enter into them."
+    ]
+   ],
+   "bg": "ep004/img/D46-swine-on-hillside",
+   "highlight": "Send us into the swine",
+   "end": 778.028
+  },
+  {
+   "i": 83,
+   "kind": "img",
+   "ch": 8,
+   "start": 778.028,
+   "src": "ep004/img/D47-swine-toward-sea",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 786.662
+  },
+  {
+   "i": 84,
+   "kind": "img",
+   "ch": 8,
+   "start": 786.662,
+   "src": "ep004/img/D45-man-among-tombs",
+   "zoom": [
+    1.26,
+    1.32
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "end": 796.326
+  },
+  {
+   "i": 85,
+   "kind": "img",
+   "ch": 8,
+   "start": 796.326,
+   "src": "ep004/img/D46-swine-on-hillside",
+   "zoom": [
+    1.26,
+    1.32
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "end": 803.329
+  },
+  {
+   "i": 86,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 803.329,
+   "ref": "Luke 8:31",
+   "verses": [
+    [
+     "31",
+     "And they besought him that he would not command them to go out into the deep."
+    ]
+   ],
+   "bg": "ep004/img/D48-the-abyss",
+   "highlight": "into the deep",
+   "end": 812.813
+  },
+  {
+   "i": 87,
+   "kind": "greek",
+   "ch": 8,
+   "start": 812.813,
+   "word": "ἄβυσσος",
+   "translit": "abyssos",
+   "num": "G12",
+   "meaning": "bottomless; the abyss",
+   "lines": [
+    "Luke 8:31 · KJV “the deep”"
+   ],
+   "bg": "ep004/img/D48-the-abyss",
+   "end": 817.489
+  },
+  {
+   "i": 88,
+   "kind": "img",
+   "ch": 8,
+   "start": 817.489,
+   "src": "ep004/img/D48-the-abyss",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 824.215
+  },
+  {
+   "i": 89,
+   "kind": "img",
+   "ch": 8,
+   "start": 824.215,
+   "src": "ep004/img/D49-galilee-shore-light",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 832.823
+  },
+  {
+   "i": 90,
+   "kind": "card",
+   "ch": 8,
+   "start": 832.823,
+   "look": "question",
+   "lines": [
+    "The Gospels do not identify these demons as the spirits of the giants."
+   ],
+   "bg": "ep004/img/D49-galilee-shore-light",
+   "end": 838.628
+  },
+  {
+   "i": 91,
+   "kind": "img",
+   "ch": 8,
+   "start": 838.628,
+   "src": "ep004/img/D51-townspeople-come-out",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 842.994
+  },
+  {
+   "i": 92,
+   "kind": "img",
+   "ch": 9,
+   "start": 842.994,
+   "src": "ep004/img/D52-two-men-cry-out",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Eight",
+   "chapterTitle": "Their Appointed Time",
+   "end": 848.117
+  },
+  {
+   "i": 93,
+   "kind": "kjv",
+   "ch": 9,
+   "start": 848.117,
+   "ref": "Matthew 8:29",
+   "verses": [
+    [
+     "29",
+     "And, behold, they cried out, saying, What have we to do with thee, Jesus, thou Son of God? art thou come hither to torment us before the time?"
+    ]
+   ],
+   "bg": "ep004/img/D52-two-men-cry-out",
+   "highlight": "before the time",
+   "end": 860.866
+  },
+  {
+   "i": 94,
+   "kind": "words",
+   "ch": 9,
+   "start": 860.866,
+   "words": [
+    "Before the time"
+   ],
+   "bg": "ep004/img/D54-water-clock-sundial",
+   "end": 865.649
+  },
+  {
+   "i": 95,
+   "kind": "img",
+   "ch": 9,
+   "start": 865.649,
+   "src": "ep004/img/D52-two-men-cry-out",
+   "zoom": [
+    1.26,
+    1.32
+   ],
+   "focus": [
+    0.25,
+    0.35
+   ],
+   "end": 876.588
+  },
+  {
+   "i": 96,
+   "kind": "img",
+   "ch": 9,
+   "start": 876.588,
+   "src": "ep004/img/D53-sealed-doors",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 879.789
+  },
+  {
+   "i": 97,
+   "kind": "card",
+   "ch": 9,
+   "start": 879.789,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 16:1 · excerpt",
+   "lines": [
+    "“… from the souls of whose flesh the spirits, having gone forth, shall destroy without incurring judgement—thus shall they destroy until the day of the consummation, the great judgement …”"
+   ],
+   "bg": "ep004/img/D53-sealed-doors",
+   "end": 890.154
+  },
+  {
+   "i": 98,
+   "kind": "img",
+   "ch": 9,
+   "start": 890.154,
+   "src": "ep004/img/D53-sealed-doors",
+   "zoom": [
+    1.24,
+    1.3
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "end": 897.417
+  },
+  {
+   "i": 99,
+   "kind": "card",
+   "ch": 9,
+   "start": 897.417,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "1 Enoch 16:1",
+     "label": "1 ENOCH · CHARLES (1917)",
+     "lines": [
+      "spirits remain on the earth",
+      "until the judgment"
+     ],
+     "at": 3.12,
+     "kind": "enoch"
+    },
+    {
+     "head": "Matthew 8:29",
+     "label": "SCRIPTURE · KJV",
+     "lines": [
+      "“art thou come hither to",
+      "torment us before the time?”"
+     ],
+     "at": 7.91,
+     "kind": "scripture"
+    }
+   ],
+   "bg": "ep004/img/D54-water-clock-sundial",
+   "end": 911.425
+  },
+  {
+   "i": 100,
+   "kind": "img",
+   "ch": 9,
+   "start": 911.425,
+   "src": "ep004/img/D54-water-clock-sundial",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 918.867
+  },
+  {
+   "i": 101,
+   "kind": "img",
+   "ch": 9,
+   "start": 918.867,
+   "src": "ep004/img/D55-gathering-clouds-horizon",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 932.761
+  },
+  {
+   "i": 102,
+   "kind": "presenter",
+   "ch": 10,
+   "start": 932.761,
+   "side": "left",
+   "chapter": "Chapter Nine",
+   "chapterTitle": "Fallen Angels and Demons",
+   "end": 941.686
+  },
+  {
+   "i": 103,
+   "kind": "img",
+   "ch": 10,
+   "start": 941.686,
+   "src": "ep004/img/D56-the-oath",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "1 · The Watchers — Artistic interpretation",
+   "tagKind": "interp",
+   "end": 950.11
+  },
+  {
+   "i": 104,
+   "kind": "img",
+   "ch": 10,
+   "start": 950.11,
+   "src": "ep004/img/D57-giant-among-people",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "2 · The giants — Artistic interpretation",
+   "tagKind": "interp",
+   "end": 956.814
+  },
+  {
+   "i": 105,
+   "kind": "img",
+   "ch": 10,
+   "start": 956.814,
+   "src": "ep004/img/D58-spirit-over-plain",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "3 · The evil spirits — Artistic interpretation",
+   "tagKind": "interp",
+   "end": 963.191
+  },
+  {
+   "i": 106,
+   "kind": "card",
+   "ch": 10,
+   "start": 963.191,
+   "look": "compare",
+   "arrow": true,
+   "cols": [
+    {
+     "head": "The Watchers",
+     "label": "1 · ACCORDING TO 1 ENOCH",
+     "lines": [
+      "heavenly beings",
+      "left their habitation"
+     ],
+     "at": 0.0,
+     "kind": "enoch"
+    },
+    {
+     "head": "The giants",
+     "label": "2 · ACCORDING TO 1 ENOCH",
+     "lines": [
+      "physical offspring"
+     ],
+     "at": 0.0,
+     "kind": "enoch"
+    },
+    {
+     "head": "Evil spirits",
+     "label": "3 · ACCORDING TO 1 ENOCH",
+     "lines": [
+      "from the bodies",
+      "of the giants"
+     ],
+     "at": 0.0,
+     "kind": "enoch"
+    }
+   ],
+   "foot": [
+    "Connected through their origins — not the same beings",
+    6.5
+   ],
+   "bg": "ep004/img/D58-spirit-over-plain",
+   "end": 974.499
+  },
+  {
+   "i": 107,
+   "kind": "card",
+   "ch": 10,
+   "start": 974.499,
+   "look": "interp",
+   "label": "CAUTIONS",
+   "title": "Keeping the picture honest",
+   "items": [
+    [
+     "Fallen angels were not incapable of evil",
+     0.0
+    ],
+    [
+     "“Demon” has not always been used consistently",
+     3.78
+    ],
+    [
+     "Traditions understand these beings differently",
+     9.37
+    ]
+   ],
+   "bg": "ep004/img/D58-spirit-over-plain",
+   "end": 987.812
+  },
+  {
+   "i": 108,
+   "kind": "img",
+   "ch": 10,
+   "start": 987.812,
+   "src": "ep004/img/D60-aramaic-fragments",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 994.817
+  },
+  {
+   "i": 109,
+   "kind": "img",
+   "ch": 10,
+   "start": 994.817,
+   "src": "ep004/img/D59-geez-manuscript",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Illustration · a Ge'ez manuscript",
+   "tagKind": "enoch",
+   "end": 998.26
+  },
+  {
+   "i": 110,
+   "kind": "card",
+   "ch": 10,
+   "start": 998.26,
+   "look": "section",
+   "label": "1 ENOCH · CANON",
+   "title": "1 Enoch",
+   "lines": [
+    "Canonical scripture in the Ethiopian Orthodox Tewahedo tradition",
+    "Not included in most biblical canons"
+   ],
+   "bg": "ep004/img/D59-geez-manuscript",
+   "end": 1006.707
+  },
+  {
+   "i": 111,
+   "kind": "card",
+   "ch": 10,
+   "start": 1006.707,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Jude 1:14–15",
+     "label": "SCRIPTURE · KJV",
+     "lines": [
+      "“Behold, the Lord cometh",
+      "with ten thousands",
+      "of his saints …”"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "1 Enoch 1:9",
+     "label": "1 ENOCH · CHARLES (1917)",
+     "lines": [
+      "“And behold! He cometh",
+      "with ten thousands",
+      "of ⌈His⌉ holy ones …”"
+     ],
+     "at": 4.02,
+     "kind": "enoch"
+    }
+   ],
+   "bg": "ep004/img/D60-aramaic-fragments",
+   "end": 1013.85
+  },
+  {
+   "i": 112,
+   "kind": "img",
+   "ch": 10,
+   "start": 1013.85,
+   "src": "ep004/img/D60-aramaic-fragments",
+   "zoom": [
+    1.24,
+    1.3
+   ],
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "end": 1018.851
+  },
+  {
+   "i": 113,
+   "kind": "library",
+   "ch": 10,
+   "start": 1018.851,
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "end": 1025.173
+  },
+  {
+   "i": 114,
+   "kind": "presenter",
+   "ch": 10,
+   "start": 1025.173,
+   "side": "right",
+   "stay": true,
+   "end": 1036.896
+  },
+  {
+   "i": 115,
+   "kind": "presenter",
+   "ch": 11,
+   "start": 1036.896,
+   "side": "left",
+   "chapter": "Chapter Ten",
+   "chapterTitle": "Are All Evil Spirits Demons?",
+   "end": 1045.494
+  },
+  {
+   "i": 116,
+   "kind": "library",
+   "ch": 11,
+   "start": 1045.494,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "end": 1059.58
+  },
+  {
+   "i": 117,
+   "kind": "img",
+   "ch": 11,
+   "start": 1059.58,
+   "src": "ep004/img/D63-door-in-wind",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1062.441
+  },
+  {
+   "i": 118,
+   "kind": "img",
+   "ch": 11,
+   "start": 1062.441,
+   "src": "ep004/img/D61-house-moving-shadow",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1065.302
+  },
+  {
+   "i": 119,
+   "kind": "img",
+   "ch": 11,
+   "start": 1065.302,
+   "src": "ep004/img/D62-sleeper-dream",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1068.048
+  },
+  {
+   "i": 120,
+   "kind": "img",
+   "ch": 11,
+   "start": 1068.048,
+   "src": "ep004/img/D61-house-moving-shadow",
+   "zoom": [
+    1.28,
+    1.34
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "end": 1073.169
+  },
+  {
+   "i": 121,
+   "kind": "card",
+   "ch": 11,
+   "start": 1073.169,
+   "look": "questions",
+   "items": [
+    [
+     "How can we classify what we do not fully understand?",
+     0.0
+    ],
+    [
+     "Can fear tell us its origin?",
+     5.78
+    ]
+   ],
+   "bg": "ep004/img/D61-house-moving-shadow",
+   "end": 1083.612
+  },
+  {
+   "i": 122,
+   "kind": "card",
+   "ch": 11,
+   "start": 1083.612,
+   "look": "question",
+   "lines": [
+    "Fear is not evidence of demonic activity."
+   ],
+   "bg": "ep004/img/D62-sleeper-dream",
+   "end": 1089.933
+  },
+  {
+   "i": 123,
+   "kind": "img",
+   "ch": 11,
+   "start": 1089.933,
+   "src": "ep004/img/D64-scholar-weighs-scrolls",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1092.914
+  },
+  {
+   "i": 124,
+   "kind": "card",
+   "ch": 11,
+   "start": 1092.914,
+   "look": "question",
+   "lines": [
+    "Ordinary explanations before extraordinary ones."
+   ],
+   "bg": "ep004/img/D64-scholar-weighs-scrolls",
+   "end": 1097.486
+  },
+  {
+   "i": 125,
+   "kind": "card",
+   "ch": 11,
+   "start": 1097.486,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Believe",
+     "label": "WHAT WE …",
+     "lines": [
+      "faith and conviction"
+     ],
+     "at": 5.38,
+     "kind": "interp"
+    },
+    {
+     "head": "Interpret",
+     "label": "WHAT WE …",
+     "lines": [
+      "how we read it"
+     ],
+     "at": 6.58,
+     "kind": "interp"
+    },
+    {
+     "head": "Establish",
+     "label": "WHAT WE …",
+     "lines": [
+      "what can be shown"
+     ],
+     "at": 7.85,
+     "kind": "interp"
+    }
+   ],
+   "bg": "ep004/img/D64-scholar-weighs-scrolls",
+   "end": 1107.214
+  },
+  {
+   "i": 126,
+   "kind": "img",
+   "ch": 11,
+   "start": 1107.214,
+   "src": "ep004/img/D02-watcher-meets-spirit",
+   "zoom": [
+    1.26,
+    1.32
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1124.627
+  },
+  {
+   "i": 127,
+   "kind": "presenter",
+   "ch": 12,
+   "start": 1124.627,
+   "side": "right",
+   "chapter": "Closing",
+   "chapterTitle": "The Question That Remains",
+   "end": 1129.37
+  },
+  {
+   "i": 128,
+   "kind": "card",
+   "ch": 12,
+   "start": 1129.37,
+   "look": "questions",
+   "items": [
+    [
+     "Were demons the fallen angels?",
+     0.0
+    ],
+    [
+     "Were the fallen angels demons?",
+     2.4
+    ],
+    [
+     "Or entirely different entities?",
+     4.56
+    ]
+   ],
+   "bg": "ep004/img/D56-the-oath",
+   "end": 1136.734
+  },
+  {
+   "i": 129,
+   "kind": "img",
+   "ch": 12,
+   "start": 1136.734,
+   "src": "ep004/img/D26-spirit-hero",
+   "zoom": [
+    1.24,
+    1.3
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "According to 1 Enoch",
+   "tagKind": "enoch",
+   "end": 1149.933
+  },
+  {
+   "i": 130,
+   "kind": "img",
+   "ch": 12,
+   "start": 1149.933,
+   "src": "ep004/img/D50-fishing-boats-dawn",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1156.976
+  },
+  {
+   "i": 131,
+   "kind": "img",
+   "ch": 12,
+   "start": 1156.976,
+   "src": "ep004/img/D65-spirit-reflection",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 1167.021
+  },
+  {
+   "i": 132,
+   "kind": "card",
+   "ch": 12,
+   "start": 1167.021,
+   "look": "questions",
+   "items": [
+    [
+     "What became of their memories and desires?",
+     0.0
+    ],
+    [
+     "Did they retain any understanding of what they had been?",
+     0.0
+    ],
+    [
+     "Or did they become something entirely different?",
+     3.5
+    ]
+   ],
+   "bg": "ep004/img/D65-spirit-reflection",
+   "end": 1176.565
+  },
+  {
+   "i": 133,
+   "kind": "img",
+   "ch": 12,
+   "start": 1176.565,
+   "src": "ep004/img/D66-later-civilisations",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.35,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1188.989
+  },
+  {
+   "i": 134,
+   "kind": "presenter",
+   "ch": 12,
+   "start": 1188.989,
+   "side": "right",
+   "warm": true,
+   "end": 1199.176
+  },
+  {
+   "i": 135,
+   "kind": "card",
+   "ch": 12,
+   "start": 1199.176,
+   "look": "question",
+   "lines": [
+    "It is a better question."
+   ],
+   "bg": "ep004/img/D67-road-into-dawn",
+   "end": 1203.759
+  },
+  {
+   "i": 136,
+   "kind": "img",
+   "ch": 12,
+   "start": 1203.759,
+   "src": "ep004/img/D67-road-into-dawn",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1208.24
+  },
+  {
+   "i": 137,
+   "kind": "card",
+   "ch": 12,
+   "start": 1208.24,
+   "look": "question",
+   "lines": [
+    "Never allow fear to become a substitute for understanding."
+   ],
+   "bg": "ep004/img/D67-road-into-dawn",
+   "end": 1212.407
+  },
+  {
+   "i": 138,
+   "kind": "closing",
+   "ch": 12,
+   "start": 1212.407,
+   "end": 1227.407
+  },
+  {
+   "i": 139,
+   "kind": "endcards",
+   "ch": 12,
+   "start": 1227.407,
+   "end": 1245.407
+  }
+ ]
+}
