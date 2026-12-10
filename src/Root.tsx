@@ -2,6 +2,7 @@ import { Composition, Still } from "remotion";
 import { EnochThumb, EnochThumbB, EnochThumbC } from "./Thumb";
 import { DarkThumb, DarkThumbB } from "./DarkThumb";
 import { DarkerThumb, DarkerThumbB } from "./DarkerThumb";
+import { DemonsThumbA, DemonsThumbB } from "./DemonsThumb";
 import { SignatureOpening, SIG_FPS, SIG_FRAMES } from "./Signature";
 import { Enoch, ENOCH_FPS, ENOCH_FRAMES } from "./Enoch";
 import plan from "./enoch-shots.json";
@@ -27,6 +28,8 @@ export const RemotionRoot: React.FC = () => {
       <Still id="DarkEnoch-Thumb-B" component={DarkThumbB} width={1280} height={720} />
       <Still id="DarkerEnoch-Thumb" component={DarkerThumb} width={1280} height={720} />
       <Still id="DarkerEnoch-Thumb-B" component={DarkerThumbB} width={1280} height={720} />
+      <Still id="DemonsEnoch-Thumb-A" component={DemonsThumbA} width={1280} height={720} />
+      <Still id="DemonsEnoch-Thumb-B" component={DemonsThumbB} width={1280} height={720} />
       <Composition id="DarkEnoch" component={DarkEnoch} durationInFrames={EP2_FRAMES} fps={EP2_FPS} width={1920} height={1080} />
       <Composition id="DarkEnoch-Preview" component={DarkPreview} durationInFrames={EP2_PREVIEW_FRAMES} fps={EP2_FPS} width={1920} height={1080} />
       <Composition id="DarkerEnoch" component={DarkerEnoch} durationInFrames={EP3_FRAMES} fps={EP3_FPS} width={1920} height={1080} />
