@@ -14,7 +14,7 @@ YouTube title: **Are Demons Fallen Angels? | The Darker Side of Enoch — Part 3
 | `stems/ep004-sfx.wav` | Sound effects only (giant rumble, swine/water, door creak, thunder, chains, stone seal, scroll, page-turns, pop-up folds, book close). |
 | `youtube-chapters.txt` | Chapter timestamps for the YouTube description. |
 
-Thumbnail: not made yet — to be discussed with Lady Zelda first.
+Thumbnail: `thumbnail-fallen-angels-vs-demons.png` (1280×720) — option B chosen by Lady Zelda: fallen angels vs demons with a question mark, "DEMONS: WHAT ARE THEY?" (Still `DemonsEnoch-Thumb-B` in `src/DemonsThumb.tsx`; option A kept unused in Visual Assets).
 
 All three stems start at 0:00 and are the same length as the film, so in iMovie you can drop them in at the start and add your music underneath.
 The big media files (MP4, WAV stems) are not stored in git; keep the copies you download.
