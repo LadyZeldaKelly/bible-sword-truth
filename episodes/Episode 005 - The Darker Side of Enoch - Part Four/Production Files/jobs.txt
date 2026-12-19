@@ -76,3 +76,7 @@ E36-enoch-ten-thousands	q7yZv5MniqcXT1tb8hNO	sXqghOrdx1mQV48BE80S	433
 E44-solitary-study-candle	SIi3xXfpgv2kBYmZPyyS	o1LY84AIQk96EqjYuSA0	190
 E12-messengers-before-light	vIWzBBCLQ0PQRJ3TCC7z	irG5yBYjPMUf5GU2bc2g	433
 # redo total 1,056. Image total now 12,048. Fixed: E12 faces hidden, E36 Enoch from behind, E44 no banner.
+# 19 Dec 2026 RE-RECORD on eleven_v4 (Lady Zelda: "doesn't quite sound like me"; v2 had been used by mistake). flow Zk6skh5fRvB241ccsbga, Best Lady Zelda Voice rgKV3eVRorUoocUYMdpB, 1 take each
+v4 sample (opening + Jude 6)	182
+v4 chapters 00-10	558+564+670+658+632+193+744+595+600+499+542 = 6255
+v4 total	6437
