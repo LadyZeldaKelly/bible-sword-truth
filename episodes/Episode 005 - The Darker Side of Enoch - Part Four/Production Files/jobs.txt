@@ -8,3 +8,35 @@ E03 confined-watchers  HFgr55ekgXS8MxdWP9Jn 216 (with CS3 reference)
 E25 gergesene-shore-tombs GPZNv2WWm0hu6kPGkTLp 95
 E33 judgment-light      ArcNDitVf5GvkcKarbJx 95
 # test round total 406 (estimate was ≈1,050) → episode running total 6,805
+# 19 Dec 2026 stage D batches 1–3 (approved: remaining images ≈7,800). Columns: file, session, generation, credits
+EP1-popup-storm-range	L2TSty2UnKMEKtHYwojI	zJsjxYYkdnEEtDEbjMDm	95
+EP2-popup-tomb-hillside	eIIj3d3yfGyV0WgxyxpD	OFAcVZUBkToDqhDWfFmb	95
+EP3-popup-stair-into-earth	7ZMlLiaFpC8K0nk1wVZB	bKQPI4jrFWfRtumEsQDt	95
+EP4-popup-figures	V9ciz7nhEU6PTGRsTfBx	GpalNyMWLEEw4XIKV3px	95
+EP5-popup-landing	Eff1jQt5eLtstsjjgdMh	gJ7rvOHX5IFAHbAhlQwl	95
+E01-mountain-storm-reveal	BYcKdQUGoy5Vcauwa4m0	0R8LrNCu8YQNRUFHC280	95
+E02-descent-through-clouds	TbjR8lREmS0nsknejPfh	ySpTDU3Lg4Q6uG5v4P9S	95
+E04-manuscript-lectern	eUfrtXJAAMYgCMTsYn96	w0uk3WnsixWaXKaHLuLa	95
+E05-far-shore-two-figures	RSkBwRLHyqJOPDeQE8zB	4xSxIFBnfU0sr2hyiDZ7	95
+E06-scribe-genesis	w2CyqN8kpvhOquAFZMZ2	mjigW16Q63hp1d6HeRcJ	95
+E07-watchers-hermon-dusk	U1oafjl72noyhfeHLlxz	AEMYaVljefC5N07ex0Tw	216
+E08-the-oath-circle	1yzovW6817SG3p6SOd9z	v5QFUUwE42j5LQcjo5k1	216
+E09-crafts-taught	ufHDSRZ87bUqOL3PGoO0	YDFVx7Qkwfs4EmJxvH7i	95
+E10-giants-over-fields	VT0ShfkUQpye2PEiadYM	EYuuFUumCpbINbK26tNj	95
+E11-landscape-darkening	DKICVSY8NiBuQ9GXXdfj	idam7uIn8KvRYQ8hAX1G	95
+E12-messengers-before-light	kCjVwTThdrFfnyKCwZAS	NNpvQ4zGozVUv5LOY3cQ	216
+E13-raphael-binds-azazel	G570PSmSyuOXtqKCp59Z	uqgpTbV18QB8pRFi0V0Q	338
+E14-dudael-opening	nOyV2Suj1ev9urx5WtIS	1m5kzAxGQ5qpEvXoJI0u	95
+E15-bound-in-valleys	6DcMOMMC9iyTdGqi4XoT	76x8ymsmFW4UVirXFxzv	216
+E16-vertical-chamber-light	L8pB6GhjjsjQ2AYGfJJb	Y7hfu96pqZvS3A2sUMc4	95
+E17-chains-in-shadow	XflMDT0hA5FOWbWWnfoZ	dkeHxX3nYasY0Cf63ZE3	95
+E18-sealed-stone-door	pcC8lhmdNcQBlSQDxddW	LGTBOwNb3YTYliF3Curf	95
+E19-spirits-on-road	9fOlKPXbPRkNzzRwhU1A	GOx8FwGLUPOy7t32byZh	216
+E20-abandoned-settlement	xAiS05TrbzcD8TLQNGG7	uuoIfF0aWyVhy1TS5Nps	95
+E21-spirits-over-ruins	NelopjxqoLKXNhiAUzfN	MsU8oiaY8ChSCSvrRrWX	216
+E22-dry-places-wind	PbfPMJrCVFPjV1yj5K0C	NcSO3sP4Zvh0v3C6cbM7	190
+E23-swept-garnished-room	lMz0hZEftpHHoZA8SZaw	GfL3UEpXtCliFnnZ0zNa	190
+E24-seven-at-threshold	gjFeSJzdVZKM37rVAaOL	0XUX8qv54E8d9Jo0SVRI	433
+E26-two-men-at-tombs	nq6Qh7EHlbmDxW4UZnDY	3jHU2KwJcHu1UqZaMHbA	190
+E27-light-on-shore-path	UWtEb27N3swf1q5ivkhV	DyJqZvQQMtGaUn4HOD9j	190
+# batches 1–3 total 4,537 (95/216 per image until mid-batch 3, then 190/433). Paused: remaining 28 images at 190/433 ≈6,050 would exceed the approved ≈7,800 → asked Lady Zelda.
