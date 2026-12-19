@@ -1,1 +1,10669 @@
-{"00_opening": null, "01_rebellion": null, "02_prison": null, "03_spirits": null, "04_appointed": null, "05_midpoint": [{"text": "If", "type": "word", "start": 0, "end": 0.279}, {"text": "you", "type": "word", "start": 0.325, "end": 0.406}, {"text": "have", "type": "word", "start": 0.464, "end": 0.58}, {"text": "followed", "type": "word", "start": 0.627, "end": 0.987}, {"text": "this", "type": "word", "start": 1.01, "end": 1.138}, {"text": "investigation", "type": "word", "start": 1.196, "end": 1.939}, {"text": "from", "type": "word", "start": 1.997, "end": 2.136}, {"text": "the", "type": "word", "start": 2.183, "end": 2.252}, {"text": "beginning,", "type": "word", "start": 2.299, "end": 2.914}, {"text": "I", "type": "word", "start": 3.03, "end": 3.065}, {"text": "would", "type": "word", "start": 3.135, "end": 3.286}, {"text": "like", "type": "word", "start": 3.332, "end": 3.506}, {"text": "to", "type": "word", "start": 3.541, "end": 3.599}, {"text": "hear", "type": "word", "start": 3.68, "end": 3.866}, {"text": "your", "type": "word", "start": 3.936, "end": 4.075}, {"text": "thoughts.", "type": "word", "start": 4.133, "end": 4.748}, {"text": "Have", "type": "word", "start": 5.074, "end": 5.259}, {"text": "these", "type": "word", "start": 5.294, "end": 5.503}, {"text": "ancient", "type": "word", "start": 5.561, "end": 5.956}, {"text": "writings", "type": "word", "start": 6.002, "end": 6.49}, {"text": "changed", "type": "word", "start": 6.606, "end": 7.082}, {"text": "the", "type": "word", "start": 7.117, "end": 7.187}, {"text": "way", "type": "word", "start": 7.245, "end": 7.372}, {"text": "you", "type": "word", "start": 7.43, "end": 7.512}, {"text": "understand", "type": "word", "start": 7.628, "end": 8.197}, {"text": "certain", "type": "word", "start": 8.278, "end": 8.58}, {"text": "passages", "type": "word", "start": 8.638, "end": 9.16}, {"text": "of", "type": "word", "start": 9.207, "end": 9.265}, {"text": "Scripture?", "type": "word", "start": 9.323, "end": 9.973}, {"text": "If", "type": "word", "start": 10.484, "end": 10.612}, {"text": "you", "type": "word", "start": 10.658, "end": 10.739}, {"text": "appreciate", "type": "word", "start": 10.82, "end": 11.459}, {"text": "these", "type": "word", "start": 11.494, "end": 11.668}, {"text": "investigations,", "type": "word", "start": 11.714, "end": 12.771}, {"text": "please", "type": "word", "start": 12.945, "end": 13.282}, {"text": "consider", "type": "word", "start": 13.328, "end": 13.735}, {"text": "liking", "type": "word", "start": 13.816, "end": 14.187}, {"text": "this", "type": "word", "start": 14.245, "end": 14.385}, {"text": "video,", "type": "word", "start": 14.466, "end": 15.058}, {"text": "subscribing", "type": "word", "start": 15.174, "end": 15.778}, {"text": "to", "type": "word", "start": 15.836, "end": 15.894}, {"text": "Bible,", "type": "word", "start": 15.975, "end": 16.347}, {"text": "Sword", "type": "word", "start": 16.37, "end": 16.626}, {"text": "and", "type": "word", "start": 16.66, "end": 16.742}, {"text": "Truth,", "type": "word", "start": 16.788, "end": 17.252}, {"text": "and", "type": "word", "start": 17.403, "end": 17.554}, {"text": "sharing", "type": "word", "start": 17.624, "end": 17.972}, {"text": "your", "type": "word", "start": 18.019, "end": 18.135}, {"text": "thoughts", "type": "word", "start": 18.193, "end": 18.518}, {"text": "in", "type": "word", "start": 18.553, "end": 18.622}, {"text": "the", "type": "word", "start": 18.657, "end": 18.727}, {"text": "comments.", "type": "word", "start": 18.773, "end": 19.505}, {"text": "Now,", "type": "word", "start": 20.201, "end": 20.376}, {"text": "let", "type": "word", "start": 20.399, "end": 20.526}, {"text": "us", "type": "word", "start": 20.573, "end": 20.643}, {"text": "return", "type": "word", "start": 20.701, "end": 20.991}, {"text": "to", "type": "word", "start": 21.037, "end": 21.095}, {"text": "our", "type": "word", "start": 21.165, "end": 21.27}, {"text": "final", "type": "word", "start": 21.351, "end": 21.711}, {"text": "question.", "type": "word", "start": 21.78, "end": 22.57}], "06_judgment": null, "07_preserved": null, "08_discernment": null, "09_learned": null, "10_closing": null}
+{
+"00_opening": [
+{
+"word": "Over",
+"start": 0.0,
+"end": 0.38
+},
+{
+"word": "the",
+"start": 0.38,
+"end": 0.52
+},
+{
+"word": "course",
+"start": 0.52,
+"end": 0.74
+},
+{
+"word": "of",
+"start": 0.74,
+"end": 0.96
+},
+{
+"word": "this",
+"start": 0.96,
+"end": 1.1
+},
+{
+"word": "series,",
+"start": 1.1,
+"end": 1.54
+},
+{
+"word": "we",
+"start": 2.0,
+"end": 2.12
+},
+{
+"word": "have",
+"start": 2.12,
+"end": 2.26
+},
+{
+"word": "followed",
+"start": 2.26,
+"end": 2.7
+},
+{
+"word": "an",
+"start": 2.7,
+"end": 2.92
+},
+{
+"word": "ancient",
+"start": 2.92,
+"end": 3.38
+},
+{
+"word": "trail.",
+"start": 3.38,
+"end": 3.88
+},
+{
+"word": "We",
+"start": 4.46,
+"end": 4.56
+},
+{
+"word": "examined",
+"start": 4.56,
+"end": 4.98
+},
+{
+"word": "the",
+"start": 4.98,
+"end": 5.3
+},
+{
+"word": "rebellion",
+"start": 5.3,
+"end": 5.7
+},
+{
+"word": "of",
+"start": 5.7,
+"end": 6.0
+},
+{
+"word": "the",
+"start": 6.0,
+"end": 6.2
+},
+{
+"word": "watchers.",
+"start": 6.2,
+"end": 6.66
+},
+{
+"word": "We",
+"start": 7.32,
+"end": 7.42
+},
+{
+"word": "considered",
+"start": 7.42,
+"end": 7.88
+},
+{
+"word": "the",
+"start": 7.88,
+"end": 8.18
+},
+{
+"word": "giants",
+"start": 8.18,
+"end": 8.52
+},
+{
+"word": "who",
+"start": 8.52,
+"end": 8.78
+},
+{
+"word": "appeared",
+"start": 8.78,
+"end": 9.12
+},
+{
+"word": "in",
+"start": 9.12,
+"end": 9.34
+},
+{
+"word": "the",
+"start": 9.34,
+"end": 9.46
+},
+{
+"word": "days",
+"start": 9.46,
+"end": 9.66
+},
+{
+"word": "before",
+"start": 9.66,
+"end": 10.04
+},
+{
+"word": "the",
+"start": 10.04,
+"end": 10.28
+},
+{
+"word": "flood.",
+"start": 10.28,
+"end": 10.56
+},
+{
+"word": "We",
+"start": 11.28,
+"end": 11.42
+},
+{
+"word": "looked",
+"start": 11.42,
+"end": 11.66
+},
+{
+"word": "at",
+"start": 11.66,
+"end": 11.84
+},
+{
+"word": "the",
+"start": 11.84,
+"end": 12.0
+},
+{
+"word": "destruction",
+"start": 12.0,
+"end": 12.46
+},
+{
+"word": "of",
+"start": 12.46,
+"end": 12.78
+},
+{
+"word": "the",
+"start": 12.78,
+"end": 12.9
+},
+{
+"word": "ancient",
+"start": 12.9,
+"end": 13.28
+},
+{
+"word": "world",
+"start": 13.28,
+"end": 13.74
+},
+{
+"word": "and",
+"start": 13.74,
+"end": 14.34
+},
+{
+"word": "at",
+"start": 14.34,
+"end": 14.48
+},
+{
+"word": "one",
+"start": 14.48,
+"end": 14.62
+},
+{
+"word": "of",
+"start": 14.62,
+"end": 14.76
+},
+{
+"word": "the",
+"start": 14.76,
+"end": 14.86
+},
+{
+"word": "oldest",
+"start": 14.86,
+"end": 15.28
+},
+{
+"word": "explanations",
+"start": 15.28,
+"end": 16.12
+},
+{
+"word": "ever",
+"start": 16.12,
+"end": 16.64
+},
+{
+"word": "offered",
+"start": 16.64,
+"end": 17.1
+},
+{
+"word": "for",
+"start": 17.1,
+"end": 17.32
+},
+{
+"word": "the",
+"start": 17.32,
+"end": 17.46
+},
+{
+"word": "origin",
+"start": 17.46,
+"end": 17.84
+},
+{
+"word": "of",
+"start": 17.84,
+"end": 18.08
+},
+{
+"word": "unclean",
+"start": 18.08,
+"end": 18.72
+},
+{
+"word": "spirits.",
+"start": 18.72,
+"end": 19.2
+},
+{
+"word": "But",
+"start": 20.22,
+"end": 20.42
+},
+{
+"word": "one",
+"start": 20.42,
+"end": 20.68
+},
+{
+"word": "question",
+"start": 20.68,
+"end": 21.02
+},
+{
+"word": "remains.",
+"start": 21.02,
+"end": 21.56
+},
+{
+"word": "What",
+"start": 22.36,
+"end": 22.46
+},
+{
+"word": "ultimately",
+"start": 22.46,
+"end": 22.96
+},
+{
+"word": "becomes",
+"start": 22.96,
+"end": 23.54
+},
+{
+"word": "of",
+"start": 23.54,
+"end": 23.78
+},
+{
+"word": "these",
+"start": 23.78,
+"end": 24.0
+},
+{
+"word": "beings?",
+"start": 24.0,
+"end": 24.38
+},
+{
+"word": "In",
+"start": 25.06,
+"end": 25.54
+},
+{
+"word": "the",
+"start": 25.54,
+"end": 25.68
+},
+{
+"word": "eighth",
+"start": 25.68,
+"end": 25.92
+},
+{
+"word": "chapter",
+"start": 25.92,
+"end": 26.4
+},
+{
+"word": "of",
+"start": 26.4,
+"end": 26.56
+},
+{
+"word": "Matthew,",
+"start": 26.56,
+"end": 27.06
+},
+{
+"word": "Jesus",
+"start": 27.78,
+"end": 27.78
+},
+{
+"word": "crosses",
+"start": 27.78,
+"end": 28.24
+},
+{
+"word": "the",
+"start": 28.24,
+"end": 28.54
+},
+{
+"word": "sea",
+"start": 28.54,
+"end": 28.78
+},
+{
+"word": "into",
+"start": 28.78,
+"end": 28.96
+},
+{
+"word": "the",
+"start": 28.96,
+"end": 29.16
+},
+{
+"word": "country",
+"start": 29.16,
+"end": 29.5
+},
+{
+"word": "of",
+"start": 29.5,
+"end": 29.66
+},
+{
+"word": "the",
+"start": 29.66,
+"end": 29.82
+},
+{
+"word": "Gergesenes.",
+"start": 29.82,
+"end": 30.46
+},
+{
+"word": "Two",
+"start": 31.3,
+"end": 31.42
+},
+{
+"word": "men,",
+"start": 31.42,
+"end": 31.68
+},
+{
+"word": "possessed",
+"start": 32.08,
+"end": 32.12
+},
+{
+"word": "with",
+"start": 32.12,
+"end": 32.44
+},
+{
+"word": "devils,",
+"start": 32.44,
+"end": 32.82
+},
+{
+"word": "come",
+"start": 33.06,
+"end": 33.16
+},
+{
+"word": "out",
+"start": 33.16,
+"end": 33.34
+},
+{
+"word": "of",
+"start": 33.34,
+"end": 33.44
+},
+{
+"word": "the",
+"start": 33.44,
+"end": 33.58
+},
+{
+"word": "tombs",
+"start": 33.58,
+"end": 33.96
+},
+{
+"word": "to",
+"start": 33.96,
+"end": 34.08
+},
+{
+"word": "meet",
+"start": 34.08,
+"end": 34.26
+},
+{
+"word": "him,",
+"start": 34.26,
+"end": 34.54
+},
+{
+"word": "and",
+"start": 35.04,
+"end": 35.16
+},
+{
+"word": "before",
+"start": 35.16,
+"end": 35.46
+},
+{
+"word": "he",
+"start": 35.46,
+"end": 35.68
+},
+{
+"word": "has",
+"start": 35.68,
+"end": 35.82
+},
+{
+"word": "said",
+"start": 35.82,
+"end": 36.0
+},
+{
+"word": "a",
+"start": 36.0,
+"end": 36.14
+},
+{
+"word": "word",
+"start": 36.14,
+"end": 36.3
+},
+{
+"word": "to",
+"start": 36.3,
+"end": 36.5
+},
+{
+"word": "them,",
+"start": 36.5,
+"end": 36.72
+},
+{
+"word": "they",
+"start": 36.98,
+"end": 37.1
+},
+{
+"word": "cry",
+"start": 37.1,
+"end": 37.34
+},
+{
+"word": "out,",
+"start": 37.34,
+"end": 37.74
+},
+{
+"word": "What",
+"start": 38.24,
+"end": 38.3
+},
+{
+"word": "have",
+"start": 38.3,
+"end": 38.5
+},
+{
+"word": "we",
+"start": 38.5,
+"end": 38.7
+},
+{
+"word": "to",
+"start": 38.7,
+"end": 38.86
+},
+{
+"word": "do",
+"start": 38.86,
+"end": 39.06
+},
+{
+"word": "with",
+"start": 39.06,
+"end": 39.24
+},
+{
+"word": "thee,",
+"start": 39.24,
+"end": 39.44
+},
+{
+"word": "Jesus,",
+"start": 39.5,
+"end": 39.86
+},
+{
+"word": "thou",
+"start": 40.1,
+"end": 40.16
+},
+{
+"word": "Son",
+"start": 40.16,
+"end": 40.42
+},
+{
+"word": "of",
+"start": 40.42,
+"end": 40.6
+},
+{
+"word": "God?",
+"start": 40.6,
+"end": 40.88
+},
+{
+"word": "Art",
+"start": 41.42,
+"end": 41.56
+},
+{
+"word": "thou",
+"start": 41.56,
+"end": 41.8
+},
+{
+"word": "come",
+"start": 41.8,
+"end": 42.04
+},
+{
+"word": "hither",
+"start": 42.04,
+"end": 42.28
+},
+{
+"word": "to",
+"start": 42.28,
+"end": 42.56
+},
+{
+"word": "torment",
+"start": 42.56,
+"end": 42.84
+},
+{
+"word": "us",
+"start": 42.84,
+"end": 43.2
+},
+{
+"word": "before",
+"start": 43.2,
+"end": 43.48
+},
+{
+"word": "the",
+"start": 43.48,
+"end": 43.68
+},
+{
+"word": "time?",
+"start": 43.68,
+"end": 44.02
+},
+{
+"word": "Before",
+"start": 44.94,
+"end": 45.28
+},
+{
+"word": "the",
+"start": 45.28,
+"end": 45.5
+},
+{
+"word": "time.",
+"start": 45.5,
+"end": 45.84
+},
+{
+"word": "What",
+"start": 46.46,
+"end": 46.56
+},
+{
+"word": "time",
+"start": 46.56,
+"end": 46.8
+},
+{
+"word": "were",
+"start": 46.8,
+"end": 46.96
+},
+{
+"word": "they",
+"start": 46.96,
+"end": 47.12
+},
+{
+"word": "speaking",
+"start": 47.12,
+"end": 47.4
+},
+{
+"word": "of,",
+"start": 47.4,
+"end": 47.74
+},
+{
+"word": "and",
+"start": 48.04,
+"end": 48.28
+},
+{
+"word": "why",
+"start": 48.28,
+"end": 48.5
+},
+{
+"word": "did",
+"start": 48.5,
+"end": 48.64
+},
+{
+"word": "they",
+"start": 48.64,
+"end": 48.86
+},
+{
+"word": "seem",
+"start": 48.86,
+"end": 49.04
+},
+{
+"word": "to",
+"start": 49.04,
+"end": 49.24
+},
+{
+"word": "know",
+"start": 49.24,
+"end": 49.4
+},
+{
+"word": "it",
+"start": 49.4,
+"end": 49.52
+},
+{
+"word": "was",
+"start": 49.52,
+"end": 49.68
+},
+{
+"word": "coming.",
+"start": 49.68,
+"end": 50.04
+},
+{
+"word": "In",
+"start": 50.86,
+"end": 51.06
+},
+{
+"word": "this",
+"start": 51.06,
+"end": 51.22
+},
+{
+"word": "final",
+"start": 51.22,
+"end": 51.58
+},
+{
+"word": "investigation,",
+"start": 51.58,
+"end": 52.2
+},
+{
+"word": "we",
+"start": 52.2,
+"end": 52.62
+},
+{
+"word": "examine",
+"start": 52.62,
+"end": 53.12
+},
+{
+"word": "judgment,",
+"start": 53.12,
+"end": 53.66
+},
+{
+"word": "accountability,",
+"start": 54.14,
+"end": 54.66
+},
+{
+"word": "and",
+"start": 55.22,
+"end": 55.38
+},
+{
+"word": "the",
+"start": 55.38,
+"end": 55.5
+},
+{
+"word": "relationship",
+"start": 55.5,
+"end": 56.0
+},
+{
+"word": "between",
+"start": 56.0,
+"end": 56.48
+},
+{
+"word": "the",
+"start": 56.48,
+"end": 56.66
+},
+{
+"word": "Book",
+"start": 56.66,
+"end": 56.82
+},
+{
+"word": "of",
+"start": 56.82,
+"end": 57.02
+},
+{
+"word": "Enoch",
+"start": 57.02,
+"end": 57.32
+},
+{
+"word": "and",
+"start": 57.32,
+"end": 57.52
+},
+{
+"word": "Holy",
+"start": 57.52,
+"end": 57.82
+},
+{
+"word": "Scripture.",
+"start": 57.82,
+"end": 58.16
+},
+{
+"word": "We",
+"start": 58.94,
+"end": 59.1
+},
+{
+"word": "will",
+"start": 59.1,
+"end": 59.26
+},
+{
+"word": "look",
+"start": 59.26,
+"end": 59.46
+},
+{
+"word": "at",
+"start": 59.46,
+"end": 59.58
+},
+{
+"word": "what",
+"start": 59.58,
+"end": 59.72
+},
+{
+"word": "the",
+"start": 59.72,
+"end": 59.88
+},
+{
+"word": "Bible",
+"start": 59.88,
+"end": 60.12
+},
+{
+"word": "says,",
+"start": 60.12,
+"end": 60.54
+},
+{
+"word": "what",
+"start": 61.04,
+"end": 61.2
+},
+{
+"word": "the",
+"start": 61.2,
+"end": 61.34
+},
+{
+"word": "ancient",
+"start": 61.34,
+"end": 61.68
+},
+{
+"word": "tradition",
+"start": 61.68,
+"end": 62.08
+},
+{
+"word": "describes,",
+"start": 62.08,
+"end": 62.7
+},
+{
+"word": "and",
+"start": 63.1,
+"end": 63.46
+},
+{
+"word": "where",
+"start": 63.46,
+"end": 63.66
+},
+{
+"word": "the",
+"start": 63.66,
+"end": 63.84
+},
+{
+"word": "two",
+"start": 63.84,
+"end": 64.06
+},
+{
+"word": "meet",
+"start": 64.06,
+"end": 64.38
+},
+{
+"word": "and",
+"start": 64.38,
+"end": 64.82
+},
+{
+"word": "where",
+"start": 64.82,
+"end": 65.0
+},
+{
+"word": "they",
+"start": 65.0,
+"end": 65.18
+},
+{
+"word": "part.",
+"start": 65.18,
+"end": 65.48
+},
+{
+"word": "This",
+"start": 66.12,
+"end": 66.4
+},
+{
+"word": "is",
+"start": 66.4,
+"end": 66.72
+},
+{
+"word": "The",
+"start": 66.72,
+"end": 67.28
+},
+{
+"word": "Darker",
+"start": 67.28,
+"end": 67.7
+},
+{
+"word": "Side",
+"start": 67.7,
+"end": 67.94
+},
+{
+"word": "of",
+"start": 67.94,
+"end": 68.2
+},
+{
+"word": "Enoch,",
+"start": 68.2,
+"end": 68.76
+},
+{
+"word": "Part",
+"start": 69.1,
+"end": 69.18
+},
+{
+"word": "4,",
+"start": 69.18,
+"end": 69.62
+},
+{
+"word": "The",
+"start": 70.12,
+"end": 70.36
+},
+{
+"word": "Final",
+"start": 70.36,
+"end": 70.74
+},
+{
+"word": "Judgment.",
+"start": 70.74,
+"end": 71.1
+}
+],
+"01_rebellion": [
+{
+"word": "The",
+"start": 0.0,
+"end": 0.24
+},
+{
+"word": "Bible's",
+"start": 0.24,
+"end": 0.68
+},
+{
+"word": "account",
+"start": 0.68,
+"end": 0.98
+},
+{
+"word": "is",
+"start": 0.98,
+"end": 1.22
+},
+{
+"word": "remarkably",
+"start": 1.22,
+"end": 1.76
+},
+{
+"word": "brief.",
+"start": 1.76,
+"end": 2.32
+},
+{
+"word": "Genesis",
+"start": 3.12,
+"end": 3.36
+},
+{
+"word": "chapter",
+"start": 3.36,
+"end": 3.66
+},
+{
+"word": "6",
+"start": 3.66,
+"end": 4.1
+},
+{
+"word": "tells",
+"start": 4.1,
+"end": 4.44
+},
+{
+"word": "us",
+"start": 4.44,
+"end": 4.84
+},
+{
+"word": "that",
+"start": 4.84,
+"end": 5.04
+},
+{
+"word": "the",
+"start": 5.04,
+"end": 5.42
+},
+{
+"word": "sons",
+"start": 5.42,
+"end": 5.76
+},
+{
+"word": "of",
+"start": 5.76,
+"end": 5.98
+},
+{
+"word": "God",
+"start": 5.98,
+"end": 6.34
+},
+{
+"word": "saw",
+"start": 6.34,
+"end": 6.72
+},
+{
+"word": "the",
+"start": 6.72,
+"end": 6.92
+},
+{
+"word": "daughters",
+"start": 6.92,
+"end": 7.22
+},
+{
+"word": "of",
+"start": 7.22,
+"end": 7.46
+},
+{
+"word": "men",
+"start": 7.46,
+"end": 7.76
+},
+{
+"word": "that",
+"start": 7.76,
+"end": 7.96
+},
+{
+"word": "they",
+"start": 7.96,
+"end": 8.14
+},
+{
+"word": "were",
+"start": 8.14,
+"end": 8.3
+},
+{
+"word": "fair,",
+"start": 8.3,
+"end": 8.66
+},
+{
+"word": "and",
+"start": 9.22,
+"end": 9.26
+},
+{
+"word": "they",
+"start": 9.26,
+"end": 9.4
+},
+{
+"word": "took",
+"start": 9.4,
+"end": 9.6
+},
+{
+"word": "them",
+"start": 9.6,
+"end": 9.86
+},
+{
+"word": "wives",
+"start": 9.86,
+"end": 10.18
+},
+{
+"word": "of",
+"start": 10.18,
+"end": 10.42
+},
+{
+"word": "all",
+"start": 10.42,
+"end": 10.7
+},
+{
+"word": "which",
+"start": 10.7,
+"end": 10.9
+},
+{
+"word": "they",
+"start": 10.9,
+"end": 11.14
+},
+{
+"word": "chose.",
+"start": 11.14,
+"end": 11.46
+},
+{
+"word": "And",
+"start": 12.1,
+"end": 12.22
+},
+{
+"word": "then",
+"start": 12.22,
+"end": 12.5
+},
+{
+"word": "there",
+"start": 12.5,
+"end": 13.0
+},
+{
+"word": "were",
+"start": 13.0,
+"end": 13.16
+},
+{
+"word": "giants",
+"start": 13.16,
+"end": 13.52
+},
+{
+"word": "in",
+"start": 13.52,
+"end": 13.84
+},
+{
+"word": "the",
+"start": 13.84,
+"end": 13.96
+},
+{
+"word": "earth",
+"start": 13.96,
+"end": 14.14
+},
+{
+"word": "in",
+"start": 14.14,
+"end": 14.36
+},
+{
+"word": "those",
+"start": 14.36,
+"end": 14.58
+},
+{
+"word": "days,",
+"start": 14.58,
+"end": 14.92
+},
+{
+"word": "and",
+"start": 15.28,
+"end": 15.5
+},
+{
+"word": "also",
+"start": 15.5,
+"end": 15.84
+},
+{
+"word": "after",
+"start": 15.84,
+"end": 16.14
+},
+{
+"word": "that.",
+"start": 16.14,
+"end": 16.6
+},
+{
+"word": "Scripture",
+"start": 17.1,
+"end": 17.38
+},
+{
+"word": "says",
+"start": 17.38,
+"end": 17.76
+},
+{
+"word": "no",
+"start": 17.76,
+"end": 18.02
+},
+{
+"word": "more,",
+"start": 18.02,
+"end": 18.38
+},
+{
+"word": "and",
+"start": 18.72,
+"end": 18.88
+},
+{
+"word": "interpreters",
+"start": 18.88,
+"end": 19.5
+},
+{
+"word": "have",
+"start": 19.5,
+"end": 19.66
+},
+{
+"word": "debated",
+"start": 19.66,
+"end": 20.04
+},
+{
+"word": "these",
+"start": 20.04,
+"end": 20.38
+},
+{
+"word": "verses",
+"start": 20.38,
+"end": 20.62
+},
+{
+"word": "for",
+"start": 20.62,
+"end": 21.0
+},
+{
+"word": "centuries.",
+"start": 21.0,
+"end": 21.52
+},
+{
+"word": "The",
+"start": 22.1,
+"end": 22.26
+},
+{
+"word": "book",
+"start": 22.26,
+"end": 22.42
+},
+{
+"word": "of",
+"start": 22.42,
+"end": 22.56
+},
+{
+"word": "Enoch",
+"start": 22.56,
+"end": 23.0
+},
+{
+"word": "says",
+"start": 23.0,
+"end": 23.26
+},
+{
+"word": "a",
+"start": 23.26,
+"end": 23.44
+},
+{
+"word": "great",
+"start": 23.44,
+"end": 23.62
+},
+{
+"word": "deal",
+"start": 23.62,
+"end": 23.82
+},
+{
+"word": "more.",
+"start": 23.82,
+"end": 24.18
+},
+{
+"word": "In",
+"start": 24.64,
+"end": 24.88
+},
+{
+"word": "chapters",
+"start": 24.88,
+"end": 25.22
+},
+{
+"word": "6",
+"start": 25.22,
+"end": 25.66
+},
+{
+"word": "through",
+"start": 25.66,
+"end": 25.92
+},
+{
+"word": "10,",
+"start": 25.92,
+"end": 26.32
+},
+{
+"word": "the",
+"start": 26.8,
+"end": 26.82
+},
+{
+"word": "sons",
+"start": 26.82,
+"end": 27.1
+},
+{
+"word": "of",
+"start": 27.1,
+"end": 27.32
+},
+{
+"word": "God",
+"start": 27.32,
+"end": 27.58
+},
+{
+"word": "are",
+"start": 27.58,
+"end": 27.78
+},
+{
+"word": "identified",
+"start": 27.78,
+"end": 28.34
+},
+{
+"word": "as",
+"start": 28.34,
+"end": 28.68
+},
+{
+"word": "angels,",
+"start": 28.68,
+"end": 29.16
+},
+{
+"word": "called",
+"start": 29.54,
+"end": 29.84
+},
+{
+"word": "watchers.",
+"start": 29.84,
+"end": 30.4
+},
+{
+"word": "Two",
+"start": 31.16,
+"end": 31.28
+},
+{
+"word": "hundred",
+"start": 31.28,
+"end": 31.66
+},
+{
+"word": "of",
+"start": 31.66,
+"end": 31.86
+},
+{
+"word": "them",
+"start": 31.86,
+"end": 31.98
+},
+{
+"word": "descend",
+"start": 31.98,
+"end": 32.38
+},
+{
+"word": "upon",
+"start": 32.38,
+"end": 32.72
+},
+{
+"word": "the",
+"start": 32.72,
+"end": 32.92
+},
+{
+"word": "summit",
+"start": 32.92,
+"end": 33.18
+},
+{
+"word": "of",
+"start": 33.18,
+"end": 33.4
+},
+{
+"word": "Mount",
+"start": 33.4,
+"end": 33.64
+},
+{
+"word": "Hermon",
+"start": 33.64,
+"end": 34.08
+},
+{
+"word": "and",
+"start": 34.08,
+"end": 34.64
+},
+{
+"word": "bind",
+"start": 34.64,
+"end": 34.92
+},
+{
+"word": "themselves",
+"start": 34.92,
+"end": 35.42
+},
+{
+"word": "by",
+"start": 35.42,
+"end": 35.8
+},
+{
+"word": "an",
+"start": 35.8,
+"end": 36.06
+},
+{
+"word": "oath.",
+"start": 36.06,
+"end": 36.3
+},
+{
+"word": "They",
+"start": 36.9,
+"end": 37.06
+},
+{
+"word": "take",
+"start": 37.06,
+"end": 37.34
+},
+{
+"word": "wives.",
+"start": 37.34,
+"end": 37.76
+},
+{
+"word": "They",
+"start": 38.3,
+"end": 38.48
+},
+{
+"word": "teach",
+"start": 38.48,
+"end": 38.8
+},
+{
+"word": "forbidden",
+"start": 38.8,
+"end": 39.26
+},
+{
+"word": "knowledge.",
+"start": 39.26,
+"end": 39.76
+},
+{
+"word": "Their",
+"start": 40.32,
+"end": 40.5
+},
+{
+"word": "children,",
+"start": 40.5,
+"end": 40.84
+},
+{
+"word": "the",
+"start": 41.42,
+"end": 41.54
+},
+{
+"word": "giants,",
+"start": 41.54,
+"end": 41.94
+},
+{
+"word": "consume",
+"start": 42.62,
+"end": 42.9
+},
+{
+"word": "the",
+"start": 42.9,
+"end": 43.2
+},
+{
+"word": "labor",
+"start": 43.2,
+"end": 43.42
+},
+{
+"word": "of",
+"start": 43.42,
+"end": 43.68
+},
+{
+"word": "mankind,",
+"start": 43.68,
+"end": 44.26
+},
+{
+"word": "and",
+"start": 44.7,
+"end": 44.96
+},
+{
+"word": "the",
+"start": 44.96,
+"end": 45.08
+},
+{
+"word": "earth",
+"start": 45.08,
+"end": 45.36
+},
+{
+"word": "cries",
+"start": 45.36,
+"end": 45.72
+},
+{
+"word": "out.",
+"start": 45.72,
+"end": 46.08
+},
+{
+"word": "We",
+"start": 46.72,
+"end": 46.86
+},
+{
+"word": "should",
+"start": 46.86,
+"end": 47.04
+},
+{
+"word": "be",
+"start": 47.04,
+"end": 47.22
+},
+{
+"word": "careful",
+"start": 47.22,
+"end": 47.6
+},
+{
+"word": "here.",
+"start": 47.6,
+"end": 47.98
+},
+{
+"word": "Genesis",
+"start": 48.72,
+"end": 49.0
+},
+{
+"word": "gives",
+"start": 49.0,
+"end": 49.32
+},
+{
+"word": "us",
+"start": 49.32,
+"end": 49.54
+},
+{
+"word": "the",
+"start": 49.54,
+"end": 49.78
+},
+{
+"word": "event.",
+"start": 49.78,
+"end": 50.16
+},
+{
+"word": "Enoch",
+"start": 51.02,
+"end": 51.18
+},
+{
+"word": "gives",
+"start": 51.18,
+"end": 51.46
+},
+{
+"word": "us",
+"start": 51.46,
+"end": 51.66
+},
+{
+"word": "an",
+"start": 51.66,
+"end": 51.8
+},
+{
+"word": "expanded",
+"start": 51.8,
+"end": 52.34
+},
+{
+"word": "narrative,",
+"start": 52.34,
+"end": 52.9
+},
+{
+"word": "with",
+"start": 53.2,
+"end": 53.42
+},
+{
+"word": "names,",
+"start": 53.42,
+"end": 53.98
+},
+{
+"word": "oaths,",
+"start": 54.32,
+"end": 54.72
+},
+{
+"word": "and",
+"start": 54.86,
+"end": 54.94
+},
+{
+"word": "consequences",
+"start": 54.94,
+"end": 55.58
+},
+{
+"word": "that",
+"start": 55.58,
+"end": 55.98
+},
+{
+"word": "Scripture",
+"start": 55.98,
+"end": 56.18
+},
+{
+"word": "does",
+"start": 56.18,
+"end": 56.56
+},
+{
+"word": "not",
+"start": 56.56,
+"end": 56.8
+},
+{
+"word": "record.",
+"start": 56.8,
+"end": 57.22
+},
+{
+"word": "But",
+"start": 57.88,
+"end": 58.14
+},
+{
+"word": "both",
+"start": 58.14,
+"end": 58.38
+},
+{
+"word": "accounts",
+"start": 58.38,
+"end": 58.8
+},
+{
+"word": "agree",
+"start": 58.8,
+"end": 59.14
+},
+{
+"word": "on",
+"start": 59.14,
+"end": 59.32
+},
+{
+"word": "one",
+"start": 59.32,
+"end": 59.58
+},
+{
+"word": "point.",
+"start": 59.58,
+"end": 59.96
+},
+{
+"word": "A",
+"start": 60.48,
+"end": 60.72
+},
+{
+"word": "boundary",
+"start": 60.72,
+"end": 61.08
+},
+{
+"word": "established",
+"start": 61.08,
+"end": 61.7
+},
+{
+"word": "by",
+"start": 61.7,
+"end": 62.0
+},
+{
+"word": "God",
+"start": 62.0,
+"end": 62.32
+},
+{
+"word": "was",
+"start": 62.32,
+"end": 62.54
+},
+{
+"word": "crossed,",
+"start": 62.54,
+"end": 63.0
+},
+{
+"word": "and",
+"start": 63.38,
+"end": 63.68
+},
+{
+"word": "crossing",
+"start": 63.68,
+"end": 64.08
+},
+{
+"word": "it",
+"start": 64.08,
+"end": 64.36
+},
+{
+"word": "brought",
+"start": 64.36,
+"end": 64.56
+},
+{
+"word": "corruption",
+"start": 64.56,
+"end": 65.16
+},
+{
+"word": "upon",
+"start": 65.16,
+"end": 65.48
+},
+{
+"word": "the",
+"start": 65.48,
+"end": 65.68
+},
+{
+"word": "earth.",
+"start": 65.68,
+"end": 65.9
+},
+{
+"word": "And",
+"start": 66.62,
+"end": 66.86
+},
+{
+"word": "in",
+"start": 66.86,
+"end": 67.02
+},
+{
+"word": "Enoch,",
+"start": 67.02,
+"end": 67.58
+},
+{
+"word": "heaven",
+"start": 68.18,
+"end": 68.18
+},
+{
+"word": "does",
+"start": 68.18,
+"end": 68.44
+},
+{
+"word": "not",
+"start": 68.44,
+"end": 68.68
+},
+{
+"word": "remain",
+"start": 68.68,
+"end": 69.0
+},
+{
+"word": "silent.",
+"start": 69.0,
+"end": 69.56
+},
+{
+"word": "The",
+"start": 70.2,
+"end": 70.38
+},
+{
+"word": "archangels",
+"start": 70.38,
+"end": 71.04
+},
+{
+"word": "bring",
+"start": 71.04,
+"end": 71.32
+},
+{
+"word": "the",
+"start": 71.32,
+"end": 71.5
+},
+{
+"word": "cry",
+"start": 71.5,
+"end": 71.84
+},
+{
+"word": "of",
+"start": 71.84,
+"end": 72.02
+},
+{
+"word": "the",
+"start": 72.02,
+"end": 72.14
+},
+{
+"word": "earth",
+"start": 72.14,
+"end": 72.42
+},
+{
+"word": "before",
+"start": 72.42,
+"end": 72.8
+},
+{
+"word": "the",
+"start": 72.8,
+"end": 72.98
+},
+{
+"word": "Most",
+"start": 72.98,
+"end": 73.16
+},
+{
+"word": "High,",
+"start": 73.16,
+"end": 73.64
+},
+{
+"word": "and",
+"start": 74.04,
+"end": 74.34
+},
+{
+"word": "judgment",
+"start": 74.34,
+"end": 74.74
+},
+{
+"word": "begins.",
+"start": 74.74,
+"end": 75.46
+}
+],
+"02_prison": [
+{
+"word": "In",
+"start": 0.0,
+"end": 0.3
+},
+{
+"word": "1",
+"start": 0.3,
+"end": 0.48
+},
+{
+"word": "Enoch",
+"start": 0.48,
+"end": 1.04
+},
+{
+"word": "chapter",
+"start": 1.04,
+"end": 1.26
+},
+{
+"word": "10,",
+"start": 1.26,
+"end": 1.74
+},
+{
+"word": "the",
+"start": 2.24,
+"end": 2.26
+},
+{
+"word": "Lord",
+"start": 2.26,
+"end": 2.48
+},
+{
+"word": "commands",
+"start": 2.48,
+"end": 2.98
+},
+{
+"word": "Raphael,",
+"start": 2.98,
+"end": 3.48
+},
+{
+"word": "bind",
+"start": 4.72,
+"end": 4.72
+},
+{
+"word": "Azazel",
+"start": 4.72,
+"end": 5.48
+},
+{
+"word": "hand",
+"start": 5.48,
+"end": 5.98
+},
+{
+"word": "and",
+"start": 5.98,
+"end": 6.24
+},
+{
+"word": "foot",
+"start": 6.24,
+"end": 6.5
+},
+{
+"word": "and",
+"start": 6.5,
+"end": 7.04
+},
+{
+"word": "cast",
+"start": 7.04,
+"end": 7.32
+},
+{
+"word": "him",
+"start": 7.32,
+"end": 7.6
+},
+{
+"word": "into",
+"start": 7.6,
+"end": 7.82
+},
+{
+"word": "the",
+"start": 7.82,
+"end": 7.98
+},
+{
+"word": "darkness.",
+"start": 7.98,
+"end": 8.38
+},
+{
+"word": "Michael",
+"start": 9.48,
+"end": 9.48
+},
+{
+"word": "is",
+"start": 9.48,
+"end": 9.74
+},
+{
+"word": "sent",
+"start": 9.74,
+"end": 9.94
+},
+{
+"word": "to",
+"start": 9.94,
+"end": 10.14
+},
+{
+"word": "bind",
+"start": 10.14,
+"end": 10.42
+},
+{
+"word": "Semjaza",
+"start": 10.42,
+"end": 11.04
+},
+{
+"word": "and",
+"start": 11.04,
+"end": 11.38
+},
+{
+"word": "his",
+"start": 11.38,
+"end": 11.54
+},
+{
+"word": "associates,",
+"start": 11.54,
+"end": 12.06
+},
+{
+"word": "fast",
+"start": 12.92,
+"end": 13.02
+},
+{
+"word": "for",
+"start": 13.02,
+"end": 13.36
+},
+{
+"word": "70",
+"start": 13.36,
+"end": 13.74
+},
+{
+"word": "generations",
+"start": 13.74,
+"end": 14.38
+},
+{
+"word": "in",
+"start": 14.38,
+"end": 14.68
+},
+{
+"word": "the",
+"start": 14.68,
+"end": 14.82
+},
+{
+"word": "valleys",
+"start": 14.82,
+"end": 15.04
+},
+{
+"word": "of",
+"start": 15.04,
+"end": 15.3
+},
+{
+"word": "the",
+"start": 15.3,
+"end": 15.42
+},
+{
+"word": "earth",
+"start": 15.42,
+"end": 15.72
+},
+{
+"word": "till",
+"start": 15.72,
+"end": 16.28
+},
+{
+"word": "the",
+"start": 16.28,
+"end": 16.46
+},
+{
+"word": "day",
+"start": 16.46,
+"end": 16.66
+},
+{
+"word": "of",
+"start": 16.66,
+"end": 16.84
+},
+{
+"word": "their",
+"start": 16.84,
+"end": 17.0
+},
+{
+"word": "judgment.",
+"start": 17.0,
+"end": 17.4
+},
+{
+"word": "Notice",
+"start": 18.32,
+"end": 18.48
+},
+{
+"word": "the",
+"start": 18.48,
+"end": 18.82
+},
+{
+"word": "shape",
+"start": 18.82,
+"end": 19.08
+},
+{
+"word": "of",
+"start": 19.08,
+"end": 19.28
+},
+{
+"word": "that",
+"start": 19.28,
+"end": 19.48
+},
+{
+"word": "sentence.",
+"start": 19.48,
+"end": 19.98
+},
+{
+"word": "There",
+"start": 20.48,
+"end": 20.6
+},
+{
+"word": "is",
+"start": 20.6,
+"end": 20.72
+},
+{
+"word": "a",
+"start": 20.72,
+"end": 20.86
+},
+{
+"word": "confinement",
+"start": 20.86,
+"end": 21.34
+},
+{
+"word": "now",
+"start": 21.34,
+"end": 21.82
+},
+{
+"word": "and",
+"start": 21.82,
+"end": 22.18
+},
+{
+"word": "a",
+"start": 22.18,
+"end": 22.34
+},
+{
+"word": "judgment",
+"start": 22.34,
+"end": 22.64
+},
+{
+"word": "still",
+"start": 22.64,
+"end": 23.08
+},
+{
+"word": "to",
+"start": 23.08,
+"end": 23.32
+},
+{
+"word": "come.",
+"start": 23.32,
+"end": 23.64
+},
+{
+"word": "The",
+"start": 24.18,
+"end": 24.3
+},
+{
+"word": "New",
+"start": 24.3,
+"end": 24.5
+},
+{
+"word": "Testament",
+"start": 24.5,
+"end": 24.9
+},
+{
+"word": "uses",
+"start": 24.9,
+"end": 25.42
+},
+{
+"word": "strikingly",
+"start": 25.42,
+"end": 26.04
+},
+{
+"word": "similar",
+"start": 26.04,
+"end": 26.62
+},
+{
+"word": "language.",
+"start": 26.62,
+"end": 27.22
+},
+{
+"word": "Jude",
+"start": 27.22,
+"end": 28.06
+},
+{
+"word": "writes,",
+"start": 28.06,
+"end": 28.62
+},
+{
+"word": "And",
+"start": 29.28,
+"end": 29.28
+},
+{
+"word": "the",
+"start": 29.28,
+"end": 29.42
+},
+{
+"word": "angels",
+"start": 29.42,
+"end": 29.88
+},
+{
+"word": "which",
+"start": 29.88,
+"end": 30.22
+},
+{
+"word": "kept",
+"start": 30.22,
+"end": 30.5
+},
+{
+"word": "not",
+"start": 30.5,
+"end": 30.8
+},
+{
+"word": "their",
+"start": 30.8,
+"end": 31.02
+},
+{
+"word": "first",
+"start": 31.02,
+"end": 31.38
+},
+{
+"word": "estate,",
+"start": 31.38,
+"end": 31.8
+},
+{
+"word": "But",
+"start": 32.22,
+"end": 32.34
+},
+{
+"word": "left",
+"start": 32.34,
+"end": 32.56
+},
+{
+"word": "their",
+"start": 32.56,
+"end": 32.78
+},
+{
+"word": "own",
+"start": 32.78,
+"end": 33.02
+},
+{
+"word": "habitation,",
+"start": 33.02,
+"end": 33.76
+},
+{
+"word": "He",
+"start": 34.04,
+"end": 34.2
+},
+{
+"word": "hath",
+"start": 34.2,
+"end": 34.38
+},
+{
+"word": "reserved",
+"start": 34.38,
+"end": 34.94
+},
+{
+"word": "in",
+"start": 34.94,
+"end": 35.18
+},
+{
+"word": "everlasting",
+"start": 35.18,
+"end": 35.72
+},
+{
+"word": "chains",
+"start": 35.72,
+"end": 36.4
+},
+{
+"word": "under",
+"start": 36.4,
+"end": 36.74
+},
+{
+"word": "darkness,",
+"start": 36.74,
+"end": 37.3
+},
+{
+"word": "Unto",
+"start": 37.58,
+"end": 37.86
+},
+{
+"word": "the",
+"start": 37.86,
+"end": 38.0
+},
+{
+"word": "judgment",
+"start": 38.0,
+"end": 38.32
+},
+{
+"word": "of",
+"start": 38.32,
+"end": 38.62
+},
+{
+"word": "the",
+"start": 38.62,
+"end": 38.74
+},
+{
+"word": "great",
+"start": 38.74,
+"end": 38.96
+},
+{
+"word": "day.",
+"start": 38.96,
+"end": 39.38
+},
+{
+"word": "And",
+"start": 39.9,
+"end": 40.14
+},
+{
+"word": "Peter",
+"start": 40.14,
+"end": 40.36
+},
+{
+"word": "writes,",
+"start": 40.36,
+"end": 40.8
+},
+{
+"word": "For",
+"start": 41.42,
+"end": 41.42
+},
+{
+"word": "if",
+"start": 41.42,
+"end": 41.62
+},
+{
+"word": "God",
+"start": 41.62,
+"end": 41.94
+},
+{
+"word": "spared",
+"start": 41.94,
+"end": 42.36
+},
+{
+"word": "not",
+"start": 42.36,
+"end": 42.7
+},
+{
+"word": "the",
+"start": 42.7,
+"end": 42.92
+},
+{
+"word": "angels",
+"start": 42.92,
+"end": 43.36
+},
+{
+"word": "that",
+"start": 43.36,
+"end": 43.66
+},
+{
+"word": "sinned,",
+"start": 43.66,
+"end": 44.36
+},
+{
+"word": "But",
+"start": 44.44,
+"end": 44.64
+},
+{
+"word": "cast",
+"start": 44.64,
+"end": 44.9
+},
+{
+"word": "them",
+"start": 44.9,
+"end": 45.16
+},
+{
+"word": "down",
+"start": 45.16,
+"end": 45.42
+},
+{
+"word": "to",
+"start": 45.42,
+"end": 45.66
+},
+{
+"word": "hell,",
+"start": 45.66,
+"end": 45.9
+},
+{
+"word": "And",
+"start": 46.28,
+"end": 46.46
+},
+{
+"word": "delivered",
+"start": 46.46,
+"end": 46.78
+},
+{
+"word": "them",
+"start": 46.78,
+"end": 47.04
+},
+{
+"word": "into",
+"start": 47.04,
+"end": 47.3
+},
+{
+"word": "chains",
+"start": 47.3,
+"end": 47.62
+},
+{
+"word": "of",
+"start": 47.62,
+"end": 47.86
+},
+{
+"word": "darkness,",
+"start": 47.86,
+"end": 48.32
+},
+{
+"word": "To",
+"start": 48.72,
+"end": 48.86
+},
+{
+"word": "be",
+"start": 48.86,
+"end": 49.02
+},
+{
+"word": "reserved",
+"start": 49.02,
+"end": 49.54
+},
+{
+"word": "unto",
+"start": 49.54,
+"end": 49.92
+},
+{
+"word": "judgment.",
+"start": 49.92,
+"end": 50.4
+},
+{
+"word": "The",
+"start": 51.26,
+"end": 51.68
+},
+{
+"word": "word",
+"start": 51.68,
+"end": 51.9
+},
+{
+"word": "Peter",
+"start": 51.9,
+"end": 52.28
+},
+{
+"word": "uses",
+"start": 52.28,
+"end": 52.64
+},
+{
+"word": "for",
+"start": 52.64,
+"end": 52.96
+},
+{
+"word": "hell",
+"start": 52.96,
+"end": 53.24
+},
+{
+"word": "is",
+"start": 53.24,
+"end": 53.76
+},
+{
+"word": "unusual.",
+"start": 53.76,
+"end": 54.34
+},
+{
+"word": "It",
+"start": 54.34,
+"end": 54.94
+},
+{
+"word": "is",
+"start": 54.94,
+"end": 55.08
+},
+{
+"word": "Tartarus,",
+"start": 55.08,
+"end": 55.74
+},
+{
+"word": "a",
+"start": 56.22,
+"end": 56.3
+},
+{
+"word": "term",
+"start": 56.3,
+"end": 56.56
+},
+{
+"word": "found",
+"start": 56.56,
+"end": 56.86
+},
+{
+"word": "nowhere",
+"start": 56.86,
+"end": 57.2
+},
+{
+"word": "else",
+"start": 57.2,
+"end": 57.5
+},
+{
+"word": "in",
+"start": 57.5,
+"end": 57.68
+},
+{
+"word": "the",
+"start": 57.68,
+"end": 57.78
+},
+{
+"word": "New",
+"start": 57.78,
+"end": 57.94
+},
+{
+"word": "Testament.",
+"start": 57.94,
+"end": 58.38
+},
+{
+"word": "Both",
+"start": 59.46,
+"end": 59.6
+},
+{
+"word": "apostles",
+"start": 59.6,
+"end": 60.1
+},
+{
+"word": "describe",
+"start": 60.1,
+"end": 60.66
+},
+{
+"word": "angels",
+"start": 60.66,
+"end": 61.12
+},
+{
+"word": "who",
+"start": 61.12,
+"end": 61.36
+},
+{
+"word": "are",
+"start": 61.36,
+"end": 61.48
+},
+{
+"word": "already",
+"start": 61.48,
+"end": 61.9
+},
+{
+"word": "confined",
+"start": 61.9,
+"end": 62.54
+},
+{
+"word": "and",
+"start": 62.54,
+"end": 63.18
+},
+{
+"word": "yet",
+"start": 63.18,
+"end": 63.38
+},
+{
+"word": "still",
+"start": 63.38,
+"end": 63.7
+},
+{
+"word": "reserved,",
+"start": 63.7,
+"end": 64.3
+},
+{
+"word": "waiting",
+"start": 64.68,
+"end": 64.9
+},
+{
+"word": "for",
+"start": 64.9,
+"end": 65.16
+},
+{
+"word": "a",
+"start": 65.16,
+"end": 65.32
+},
+{
+"word": "judgment",
+"start": 65.32,
+"end": 65.62
+},
+{
+"word": "that",
+"start": 65.62,
+"end": 65.92
+},
+{
+"word": "has",
+"start": 65.92,
+"end": 66.04
+},
+{
+"word": "not",
+"start": 66.04,
+"end": 66.3
+},
+{
+"word": "yet",
+"start": 66.3,
+"end": 66.54
+},
+{
+"word": "taken",
+"start": 66.54,
+"end": 66.82
+},
+{
+"word": "place.",
+"start": 66.82,
+"end": 67.22
+},
+{
+"word": "But",
+"start": 67.86,
+"end": 68.04
+},
+{
+"word": "we",
+"start": 68.04,
+"end": 68.2
+},
+{
+"word": "must",
+"start": 68.2,
+"end": 68.44
+},
+{
+"word": "read",
+"start": 68.44,
+"end": 68.74
+},
+{
+"word": "carefully.",
+"start": 68.74,
+"end": 69.3
+},
+{
+"word": "Jude",
+"start": 69.98,
+"end": 70.06
+},
+{
+"word": "and",
+"start": 70.06,
+"end": 70.34
+},
+{
+"word": "Peter",
+"start": 70.34,
+"end": 70.72
+},
+{
+"word": "speak",
+"start": 70.72,
+"end": 71.1
+},
+{
+"word": "of",
+"start": 71.1,
+"end": 71.28
+},
+{
+"word": "particular",
+"start": 71.28,
+"end": 71.78
+},
+{
+"word": "angels,",
+"start": 71.78,
+"end": 72.38
+},
+{
+"word": "those",
+"start": 72.96,
+"end": 73.02
+},
+{
+"word": "who",
+"start": 73.02,
+"end": 73.26
+},
+{
+"word": "left",
+"start": 73.26,
+"end": 73.48
+},
+{
+"word": "their",
+"start": 73.48,
+"end": 73.68
+},
+{
+"word": "own",
+"start": 73.68,
+"end": 73.9
+},
+{
+"word": "habitation",
+"start": 73.9,
+"end": 74.62
+},
+{
+"word": "and",
+"start": 74.62,
+"end": 75.0
+},
+{
+"word": "sinned.",
+"start": 75.0,
+"end": 75.72
+},
+{
+"word": "They",
+"start": 76.02,
+"end": 76.1
+},
+{
+"word": "do",
+"start": 76.1,
+"end": 76.24
+},
+{
+"word": "not",
+"start": 76.24,
+"end": 76.46
+},
+{
+"word": "say",
+"start": 76.46,
+"end": 76.82
+},
+{
+"word": "that",
+"start": 76.82,
+"end": 77.06
+},
+{
+"word": "every",
+"start": 77.06,
+"end": 77.42
+},
+{
+"word": "rebellious",
+"start": 77.42,
+"end": 77.94
+},
+{
+"word": "spirit",
+"start": 77.94,
+"end": 78.36
+},
+{
+"word": "is",
+"start": 78.36,
+"end": 78.68
+},
+{
+"word": "presently",
+"start": 78.68,
+"end": 79.06
+},
+{
+"word": "in",
+"start": 79.06,
+"end": 79.36
+},
+{
+"word": "chains.",
+"start": 79.36,
+"end": 79.72
+},
+{
+"word": "Elsewhere,",
+"start": 80.48,
+"end": 81.04
+},
+{
+"word": "Scripture",
+"start": 81.28,
+"end": 81.56
+},
+{
+"word": "plainly",
+"start": 81.56,
+"end": 82.12
+},
+{
+"word": "describes",
+"start": 82.12,
+"end": 82.7
+},
+{
+"word": "evil",
+"start": 82.7,
+"end": 83.08
+},
+{
+"word": "spirits",
+"start": 83.08,
+"end": 83.5
+},
+{
+"word": "still",
+"start": 83.5,
+"end": 83.84
+},
+{
+"word": "active",
+"start": 83.84,
+"end": 84.2
+},
+{
+"word": "in",
+"start": 84.2,
+"end": 84.42
+},
+{
+"word": "the",
+"start": 84.42,
+"end": 84.52
+},
+{
+"word": "world.",
+"start": 84.52,
+"end": 84.82
+},
+{
+"word": "So",
+"start": 85.4,
+"end": 85.5
+},
+{
+"word": "some",
+"start": 85.5,
+"end": 85.78
+},
+{
+"word": "are",
+"start": 85.78,
+"end": 85.94
+},
+{
+"word": "held,",
+"start": 85.94,
+"end": 86.38
+},
+{
+"word": "others",
+"start": 86.76,
+"end": 87.0
+},
+{
+"word": "are",
+"start": 87.0,
+"end": 87.22
+},
+{
+"word": "not,",
+"start": 87.22,
+"end": 87.52
+},
+{
+"word": "and",
+"start": 88.0,
+"end": 88.1
+},
+{
+"word": "all",
+"start": 88.1,
+"end": 88.34
+},
+{
+"word": "of",
+"start": 88.34,
+"end": 88.5
+},
+{
+"word": "them,",
+"start": 88.5,
+"end": 88.66
+},
+{
+"word": "it",
+"start": 88.7,
+"end": 88.82
+},
+{
+"word": "seems,",
+"start": 88.82,
+"end": 89.08
+},
+{
+"word": "are",
+"start": 89.32,
+"end": 89.36
+},
+{
+"word": "waiting.",
+"start": 89.36,
+"end": 89.64
+}
+],
+"03_spirits": [
+{
+"word": "In",
+"start": 0.0,
+"end": 0.36
+},
+{
+"word": "Part",
+"start": 0.36,
+"end": 0.5
+},
+{
+"word": "3,",
+"start": 0.5,
+"end": 0.9
+},
+{
+"word": "we",
+"start": 1.14,
+"end": 1.3
+},
+{
+"word": "examined",
+"start": 1.3,
+"end": 1.68
+},
+{
+"word": "one",
+"start": 1.68,
+"end": 1.98
+},
+{
+"word": "of",
+"start": 1.98,
+"end": 2.14
+},
+{
+"word": "the",
+"start": 2.14,
+"end": 2.2
+},
+{
+"word": "most",
+"start": 2.2,
+"end": 2.46
+},
+{
+"word": "unsettling",
+"start": 2.46,
+"end": 3.12
+},
+{
+"word": "passages",
+"start": 3.12,
+"end": 3.82
+},
+{
+"word": "in",
+"start": 3.82,
+"end": 4.4
+},
+{
+"word": "the",
+"start": 4.4,
+"end": 4.54
+},
+{
+"word": "Enochic",
+"start": 4.54,
+"end": 5.06
+},
+{
+"word": "tradition.",
+"start": 5.06,
+"end": 5.46
+},
+{
+"word": "In",
+"start": 6.16,
+"end": 6.28
+},
+{
+"word": "1",
+"start": 6.28,
+"end": 6.5
+},
+{
+"word": "Enoch,",
+"start": 6.5,
+"end": 7.14
+},
+{
+"word": "Chapter",
+"start": 7.16,
+"end": 7.5
+},
+{
+"word": "15,",
+"start": 7.5,
+"end": 8.1
+},
+{
+"word": "God",
+"start": 8.82,
+"end": 8.84
+},
+{
+"word": "tells",
+"start": 8.84,
+"end": 9.22
+},
+{
+"word": "Enoch",
+"start": 9.22,
+"end": 9.8
+},
+{
+"word": "that",
+"start": 9.8,
+"end": 10.0
+},
+{
+"word": "the",
+"start": 10.0,
+"end": 10.18
+},
+{
+"word": "giants",
+"start": 10.18,
+"end": 10.7
+},
+{
+"word": "produced",
+"start": 10.7,
+"end": 11.52
+},
+{
+"word": "from",
+"start": 11.52,
+"end": 11.88
+},
+{
+"word": "the",
+"start": 11.88,
+"end": 12.06
+},
+{
+"word": "spirits",
+"start": 12.06,
+"end": 12.4
+},
+{
+"word": "and",
+"start": 12.4,
+"end": 12.66
+},
+{
+"word": "flesh",
+"start": 12.66,
+"end": 13.06
+},
+{
+"word": "shall",
+"start": 13.06,
+"end": 13.58
+},
+{
+"word": "be",
+"start": 13.58,
+"end": 13.76
+},
+{
+"word": "called",
+"start": 13.76,
+"end": 14.06
+},
+{
+"word": "evil",
+"start": 14.06,
+"end": 14.54
+},
+{
+"word": "spirits",
+"start": 14.54,
+"end": 15.02
+},
+{
+"word": "upon",
+"start": 15.02,
+"end": 15.38
+},
+{
+"word": "the",
+"start": 15.38,
+"end": 15.6
+},
+{
+"word": "earth,",
+"start": 15.6,
+"end": 15.88
+},
+{
+"word": "and",
+"start": 16.2,
+"end": 16.42
+},
+{
+"word": "on",
+"start": 16.42,
+"end": 16.56
+},
+{
+"word": "the",
+"start": 16.56,
+"end": 16.7
+},
+{
+"word": "earth",
+"start": 16.7,
+"end": 17.04
+},
+{
+"word": "shall",
+"start": 17.04,
+"end": 17.4
+},
+{
+"word": "be",
+"start": 17.4,
+"end": 17.6
+},
+{
+"word": "their",
+"start": 17.6,
+"end": 17.8
+},
+{
+"word": "dwelling.",
+"start": 17.8,
+"end": 18.16
+},
+{
+"word": "When",
+"start": 18.7,
+"end": 18.8
+},
+{
+"word": "the",
+"start": 18.8,
+"end": 18.96
+},
+{
+"word": "giants",
+"start": 18.96,
+"end": 19.24
+},
+{
+"word": "died,",
+"start": 19.24,
+"end": 19.68
+},
+{
+"word": "Enoch",
+"start": 19.84,
+"end": 20.1
+},
+{
+"word": "says,",
+"start": 20.1,
+"end": 20.36
+},
+{
+"word": "their",
+"start": 20.72,
+"end": 20.86
+},
+{
+"word": "spirits",
+"start": 20.86,
+"end": 21.24
+},
+{
+"word": "did",
+"start": 21.24,
+"end": 21.48
+},
+{
+"word": "not",
+"start": 21.48,
+"end": 21.72
+},
+{
+"word": "ascend",
+"start": 21.72,
+"end": 22.0
+},
+{
+"word": "to",
+"start": 22.0,
+"end": 22.28
+},
+{
+"word": "heaven",
+"start": 22.28,
+"end": 22.5
+},
+{
+"word": "because",
+"start": 22.5,
+"end": 23.1
+},
+{
+"word": "they",
+"start": 23.1,
+"end": 23.34
+},
+{
+"word": "had",
+"start": 23.34,
+"end": 23.48
+},
+{
+"word": "been",
+"start": 23.48,
+"end": 23.68
+},
+{
+"word": "born",
+"start": 23.68,
+"end": 23.96
+},
+{
+"word": "on",
+"start": 23.96,
+"end": 24.3
+},
+{
+"word": "the",
+"start": 24.3,
+"end": 24.44
+},
+{
+"word": "earth.",
+"start": 24.44,
+"end": 24.72
+},
+{
+"word": "They",
+"start": 25.14,
+"end": 25.32
+},
+{
+"word": "remained.",
+"start": 25.32,
+"end": 25.72
+},
+{
+"word": "and",
+"start": 25.72,
+"end": 26.38
+},
+{
+"word": "chapter",
+"start": 26.38,
+"end": 26.64
+},
+{
+"word": "16",
+"start": 26.64,
+"end": 27.2
+},
+{
+"word": "says",
+"start": 27.2,
+"end": 27.56
+},
+{
+"word": "they",
+"start": 27.56,
+"end": 28.04
+},
+{
+"word": "would",
+"start": 28.04,
+"end": 28.2
+},
+{
+"word": "continue",
+"start": 28.2,
+"end": 28.66
+},
+{
+"word": "their",
+"start": 28.66,
+"end": 28.92
+},
+{
+"word": "destruction",
+"start": 28.92,
+"end": 29.52
+},
+{
+"word": "until",
+"start": 29.52,
+"end": 30.28
+},
+{
+"word": "the",
+"start": 30.28,
+"end": 30.48
+},
+{
+"word": "day",
+"start": 30.48,
+"end": 30.7
+},
+{
+"word": "of",
+"start": 30.7,
+"end": 30.88
+},
+{
+"word": "the",
+"start": 30.88,
+"end": 31.0
+},
+{
+"word": "consummation,",
+"start": 31.0,
+"end": 31.76
+},
+{
+"word": "the",
+"start": 32.26,
+"end": 32.28
+},
+{
+"word": "great",
+"start": 32.28,
+"end": 32.56
+},
+{
+"word": "judgment",
+"start": 32.56,
+"end": 32.98
+},
+{
+"word": "in",
+"start": 32.98,
+"end": 33.38
+},
+{
+"word": "which",
+"start": 33.38,
+"end": 33.54
+},
+{
+"word": "the",
+"start": 33.54,
+"end": 33.74
+},
+{
+"word": "age",
+"start": 33.74,
+"end": 34.1
+},
+{
+"word": "shall",
+"start": 34.1,
+"end": 34.4
+},
+{
+"word": "be",
+"start": 34.4,
+"end": 34.62
+},
+{
+"word": "consummated.",
+"start": 34.62,
+"end": 35.28
+},
+{
+"word": "Now",
+"start": 35.9,
+"end": 35.96
+},
+{
+"word": "consider",
+"start": 35.96,
+"end": 36.32
+},
+{
+"word": "the",
+"start": 36.32,
+"end": 36.56
+},
+{
+"word": "words",
+"start": 36.56,
+"end": 36.7
+},
+{
+"word": "of",
+"start": 36.7,
+"end": 36.9
+},
+{
+"word": "Jesus",
+"start": 36.9,
+"end": 37.24
+},
+{
+"word": "in",
+"start": 37.24,
+"end": 37.54
+},
+{
+"word": "Matthew",
+"start": 37.54,
+"end": 37.9
+},
+{
+"word": "chapter",
+"start": 37.9,
+"end": 38.26
+},
+{
+"word": "12.",
+"start": 38.26,
+"end": 38.7
+},
+{
+"word": "When",
+"start": 39.34,
+"end": 39.42
+},
+{
+"word": "the",
+"start": 39.42,
+"end": 39.58
+},
+{
+"word": "unclean",
+"start": 39.58,
+"end": 40.16
+},
+{
+"word": "spirit",
+"start": 40.16,
+"end": 40.5
+},
+{
+"word": "is",
+"start": 40.5,
+"end": 40.8
+},
+{
+"word": "gone",
+"start": 40.8,
+"end": 41.02
+},
+{
+"word": "out",
+"start": 41.02,
+"end": 41.24
+},
+{
+"word": "of",
+"start": 41.24,
+"end": 41.36
+},
+{
+"word": "a",
+"start": 41.36,
+"end": 41.48
+},
+{
+"word": "man,",
+"start": 41.48,
+"end": 41.78
+},
+{
+"word": "he",
+"start": 42.32,
+"end": 42.34
+},
+{
+"word": "walketh",
+"start": 42.34,
+"end": 42.82
+},
+{
+"word": "through",
+"start": 42.82,
+"end": 43.04
+},
+{
+"word": "dry",
+"start": 43.04,
+"end": 43.36
+},
+{
+"word": "places,",
+"start": 43.36,
+"end": 43.9
+},
+{
+"word": "seeking",
+"start": 44.24,
+"end": 44.56
+},
+{
+"word": "rest,",
+"start": 44.56,
+"end": 44.98
+},
+{
+"word": "and",
+"start": 45.42,
+"end": 45.6
+},
+{
+"word": "findeth",
+"start": 45.6,
+"end": 46.12
+},
+{
+"word": "none.",
+"start": 46.12,
+"end": 46.42
+},
+{
+"word": "The",
+"start": 47.52,
+"end": 47.68
+},
+{
+"word": "spirit",
+"start": 47.68,
+"end": 48.04
+},
+{
+"word": "then",
+"start": 48.04,
+"end": 48.34
+},
+{
+"word": "returns",
+"start": 48.34,
+"end": 48.74
+},
+{
+"word": "to",
+"start": 48.74,
+"end": 49.04
+},
+{
+"word": "the",
+"start": 49.04,
+"end": 49.18
+},
+{
+"word": "house",
+"start": 49.18,
+"end": 49.38
+},
+{
+"word": "it",
+"start": 49.38,
+"end": 49.58
+},
+{
+"word": "left",
+"start": 49.58,
+"end": 49.86
+},
+{
+"word": "and",
+"start": 49.86,
+"end": 50.36
+},
+{
+"word": "finds",
+"start": 50.36,
+"end": 50.66
+},
+{
+"word": "it",
+"start": 50.66,
+"end": 50.9
+},
+{
+"word": "empty,",
+"start": 50.9,
+"end": 51.34
+},
+{
+"word": "swept,",
+"start": 51.6,
+"end": 51.92
+},
+{
+"word": "and",
+"start": 52.26,
+"end": 52.42
+},
+{
+"word": "garnished,",
+"start": 52.42,
+"end": 52.98
+},
+{
+"word": "and",
+"start": 52.98,
+"end": 53.5
+},
+{
+"word": "it",
+"start": 53.5,
+"end": 53.64
+},
+{
+"word": "brings",
+"start": 53.64,
+"end": 53.92
+},
+{
+"word": "with",
+"start": 53.92,
+"end": 54.18
+},
+{
+"word": "it",
+"start": 54.18,
+"end": 54.48
+},
+{
+"word": "seven",
+"start": 54.48,
+"end": 55.02
+},
+{
+"word": "other",
+"start": 55.02,
+"end": 55.42
+},
+{
+"word": "spirits",
+"start": 55.42,
+"end": 55.82
+},
+{
+"word": "more",
+"start": 55.82,
+"end": 56.14
+},
+{
+"word": "wicked",
+"start": 56.14,
+"end": 56.48
+},
+{
+"word": "than",
+"start": 56.48,
+"end": 56.7
+},
+{
+"word": "himself.",
+"start": 56.7,
+"end": 57.16
+},
+{
+"word": "These",
+"start": 58.14,
+"end": 58.28
+},
+{
+"word": "are",
+"start": 58.28,
+"end": 58.46
+},
+{
+"word": "restless",
+"start": 58.46,
+"end": 58.88
+},
+{
+"word": "spirits,",
+"start": 58.88,
+"end": 59.46
+},
+{
+"word": "wandering,",
+"start": 59.88,
+"end": 60.34
+},
+{
+"word": "seeking",
+"start": 61.02,
+"end": 61.24
+},
+{
+"word": "a",
+"start": 61.24,
+"end": 61.46
+},
+{
+"word": "dwelling.",
+"start": 61.46,
+"end": 61.8
+},
+{
+"word": "The",
+"start": 62.5,
+"end": 62.58
+},
+{
+"word": "resemblance",
+"start": 62.58,
+"end": 62.96
+},
+{
+"word": "to",
+"start": 62.96,
+"end": 63.38
+},
+{
+"word": "the",
+"start": 63.38,
+"end": 63.52
+},
+{
+"word": "Enochic",
+"start": 63.52,
+"end": 64.08
+},
+{
+"word": "picture",
+"start": 64.08,
+"end": 64.4
+},
+{
+"word": "is",
+"start": 64.4,
+"end": 65.02
+},
+{
+"word": "difficult",
+"start": 65.02,
+"end": 65.4
+},
+{
+"word": "to",
+"start": 65.4,
+"end": 65.74
+},
+{
+"word": "ignore.",
+"start": 65.74,
+"end": 66.16
+},
+{
+"word": "But",
+"start": 66.86,
+"end": 66.96
+},
+{
+"word": "I",
+"start": 66.96,
+"end": 67.08
+},
+{
+"word": "want",
+"start": 67.08,
+"end": 67.32
+},
+{
+"word": "to",
+"start": 67.32,
+"end": 67.52
+},
+{
+"word": "be",
+"start": 67.52,
+"end": 67.68
+},
+{
+"word": "precise.",
+"start": 67.68,
+"end": 68.2
+},
+{
+"word": "The",
+"start": 68.92,
+"end": 69.04
+},
+{
+"word": "New",
+"start": 69.04,
+"end": 69.22
+},
+{
+"word": "Testament",
+"start": 69.22,
+"end": 69.68
+},
+{
+"word": "never",
+"start": 69.68,
+"end": 70.18
+},
+{
+"word": "identifies",
+"start": 70.18,
+"end": 70.98
+},
+{
+"word": "demons",
+"start": 70.98,
+"end": 71.56
+},
+{
+"word": "as",
+"start": 71.56,
+"end": 72.18
+},
+{
+"word": "the",
+"start": 72.18,
+"end": 72.38
+},
+{
+"word": "disembodied",
+"start": 72.38,
+"end": 73.06
+},
+{
+"word": "spirits",
+"start": 73.06,
+"end": 73.5
+},
+{
+"word": "of",
+"start": 73.5,
+"end": 74.02
+},
+{
+"word": "the",
+"start": 74.02,
+"end": 74.2
+},
+{
+"word": "Nephilim.",
+"start": 74.2,
+"end": 74.78
+},
+{
+"word": "That",
+"start": 75.24,
+"end": 75.48
+},
+{
+"word": "connection",
+"start": 75.48,
+"end": 75.96
+},
+{
+"word": "comes",
+"start": 75.96,
+"end": 76.36
+},
+{
+"word": "from",
+"start": 76.36,
+"end": 76.64
+},
+{
+"word": "the",
+"start": 76.64,
+"end": 76.8
+},
+{
+"word": "ancient",
+"start": 76.8,
+"end": 77.18
+},
+{
+"word": "tradition,",
+"start": 77.18,
+"end": 77.74
+},
+{
+"word": "not",
+"start": 78.1,
+"end": 78.34
+},
+{
+"word": "from",
+"start": 78.34,
+"end": 78.58
+},
+{
+"word": "the",
+"start": 78.58,
+"end": 78.8
+},
+{
+"word": "Gospels.",
+"start": 78.8,
+"end": 79.1
+},
+{
+"word": "It",
+"start": 79.1,
+"end": 79.9
+},
+{
+"word": "is",
+"start": 79.9,
+"end": 80.02
+},
+{
+"word": "a",
+"start": 80.02,
+"end": 80.18
+},
+{
+"word": "theological",
+"start": 80.18,
+"end": 80.66
+},
+{
+"word": "interpretation",
+"start": 80.66,
+"end": 81.52
+},
+{
+"word": "that",
+"start": 81.52,
+"end": 81.94
+},
+{
+"word": "deserves",
+"start": 81.94,
+"end": 82.28
+},
+{
+"word": "to",
+"start": 82.28,
+"end": 82.52
+},
+{
+"word": "be",
+"start": 82.52,
+"end": 82.64
+},
+{
+"word": "examined,",
+"start": 82.64,
+"end": 83.14
+},
+{
+"word": "but",
+"start": 83.42,
+"end": 83.74
+},
+{
+"word": "it",
+"start": 83.74,
+"end": 83.86
+},
+{
+"word": "is",
+"start": 83.86,
+"end": 84.0
+},
+{
+"word": "not",
+"start": 84.0,
+"end": 84.26
+},
+{
+"word": "an",
+"start": 84.26,
+"end": 84.48
+},
+{
+"word": "established",
+"start": 84.48,
+"end": 85.02
+},
+{
+"word": "biblical",
+"start": 85.02,
+"end": 85.46
+},
+{
+"word": "fact.",
+"start": 85.46,
+"end": 85.92
+}
+],
+"04_appointed": [
+{
+"word": "Let",
+"start": 0.0,
+"end": 0.3
+},
+{
+"word": "us",
+"start": 0.3,
+"end": 0.46
+},
+{
+"word": "return",
+"start": 0.46,
+"end": 0.76
+},
+{
+"word": "to",
+"start": 0.76,
+"end": 0.92
+},
+{
+"word": "the",
+"start": 0.92,
+"end": 1.04
+},
+{
+"word": "shoreline.",
+"start": 1.04,
+"end": 1.6
+},
+{
+"word": "Two",
+"start": 2.0,
+"end": 2.06
+},
+{
+"word": "men,",
+"start": 2.06,
+"end": 2.36
+},
+{
+"word": "exceeding",
+"start": 2.68,
+"end": 3.06
+},
+{
+"word": "fierce,",
+"start": 3.06,
+"end": 3.52
+},
+{
+"word": "come",
+"start": 3.94,
+"end": 4.04
+},
+{
+"word": "out",
+"start": 4.04,
+"end": 4.2
+},
+{
+"word": "of",
+"start": 4.2,
+"end": 4.3
+},
+{
+"word": "the",
+"start": 4.3,
+"end": 4.42
+},
+{
+"word": "tombs",
+"start": 4.42,
+"end": 4.9
+},
+{
+"word": "so",
+"start": 4.9,
+"end": 5.18
+},
+{
+"word": "that",
+"start": 5.18,
+"end": 5.34
+},
+{
+"word": "no",
+"start": 5.34,
+"end": 5.56
+},
+{
+"word": "man",
+"start": 5.56,
+"end": 5.8
+},
+{
+"word": "might",
+"start": 5.8,
+"end": 6.0
+},
+{
+"word": "pass",
+"start": 6.0,
+"end": 6.26
+},
+{
+"word": "by",
+"start": 6.26,
+"end": 6.56
+},
+{
+"word": "that",
+"start": 6.56,
+"end": 6.74
+},
+{
+"word": "way.",
+"start": 6.74,
+"end": 7.06
+},
+{
+"word": "And",
+"start": 7.62,
+"end": 7.74
+},
+{
+"word": "yet",
+"start": 7.74,
+"end": 7.86
+},
+{
+"word": "when",
+"start": 7.86,
+"end": 8.06
+},
+{
+"word": "Jesus",
+"start": 8.06,
+"end": 8.36
+},
+{
+"word": "arrives,",
+"start": 8.36,
+"end": 8.92
+},
+{
+"word": "the",
+"start": 9.38,
+"end": 9.46
+},
+{
+"word": "spirits",
+"start": 9.46,
+"end": 9.74
+},
+{
+"word": "within",
+"start": 9.74,
+"end": 10.16
+},
+{
+"word": "them",
+"start": 10.16,
+"end": 10.38
+},
+{
+"word": "do",
+"start": 10.38,
+"end": 10.56
+},
+{
+"word": "not",
+"start": 10.56,
+"end": 10.78
+},
+{
+"word": "attack.",
+"start": 10.78,
+"end": 11.2
+},
+{
+"word": "They",
+"start": 11.88,
+"end": 12.02
+},
+{
+"word": "recognize",
+"start": 12.02,
+"end": 12.54
+},
+{
+"word": "Him.",
+"start": 12.54,
+"end": 12.86
+},
+{
+"word": "They",
+"start": 13.32,
+"end": 13.44
+},
+{
+"word": "call",
+"start": 13.44,
+"end": 13.68
+},
+{
+"word": "Him",
+"start": 13.68,
+"end": 13.88
+},
+{
+"word": "by",
+"start": 13.88,
+"end": 14.1
+},
+{
+"word": "name,",
+"start": 14.1,
+"end": 14.42
+},
+{
+"word": "Jesus,",
+"start": 15.28,
+"end": 15.28
+},
+{
+"word": "thou",
+"start": 15.82,
+"end": 15.86
+},
+{
+"word": "Son",
+"start": 15.86,
+"end": 16.14
+},
+{
+"word": "of",
+"start": 16.14,
+"end": 16.32
+},
+{
+"word": "God.",
+"start": 16.32,
+"end": 16.6
+},
+{
+"word": "And",
+"start": 17.22,
+"end": 17.34
+},
+{
+"word": "they",
+"start": 17.34,
+"end": 17.46
+},
+{
+"word": "ask",
+"start": 17.46,
+"end": 17.78
+},
+{
+"word": "one",
+"start": 17.78,
+"end": 18.14
+},
+{
+"word": "question.",
+"start": 18.14,
+"end": 18.68
+},
+{
+"word": "Art",
+"start": 19.44,
+"end": 19.6
+},
+{
+"word": "thou",
+"start": 19.6,
+"end": 19.88
+},
+{
+"word": "come",
+"start": 19.88,
+"end": 20.24
+},
+{
+"word": "hither",
+"start": 20.24,
+"end": 20.58
+},
+{
+"word": "to",
+"start": 20.58,
+"end": 20.86
+},
+{
+"word": "torment",
+"start": 20.86,
+"end": 21.16
+},
+{
+"word": "us",
+"start": 21.16,
+"end": 21.54
+},
+{
+"word": "before",
+"start": 21.54,
+"end": 21.88
+},
+{
+"word": "the",
+"start": 21.88,
+"end": 22.08
+},
+{
+"word": "time?",
+"start": 22.08,
+"end": 22.42
+},
+{
+"word": "They",
+"start": 23.0,
+"end": 23.2
+},
+{
+"word": "do",
+"start": 23.2,
+"end": 23.34
+},
+{
+"word": "not",
+"start": 23.34,
+"end": 23.52
+},
+{
+"word": "deny",
+"start": 23.52,
+"end": 23.94
+},
+{
+"word": "that",
+"start": 23.94,
+"end": 24.2
+},
+{
+"word": "a",
+"start": 24.2,
+"end": 24.32
+},
+{
+"word": "time",
+"start": 24.32,
+"end": 24.56
+},
+{
+"word": "of",
+"start": 24.56,
+"end": 24.76
+},
+{
+"word": "judgment",
+"start": 24.76,
+"end": 25.02
+},
+{
+"word": "exists.",
+"start": 25.02,
+"end": 25.48
+},
+{
+"word": "They",
+"start": 26.2,
+"end": 26.46
+},
+{
+"word": "seem",
+"start": 26.46,
+"end": 26.7
+},
+{
+"word": "to",
+"start": 26.7,
+"end": 26.92
+},
+{
+"word": "know",
+"start": 26.92,
+"end": 27.12
+},
+{
+"word": "it",
+"start": 27.12,
+"end": 27.28
+},
+{
+"word": "is",
+"start": 27.28,
+"end": 27.42
+},
+{
+"word": "appointed.",
+"start": 27.42,
+"end": 27.86
+},
+{
+"word": "Their",
+"start": 28.42,
+"end": 28.56
+},
+{
+"word": "objection",
+"start": 28.56,
+"end": 29.1
+},
+{
+"word": "is",
+"start": 29.1,
+"end": 29.56
+},
+{
+"word": "only",
+"start": 29.56,
+"end": 29.88
+},
+{
+"word": "that",
+"start": 29.88,
+"end": 30.14
+},
+{
+"word": "it",
+"start": 30.14,
+"end": 30.26
+},
+{
+"word": "has",
+"start": 30.26,
+"end": 30.42
+},
+{
+"word": "not",
+"start": 30.42,
+"end": 30.68
+},
+{
+"word": "yet",
+"start": 30.68,
+"end": 30.9
+},
+{
+"word": "arrived.",
+"start": 30.9,
+"end": 31.42
+},
+{
+"word": "Luke",
+"start": 32.2,
+"end": 32.34
+},
+{
+"word": "records",
+"start": 32.34,
+"end": 32.84
+},
+{
+"word": "the",
+"start": 32.84,
+"end": 33.06
+},
+{
+"word": "same",
+"start": 33.06,
+"end": 33.28
+},
+{
+"word": "encounter.",
+"start": 33.28,
+"end": 33.78
+},
+{
+"word": "There,",
+"start": 34.42,
+"end": 34.58
+},
+{
+"word": "the",
+"start": 34.76,
+"end": 34.86
+},
+{
+"word": "spirits",
+"start": 34.86,
+"end": 35.14
+},
+{
+"word": "beg",
+"start": 35.14,
+"end": 35.52
+},
+{
+"word": "him",
+"start": 35.52,
+"end": 35.76
+},
+{
+"word": "for",
+"start": 35.76,
+"end": 35.94
+},
+{
+"word": "something",
+"start": 35.94,
+"end": 36.22
+},
+{
+"word": "specific,",
+"start": 36.22,
+"end": 36.7
+},
+{
+"word": "and",
+"start": 37.42,
+"end": 37.52
+},
+{
+"word": "they",
+"start": 37.52,
+"end": 37.7
+},
+{
+"word": "besought",
+"start": 37.7,
+"end": 38.12
+},
+{
+"word": "him",
+"start": 38.12,
+"end": 38.42
+},
+{
+"word": "that",
+"start": 38.42,
+"end": 38.76
+},
+{
+"word": "he",
+"start": 38.76,
+"end": 38.9
+},
+{
+"word": "would",
+"start": 38.9,
+"end": 39.02
+},
+{
+"word": "not",
+"start": 39.02,
+"end": 39.24
+},
+{
+"word": "command",
+"start": 39.24,
+"end": 39.56
+},
+{
+"word": "them",
+"start": 39.56,
+"end": 39.78
+},
+{
+"word": "to",
+"start": 39.78,
+"end": 39.96
+},
+{
+"word": "go",
+"start": 39.96,
+"end": 40.08
+},
+{
+"word": "out",
+"start": 40.08,
+"end": 40.26
+},
+{
+"word": "into",
+"start": 40.26,
+"end": 40.48
+},
+{
+"word": "the",
+"start": 40.48,
+"end": 40.62
+},
+{
+"word": "deep.",
+"start": 40.62,
+"end": 40.84
+},
+{
+"word": "The",
+"start": 41.56,
+"end": 41.68
+},
+{
+"word": "word",
+"start": 41.68,
+"end": 41.94
+},
+{
+"word": "translated",
+"start": 41.94,
+"end": 42.6
+},
+{
+"word": "the",
+"start": 42.6,
+"end": 42.94
+},
+{
+"word": "deep",
+"start": 42.94,
+"end": 43.3
+},
+{
+"word": "is",
+"start": 43.3,
+"end": 43.86
+},
+{
+"word": "the",
+"start": 43.86,
+"end": 44.04
+},
+{
+"word": "abyss,",
+"start": 44.04,
+"end": 44.42
+},
+{
+"word": "the",
+"start": 44.9,
+"end": 45.0
+},
+{
+"word": "same",
+"start": 45.0,
+"end": 45.24
+},
+{
+"word": "word",
+"start": 45.24,
+"end": 45.48
+},
+{
+"word": "used",
+"start": 45.48,
+"end": 45.8
+},
+{
+"word": "of",
+"start": 45.8,
+"end": 46.0
+},
+{
+"word": "the",
+"start": 46.0,
+"end": 46.12
+},
+{
+"word": "bottomless",
+"start": 46.12,
+"end": 46.56
+},
+{
+"word": "pit",
+"start": 46.56,
+"end": 46.82
+},
+{
+"word": "in",
+"start": 46.82,
+"end": 47.06
+},
+{
+"word": "the",
+"start": 47.06,
+"end": 47.16
+},
+{
+"word": "Book",
+"start": 47.16,
+"end": 47.32
+},
+{
+"word": "of",
+"start": 47.32,
+"end": 47.48
+},
+{
+"word": "Revelation.",
+"start": 47.48,
+"end": 47.9
+},
+{
+"word": "So",
+"start": 48.64,
+"end": 48.84
+},
+{
+"word": "in",
+"start": 48.84,
+"end": 48.98
+},
+{
+"word": "these",
+"start": 48.98,
+"end": 49.18
+},
+{
+"word": "accounts,",
+"start": 49.18,
+"end": 49.62
+},
+{
+"word": "the",
+"start": 49.94,
+"end": 50.06
+},
+{
+"word": "spirits",
+"start": 50.06,
+"end": 50.44
+},
+{
+"word": "appear",
+"start": 50.44,
+"end": 50.74
+},
+{
+"word": "to",
+"start": 50.74,
+"end": 50.94
+},
+{
+"word": "understand",
+"start": 50.94,
+"end": 51.48
+},
+{
+"word": "two",
+"start": 51.48,
+"end": 51.82
+},
+{
+"word": "things.",
+"start": 51.82,
+"end": 52.32
+},
+{
+"word": "There",
+"start": 52.32,
+"end": 53.16
+},
+{
+"word": "is",
+"start": 53.16,
+"end": 53.3
+},
+{
+"word": "a",
+"start": 53.3,
+"end": 53.48
+},
+{
+"word": "place",
+"start": 53.48,
+"end": 53.72
+},
+{
+"word": "of",
+"start": 53.72,
+"end": 53.96
+},
+{
+"word": "confinement",
+"start": 53.96,
+"end": 54.48
+},
+{
+"word": "they",
+"start": 54.48,
+"end": 54.86
+},
+{
+"word": "dread,",
+"start": 54.86,
+"end": 55.2
+},
+{
+"word": "and",
+"start": 55.76,
+"end": 55.88
+},
+{
+"word": "there",
+"start": 55.88,
+"end": 56.04
+},
+{
+"word": "is",
+"start": 56.04,
+"end": 56.18
+},
+{
+"word": "a",
+"start": 56.18,
+"end": 56.36
+},
+{
+"word": "judgment",
+"start": 56.36,
+"end": 56.66
+},
+{
+"word": "that",
+"start": 56.66,
+"end": 56.96
+},
+{
+"word": "has",
+"start": 56.96,
+"end": 57.14
+},
+{
+"word": "been",
+"start": 57.14,
+"end": 57.36
+},
+{
+"word": "fixed",
+"start": 57.36,
+"end": 57.72
+},
+{
+"word": "in",
+"start": 57.72,
+"end": 57.98
+},
+{
+"word": "time.",
+"start": 57.98,
+"end": 58.38
+},
+{
+"word": "It",
+"start": 59.32,
+"end": 59.52
+},
+{
+"word": "is",
+"start": 59.52,
+"end": 59.68
+},
+{
+"word": "hard",
+"start": 59.68,
+"end": 59.96
+},
+{
+"word": "not",
+"start": 59.96,
+"end": 60.22
+},
+{
+"word": "to",
+"start": 60.22,
+"end": 60.44
+},
+{
+"word": "remember",
+"start": 60.44,
+"end": 60.72
+},
+{
+"word": "the",
+"start": 60.72,
+"end": 60.98
+},
+{
+"word": "words",
+"start": 60.98,
+"end": 61.2
+},
+{
+"word": "of",
+"start": 61.2,
+"end": 61.46
+},
+{
+"word": "First",
+"start": 61.46,
+"end": 61.7
+},
+{
+"word": "Enoch.",
+"start": 61.7,
+"end": 62.14
+},
+{
+"word": "The",
+"start": 62.78,
+"end": 62.98
+},
+{
+"word": "spirits",
+"start": 62.98,
+"end": 63.4
+},
+{
+"word": "shall",
+"start": 63.4,
+"end": 63.78
+},
+{
+"word": "destroy,",
+"start": 63.78,
+"end": 64.36
+},
+{
+"word": "until",
+"start": 64.8,
+"end": 65.14
+},
+{
+"word": "the",
+"start": 65.14,
+"end": 65.32
+},
+{
+"word": "day",
+"start": 65.32,
+"end": 65.54
+},
+{
+"word": "of",
+"start": 65.54,
+"end": 65.72
+},
+{
+"word": "the",
+"start": 65.72,
+"end": 65.88
+},
+{
+"word": "consummation,",
+"start": 65.88,
+"end": 66.62
+},
+{
+"word": "the",
+"start": 67.08,
+"end": 67.18
+},
+{
+"word": "Great",
+"start": 67.18,
+"end": 67.42
+},
+{
+"word": "Judgment.",
+"start": 67.42,
+"end": 67.88
+},
+{
+"word": "Did",
+"start": 68.92,
+"end": 69.1
+},
+{
+"word": "the",
+"start": 69.1,
+"end": 69.34
+},
+{
+"word": "gospel",
+"start": 69.34,
+"end": 69.58
+},
+{
+"word": "writers",
+"start": 69.58,
+"end": 70.04
+},
+{
+"word": "draw",
+"start": 70.04,
+"end": 70.42
+},
+{
+"word": "from",
+"start": 70.42,
+"end": 70.68
+},
+{
+"word": "Enoch?",
+"start": 70.68,
+"end": 71.06
+},
+{
+"word": "We",
+"start": 71.76,
+"end": 72.06
+},
+{
+"word": "cannot",
+"start": 72.06,
+"end": 72.3
+},
+{
+"word": "claim",
+"start": 72.3,
+"end": 72.7
+},
+{
+"word": "that",
+"start": 72.7,
+"end": 72.94
+},
+{
+"word": "they",
+"start": 72.94,
+"end": 73.1
+},
+{
+"word": "endorsed",
+"start": 73.1,
+"end": 73.54
+},
+{
+"word": "every",
+"start": 73.54,
+"end": 74.04
+},
+{
+"word": "detail",
+"start": 74.04,
+"end": 74.5
+},
+{
+"word": "of",
+"start": 74.5,
+"end": 74.68
+},
+{
+"word": "his",
+"start": 74.68,
+"end": 74.8
+},
+{
+"word": "account,",
+"start": 74.8,
+"end": 75.18
+},
+{
+"word": "but",
+"start": 75.72,
+"end": 76.06
+},
+{
+"word": "the",
+"start": 76.06,
+"end": 76.2
+},
+{
+"word": "expectation",
+"start": 76.2,
+"end": 76.7
+},
+{
+"word": "of",
+"start": 76.7,
+"end": 77.06
+},
+{
+"word": "an",
+"start": 77.06,
+"end": 77.16
+},
+{
+"word": "appointed",
+"start": 77.16,
+"end": 77.5
+},
+{
+"word": "judgment",
+"start": 77.5,
+"end": 77.92
+},
+{
+"word": "was",
+"start": 77.92,
+"end": 78.42
+},
+{
+"word": "clearly",
+"start": 78.42,
+"end": 78.92
+},
+{
+"word": "part",
+"start": 78.92,
+"end": 79.18
+},
+{
+"word": "of",
+"start": 79.18,
+"end": 79.34
+},
+{
+"word": "the",
+"start": 79.34,
+"end": 79.42
+},
+{
+"word": "world",
+"start": 79.42,
+"end": 79.7
+},
+{
+"word": "in",
+"start": 79.7,
+"end": 79.94
+},
+{
+"word": "which",
+"start": 79.94,
+"end": 80.12
+},
+{
+"word": "these",
+"start": 80.12,
+"end": 80.36
+},
+{
+"word": "words",
+"start": 80.36,
+"end": 80.6
+},
+{
+"word": "were",
+"start": 80.6,
+"end": 80.82
+},
+{
+"word": "spoken.",
+"start": 80.82,
+"end": 81.18
+}
+],
+"05_midpoint": [
+{
+"word": "If",
+"start": 0.0,
+"end": 0.3
+},
+{
+"word": "you",
+"start": 0.3,
+"end": 0.44
+},
+{
+"word": "have",
+"start": 0.44,
+"end": 0.58
+},
+{
+"word": "followed",
+"start": 0.58,
+"end": 0.9
+},
+{
+"word": "this",
+"start": 0.9,
+"end": 1.14
+},
+{
+"word": "investigation",
+"start": 1.14,
+"end": 1.72
+},
+{
+"word": "from",
+"start": 1.72,
+"end": 2.12
+},
+{
+"word": "the",
+"start": 2.12,
+"end": 2.26
+},
+{
+"word": "beginning,",
+"start": 2.26,
+"end": 2.62
+},
+{
+"word": "I",
+"start": 3.0,
+"end": 3.12
+},
+{
+"word": "would",
+"start": 3.12,
+"end": 3.26
+},
+{
+"word": "like",
+"start": 3.26,
+"end": 3.44
+},
+{
+"word": "to",
+"start": 3.44,
+"end": 3.64
+},
+{
+"word": "hear",
+"start": 3.64,
+"end": 3.82
+},
+{
+"word": "your",
+"start": 3.82,
+"end": 4.04
+},
+{
+"word": "thoughts.",
+"start": 4.04,
+"end": 4.38
+},
+{
+"word": "Have",
+"start": 5.14,
+"end": 5.22
+},
+{
+"word": "these",
+"start": 5.22,
+"end": 5.48
+},
+{
+"word": "ancient",
+"start": 5.48,
+"end": 5.9
+},
+{
+"word": "writings",
+"start": 5.9,
+"end": 6.36
+},
+{
+"word": "changed",
+"start": 6.36,
+"end": 6.88
+},
+{
+"word": "the",
+"start": 6.88,
+"end": 7.2
+},
+{
+"word": "way",
+"start": 7.2,
+"end": 7.34
+},
+{
+"word": "you",
+"start": 7.34,
+"end": 7.52
+},
+{
+"word": "understand",
+"start": 7.52,
+"end": 8.1
+},
+{
+"word": "certain",
+"start": 8.1,
+"end": 8.54
+},
+{
+"word": "passages",
+"start": 8.54,
+"end": 8.94
+},
+{
+"word": "of",
+"start": 8.94,
+"end": 9.36
+},
+{
+"word": "scripture?",
+"start": 9.36,
+"end": 9.52
+},
+{
+"word": "If",
+"start": 10.42,
+"end": 10.62
+},
+{
+"word": "you",
+"start": 10.62,
+"end": 10.76
+},
+{
+"word": "appreciate",
+"start": 10.76,
+"end": 11.34
+},
+{
+"word": "these",
+"start": 11.34,
+"end": 11.62
+},
+{
+"word": "investigations,",
+"start": 11.62,
+"end": 12.42
+},
+{
+"word": "please",
+"start": 12.96,
+"end": 13.2
+},
+{
+"word": "consider",
+"start": 13.2,
+"end": 13.7
+},
+{
+"word": "liking",
+"start": 13.7,
+"end": 14.02
+},
+{
+"word": "this",
+"start": 14.02,
+"end": 14.38
+},
+{
+"word": "video,",
+"start": 14.38,
+"end": 14.8
+},
+{
+"word": "subscribing",
+"start": 15.22,
+"end": 15.66
+},
+{
+"word": "to",
+"start": 15.66,
+"end": 15.94
+},
+{
+"word": "Bible",
+"start": 15.94,
+"end": 16.26
+},
+{
+"word": "Sword",
+"start": 16.26,
+"end": 16.54
+},
+{
+"word": "and",
+"start": 16.54,
+"end": 16.72
+},
+{
+"word": "Truth,",
+"start": 16.72,
+"end": 17.02
+},
+{
+"word": "and",
+"start": 17.38,
+"end": 17.58
+},
+{
+"word": "sharing",
+"start": 17.58,
+"end": 17.86
+},
+{
+"word": "your",
+"start": 17.86,
+"end": 18.1
+},
+{
+"word": "thoughts",
+"start": 18.1,
+"end": 18.42
+},
+{
+"word": "in",
+"start": 18.42,
+"end": 18.62
+},
+{
+"word": "the",
+"start": 18.62,
+"end": 18.76
+},
+{
+"word": "comments.",
+"start": 18.76,
+"end": 19.1
+},
+{
+"word": "Now",
+"start": 20.22,
+"end": 20.34
+},
+{
+"word": "let",
+"start": 20.34,
+"end": 20.52
+},
+{
+"word": "us",
+"start": 20.52,
+"end": 20.64
+},
+{
+"word": "return",
+"start": 20.64,
+"end": 20.92
+},
+{
+"word": "to",
+"start": 20.92,
+"end": 21.12
+},
+{
+"word": "our",
+"start": 21.12,
+"end": 21.24
+},
+{
+"word": "final",
+"start": 21.24,
+"end": 21.64
+},
+{
+"word": "question.",
+"start": 21.64,
+"end": 22.16
+}
+],
+"06_judgment": [
+{
+"word": "When",
+"start": 0.0,
+"end": 0.34
+},
+{
+"word": "Scripture",
+"start": 0.34,
+"end": 0.64
+},
+{
+"word": "speaks",
+"start": 0.64,
+"end": 1.18
+},
+{
+"word": "of",
+"start": 1.18,
+"end": 1.42
+},
+{
+"word": "the",
+"start": 1.42,
+"end": 1.56
+},
+{
+"word": "final",
+"start": 1.56,
+"end": 1.94
+},
+{
+"word": "judgment,",
+"start": 1.94,
+"end": 2.34
+},
+{
+"word": "it",
+"start": 2.86,
+"end": 2.88
+},
+{
+"word": "does",
+"start": 2.88,
+"end": 3.04
+},
+{
+"word": "not",
+"start": 3.04,
+"end": 3.36
+},
+{
+"word": "speak",
+"start": 3.36,
+"end": 3.7
+},
+{
+"word": "of",
+"start": 3.7,
+"end": 3.92
+},
+{
+"word": "one",
+"start": 3.92,
+"end": 4.24
+},
+{
+"word": "group",
+"start": 4.24,
+"end": 4.56
+},
+{
+"word": "alone,",
+"start": 4.56,
+"end": 5.02
+},
+{
+"word": "and",
+"start": 5.6,
+"end": 5.72
+},
+{
+"word": "it",
+"start": 5.72,
+"end": 5.84
+},
+{
+"word": "does",
+"start": 5.84,
+"end": 6.0
+},
+{
+"word": "not",
+"start": 6.0,
+"end": 6.3
+},
+{
+"word": "treat",
+"start": 6.3,
+"end": 6.64
+},
+{
+"word": "every",
+"start": 6.64,
+"end": 7.08
+},
+{
+"word": "group",
+"start": 7.08,
+"end": 7.4
+},
+{
+"word": "the",
+"start": 7.4,
+"end": 7.64
+},
+{
+"word": "same.",
+"start": 7.64,
+"end": 8.04
+},
+{
+"word": "In",
+"start": 8.82,
+"end": 8.92
+},
+{
+"word": "Matthew",
+"start": 8.92,
+"end": 9.32
+},
+{
+"word": "chapter",
+"start": 9.32,
+"end": 9.54
+},
+{
+"word": "25,",
+"start": 9.54,
+"end": 10.32
+},
+{
+"word": "Jesus",
+"start": 10.84,
+"end": 10.92
+},
+{
+"word": "describes",
+"start": 10.92,
+"end": 11.5
+},
+{
+"word": "the",
+"start": 11.5,
+"end": 11.76
+},
+{
+"word": "King",
+"start": 11.76,
+"end": 11.96
+},
+{
+"word": "speaking",
+"start": 11.96,
+"end": 12.42
+},
+{
+"word": "to",
+"start": 12.42,
+"end": 12.68
+},
+{
+"word": "those",
+"start": 12.68,
+"end": 12.9
+},
+{
+"word": "on",
+"start": 12.9,
+"end": 13.2
+},
+{
+"word": "his",
+"start": 13.2,
+"end": 13.38
+},
+{
+"word": "left",
+"start": 13.38,
+"end": 13.64
+},
+{
+"word": "hand,",
+"start": 13.64,
+"end": 14.14
+},
+{
+"word": "Depart",
+"start": 14.7,
+"end": 15.08
+},
+{
+"word": "from",
+"start": 15.08,
+"end": 15.34
+},
+{
+"word": "me,",
+"start": 15.34,
+"end": 15.6
+},
+{
+"word": "ye",
+"start": 15.86,
+"end": 15.96
+},
+{
+"word": "cursed,",
+"start": 15.96,
+"end": 16.46
+},
+{
+"word": "into",
+"start": 16.86,
+"end": 16.98
+},
+{
+"word": "everlasting",
+"start": 16.98,
+"end": 17.64
+},
+{
+"word": "fire,",
+"start": 17.64,
+"end": 18.34
+},
+{
+"word": "prepared",
+"start": 18.94,
+"end": 19.02
+},
+{
+"word": "for",
+"start": 19.02,
+"end": 19.36
+},
+{
+"word": "the",
+"start": 19.36,
+"end": 19.52
+},
+{
+"word": "devil",
+"start": 19.52,
+"end": 19.78
+},
+{
+"word": "and",
+"start": 19.78,
+"end": 20.28
+},
+{
+"word": "his",
+"start": 20.28,
+"end": 20.46
+},
+{
+"word": "angels.",
+"start": 20.46,
+"end": 20.84
+},
+{
+"word": "Notice",
+"start": 21.94,
+"end": 22.12
+},
+{
+"word": "the",
+"start": 22.12,
+"end": 22.4
+},
+{
+"word": "order.",
+"start": 22.4,
+"end": 22.62
+},
+{
+"word": "The",
+"start": 23.34,
+"end": 23.4
+},
+{
+"word": "fire",
+"start": 23.4,
+"end": 23.76
+},
+{
+"word": "was",
+"start": 23.76,
+"end": 23.98
+},
+{
+"word": "prepared",
+"start": 23.98,
+"end": 24.4
+},
+{
+"word": "first",
+"start": 24.4,
+"end": 24.78
+},
+{
+"word": "for",
+"start": 24.78,
+"end": 25.06
+},
+{
+"word": "the",
+"start": 25.06,
+"end": 25.2
+},
+{
+"word": "devil",
+"start": 25.2,
+"end": 25.44
+},
+{
+"word": "and",
+"start": 25.44,
+"end": 25.62
+},
+{
+"word": "his",
+"start": 25.62,
+"end": 25.76
+},
+{
+"word": "angels.",
+"start": 25.76,
+"end": 26.12
+},
+{
+"word": "It",
+"start": 26.12,
+"end": 26.84
+},
+{
+"word": "was",
+"start": 26.84,
+"end": 26.98
+},
+{
+"word": "not",
+"start": 26.98,
+"end": 27.2
+},
+{
+"word": "prepared",
+"start": 27.2,
+"end": 27.62
+},
+{
+"word": "for",
+"start": 27.62,
+"end": 27.92
+},
+{
+"word": "mankind.",
+"start": 27.92,
+"end": 28.5
+},
+{
+"word": "In",
+"start": 29.56,
+"end": 29.6
+},
+{
+"word": "Revelation",
+"start": 29.6,
+"end": 30.02
+},
+{
+"word": "chapter",
+"start": 30.02,
+"end": 30.42
+},
+{
+"word": "20,",
+"start": 30.42,
+"end": 30.96
+},
+{
+"word": "the",
+"start": 31.36,
+"end": 31.38
+},
+{
+"word": "judgment",
+"start": 31.38,
+"end": 31.72
+},
+{
+"word": "of",
+"start": 31.72,
+"end": 31.98
+},
+{
+"word": "the",
+"start": 31.98,
+"end": 32.08
+},
+{
+"word": "devil",
+"start": 32.08,
+"end": 32.36
+},
+{
+"word": "is",
+"start": 32.36,
+"end": 32.62
+},
+{
+"word": "described",
+"start": 32.62,
+"end": 33.04
+},
+{
+"word": "on",
+"start": 33.04,
+"end": 33.24
+},
+{
+"word": "its",
+"start": 33.24,
+"end": 33.4
+},
+{
+"word": "own,",
+"start": 33.4,
+"end": 33.78
+},
+{
+"word": "and",
+"start": 34.22,
+"end": 34.22
+},
+{
+"word": "the",
+"start": 34.22,
+"end": 34.36
+},
+{
+"word": "devil",
+"start": 34.36,
+"end": 34.58
+},
+{
+"word": "that",
+"start": 34.58,
+"end": 34.8
+},
+{
+"word": "deceived",
+"start": 34.8,
+"end": 35.18
+},
+{
+"word": "them",
+"start": 35.18,
+"end": 35.44
+},
+{
+"word": "was",
+"start": 35.44,
+"end": 35.6
+},
+{
+"word": "cast",
+"start": 35.6,
+"end": 35.94
+},
+{
+"word": "into",
+"start": 35.94,
+"end": 36.24
+},
+{
+"word": "the",
+"start": 36.24,
+"end": 36.4
+},
+{
+"word": "lake",
+"start": 36.4,
+"end": 36.58
+},
+{
+"word": "of",
+"start": 36.58,
+"end": 36.74
+},
+{
+"word": "fire",
+"start": 36.74,
+"end": 37.12
+},
+{
+"word": "and",
+"start": 37.12,
+"end": 37.32
+},
+{
+"word": "brimstone,",
+"start": 37.32,
+"end": 37.82
+},
+{
+"word": "where",
+"start": 38.04,
+"end": 38.24
+},
+{
+"word": "the",
+"start": 38.24,
+"end": 38.42
+},
+{
+"word": "beast",
+"start": 38.42,
+"end": 38.7
+},
+{
+"word": "and",
+"start": 38.7,
+"end": 38.92
+},
+{
+"word": "the",
+"start": 38.92,
+"end": 39.08
+},
+{
+"word": "false",
+"start": 39.08,
+"end": 39.32
+},
+{
+"word": "prophet",
+"start": 39.32,
+"end": 39.74
+},
+{
+"word": "are.",
+"start": 39.74,
+"end": 40.12
+},
+{
+"word": "Then",
+"start": 41.0,
+"end": 41.14
+},
+{
+"word": "a",
+"start": 41.14,
+"end": 41.28
+},
+{
+"word": "separate",
+"start": 41.28,
+"end": 41.56
+},
+{
+"word": "scene",
+"start": 41.56,
+"end": 41.86
+},
+{
+"word": "opens.",
+"start": 41.86,
+"end": 42.22
+},
+{
+"word": "John",
+"start": 42.98,
+"end": 43.0
+},
+{
+"word": "sees",
+"start": 43.0,
+"end": 43.46
+},
+{
+"word": "a",
+"start": 43.46,
+"end": 43.76
+},
+{
+"word": "great",
+"start": 43.76,
+"end": 44.08
+},
+{
+"word": "white",
+"start": 44.08,
+"end": 44.4
+},
+{
+"word": "throne,",
+"start": 44.4,
+"end": 44.84
+},
+{
+"word": "and",
+"start": 45.42,
+"end": 45.46
+},
+{
+"word": "the",
+"start": 45.46,
+"end": 45.66
+},
+{
+"word": "dead,",
+"start": 45.66,
+"end": 45.98
+},
+{
+"word": "small",
+"start": 46.48,
+"end": 46.54
+},
+{
+"word": "and",
+"start": 46.54,
+"end": 46.74
+},
+{
+"word": "great,",
+"start": 46.74,
+"end": 47.04
+},
+{
+"word": "stand",
+"start": 47.42,
+"end": 47.7
+},
+{
+"word": "before",
+"start": 47.7,
+"end": 48.12
+},
+{
+"word": "God,",
+"start": 48.12,
+"end": 48.5
+},
+{
+"word": "and",
+"start": 48.94,
+"end": 49.1
+},
+{
+"word": "the",
+"start": 49.1,
+"end": 49.24
+},
+{
+"word": "books",
+"start": 49.24,
+"end": 49.48
+},
+{
+"word": "were",
+"start": 49.48,
+"end": 49.7
+},
+{
+"word": "opened.",
+"start": 49.7,
+"end": 50.1
+},
+{
+"word": "This",
+"start": 50.8,
+"end": 50.92
+},
+{
+"word": "is",
+"start": 50.92,
+"end": 51.06
+},
+{
+"word": "the",
+"start": 51.06,
+"end": 51.24
+},
+{
+"word": "judgment",
+"start": 51.24,
+"end": 51.52
+},
+{
+"word": "of",
+"start": 51.52,
+"end": 51.74
+},
+{
+"word": "mankind,",
+"start": 51.74,
+"end": 52.32
+},
+{
+"word": "each",
+"start": 52.94,
+"end": 53.04
+},
+{
+"word": "person",
+"start": 53.04,
+"end": 53.48
+},
+{
+"word": "is",
+"start": 53.48,
+"end": 53.7
+},
+{
+"word": "judged",
+"start": 53.7,
+"end": 53.96
+},
+{
+"word": "according",
+"start": 53.96,
+"end": 54.32
+},
+{
+"word": "to",
+"start": 54.32,
+"end": 54.6
+},
+{
+"word": "their",
+"start": 54.6,
+"end": 54.74
+},
+{
+"word": "works.",
+"start": 54.74,
+"end": 55.12
+},
+{
+"word": "So",
+"start": 55.74,
+"end": 55.76
+},
+{
+"word": "the",
+"start": 55.76,
+"end": 55.92
+},
+{
+"word": "devil,",
+"start": 55.92,
+"end": 56.22
+},
+{
+"word": "the",
+"start": 56.58,
+"end": 56.68
+},
+{
+"word": "angels",
+"start": 56.68,
+"end": 57.06
+},
+{
+"word": "who",
+"start": 57.06,
+"end": 57.3
+},
+{
+"word": "sinned,",
+"start": 57.3,
+"end": 57.9
+},
+{
+"word": "the",
+"start": 58.06,
+"end": 58.18
+},
+{
+"word": "unclean",
+"start": 58.18,
+"end": 58.74
+},
+{
+"word": "spirits",
+"start": 58.74,
+"end": 59.12
+},
+{
+"word": "and",
+"start": 59.12,
+"end": 59.34
+},
+{
+"word": "humanity",
+"start": 59.34,
+"end": 59.9
+},
+{
+"word": "are",
+"start": 59.9,
+"end": 60.34
+},
+{
+"word": "not",
+"start": 60.34,
+"end": 60.54
+},
+{
+"word": "simply",
+"start": 60.54,
+"end": 60.96
+},
+{
+"word": "gathered",
+"start": 60.96,
+"end": 61.32
+},
+{
+"word": "into",
+"start": 61.32,
+"end": 61.62
+},
+{
+"word": "one",
+"start": 61.62,
+"end": 61.9
+},
+{
+"word": "category.",
+"start": 61.9,
+"end": 62.44
+},
+{
+"word": "Each",
+"start": 62.9,
+"end": 63.04
+},
+{
+"word": "is",
+"start": 63.04,
+"end": 63.24
+},
+{
+"word": "addressed",
+"start": 63.24,
+"end": 63.62
+},
+{
+"word": "in",
+"start": 63.62,
+"end": 63.88
+},
+{
+"word": "its",
+"start": 63.88,
+"end": 64.02
+},
+{
+"word": "own",
+"start": 64.02,
+"end": 64.22
+},
+{
+"word": "place.",
+"start": 64.22,
+"end": 64.6
+},
+{
+"word": "And",
+"start": 65.2,
+"end": 65.28
+},
+{
+"word": "then",
+"start": 65.28,
+"end": 65.44
+},
+{
+"word": "there",
+"start": 65.44,
+"end": 65.62
+},
+{
+"word": "is",
+"start": 65.62,
+"end": 65.84
+},
+{
+"word": "Jude.",
+"start": 65.84,
+"end": 66.1
+},
+{
+"word": "Jude",
+"start": 66.68,
+"end": 66.92
+},
+{
+"word": "writes,",
+"start": 66.92,
+"end": 67.4
+},
+{
+"word": "And",
+"start": 67.96,
+"end": 67.96
+},
+{
+"word": "Enoch",
+"start": 67.96,
+"end": 68.42
+},
+{
+"word": "also,",
+"start": 68.42,
+"end": 68.96
+},
+{
+"word": "the",
+"start": 69.28,
+"end": 69.44
+},
+{
+"word": "seventh",
+"start": 69.44,
+"end": 69.82
+},
+{
+"word": "from",
+"start": 69.82,
+"end": 70.1
+},
+{
+"word": "Adam,",
+"start": 70.1,
+"end": 70.52
+},
+{
+"word": "prophesied",
+"start": 71.12,
+"end": 71.54
+},
+{
+"word": "of",
+"start": 71.54,
+"end": 71.7
+},
+{
+"word": "these,",
+"start": 71.7,
+"end": 71.96
+},
+{
+"word": "saying,",
+"start": 72.42,
+"end": 72.42
+},
+{
+"word": "Behold,",
+"start": 72.98,
+"end": 73.4
+},
+{
+"word": "the",
+"start": 73.8,
+"end": 73.94
+},
+{
+"word": "Lord",
+"start": 73.94,
+"end": 74.22
+},
+{
+"word": "cometh",
+"start": 74.22,
+"end": 74.72
+},
+{
+"word": "with",
+"start": 74.72,
+"end": 74.98
+},
+{
+"word": "ten",
+"start": 74.98,
+"end": 75.3
+},
+{
+"word": "thousands",
+"start": 75.3,
+"end": 75.76
+},
+{
+"word": "of",
+"start": 75.76,
+"end": 76.0
+},
+{
+"word": "his",
+"start": 76.0,
+"end": 76.14
+},
+{
+"word": "saints",
+"start": 76.14,
+"end": 76.52
+},
+{
+"word": "to",
+"start": 76.52,
+"end": 77.06
+},
+{
+"word": "execute",
+"start": 77.06,
+"end": 77.66
+},
+{
+"word": "judgment",
+"start": 77.66,
+"end": 78.18
+},
+{
+"word": "upon",
+"start": 78.18,
+"end": 78.64
+},
+{
+"word": "all.",
+"start": 78.64,
+"end": 79.06
+},
+{
+"word": "Compare",
+"start": 79.92,
+"end": 79.94
+},
+{
+"word": "1st",
+"start": 79.94,
+"end": 80.42
+},
+{
+"word": "Enoch",
+"start": 80.42,
+"end": 80.78
+},
+{
+"word": "chapter",
+"start": 80.78,
+"end": 81.02
+},
+{
+"word": "1",
+"start": 81.02,
+"end": 81.46
+},
+{
+"word": "verse",
+"start": 81.46,
+"end": 81.7
+},
+{
+"word": "9,",
+"start": 81.7,
+"end": 82.14
+},
+{
+"word": "and",
+"start": 82.76,
+"end": 82.78
+},
+{
+"word": "behold",
+"start": 82.78,
+"end": 83.2
+},
+{
+"word": "he",
+"start": 83.2,
+"end": 83.84
+},
+{
+"word": "cometh",
+"start": 83.84,
+"end": 84.2
+},
+{
+"word": "with",
+"start": 84.2,
+"end": 84.42
+},
+{
+"word": "ten",
+"start": 84.42,
+"end": 84.72
+},
+{
+"word": "thousands",
+"start": 84.72,
+"end": 85.2
+},
+{
+"word": "of",
+"start": 85.2,
+"end": 85.48
+},
+{
+"word": "his",
+"start": 85.48,
+"end": 85.62
+},
+{
+"word": "holy",
+"start": 85.62,
+"end": 85.88
+},
+{
+"word": "ones",
+"start": 85.88,
+"end": 86.26
+},
+{
+"word": "to",
+"start": 86.26,
+"end": 86.66
+},
+{
+"word": "execute",
+"start": 86.66,
+"end": 87.26
+},
+{
+"word": "judgment",
+"start": 87.26,
+"end": 87.76
+},
+{
+"word": "upon",
+"start": 87.76,
+"end": 88.16
+},
+{
+"word": "all.",
+"start": 88.16,
+"end": 88.56
+},
+{
+"word": "The",
+"start": 89.34,
+"end": 89.56
+},
+{
+"word": "parallel",
+"start": 89.56,
+"end": 89.96
+},
+{
+"word": "is",
+"start": 89.96,
+"end": 90.22
+},
+{
+"word": "unmistakable.",
+"start": 90.22,
+"end": 91.02
+},
+{
+"word": "A",
+"start": 91.44,
+"end": 91.58
+},
+{
+"word": "book",
+"start": 91.58,
+"end": 91.76
+},
+{
+"word": "of",
+"start": 91.76,
+"end": 91.92
+},
+{
+"word": "the",
+"start": 91.92,
+"end": 92.02
+},
+{
+"word": "New",
+"start": 92.02,
+"end": 92.2
+},
+{
+"word": "Testament",
+"start": 92.2,
+"end": 92.64
+},
+{
+"word": "quotes",
+"start": 92.64,
+"end": 93.04
+},
+{
+"word": "a",
+"start": 93.04,
+"end": 93.22
+},
+{
+"word": "prophecy",
+"start": 93.22,
+"end": 93.62
+},
+{
+"word": "found",
+"start": 93.62,
+"end": 93.96
+},
+{
+"word": "in",
+"start": 93.96,
+"end": 94.14
+},
+{
+"word": "the",
+"start": 94.14,
+"end": 94.24
+},
+{
+"word": "book",
+"start": 94.24,
+"end": 94.38
+},
+{
+"word": "of",
+"start": 94.38,
+"end": 94.54
+},
+{
+"word": "Enoch,",
+"start": 94.54,
+"end": 94.9
+},
+{
+"word": "and",
+"start": 95.04,
+"end": 95.28
+},
+{
+"word": "the",
+"start": 95.28,
+"end": 95.42
+},
+{
+"word": "prophecy",
+"start": 95.42,
+"end": 95.78
+},
+{
+"word": "it",
+"start": 95.78,
+"end": 96.04
+},
+{
+"word": "chose",
+"start": 96.04,
+"end": 96.34
+},
+{
+"word": "is",
+"start": 96.34,
+"end": 96.72
+},
+{
+"word": "a",
+"start": 96.72,
+"end": 96.86
+},
+{
+"word": "prophecy",
+"start": 96.86,
+"end": 97.22
+},
+{
+"word": "of",
+"start": 97.22,
+"end": 97.48
+},
+{
+"word": "judgment.",
+"start": 97.48,
+"end": 97.8
+}
+],
+"07_preserved": [
+{
+"word": "In",
+"start": 0.0,
+"end": 0.3
+},
+{
+"word": "our",
+"start": 0.3,
+"end": 0.42
+},
+{
+"word": "very",
+"start": 0.42,
+"end": 0.72
+},
+{
+"word": "first",
+"start": 0.72,
+"end": 1.06
+},
+{
+"word": "documentary",
+"start": 1.06,
+"end": 1.62
+},
+{
+"word": "we",
+"start": 1.62,
+"end": 2.16
+},
+{
+"word": "asked",
+"start": 2.16,
+"end": 2.38
+},
+{
+"word": "a",
+"start": 2.38,
+"end": 2.56
+},
+{
+"word": "simple",
+"start": 2.56,
+"end": 2.82
+},
+{
+"word": "question.",
+"start": 2.82,
+"end": 3.28
+},
+{
+"word": "Why",
+"start": 4.04,
+"end": 4.2
+},
+{
+"word": "did",
+"start": 4.2,
+"end": 4.4
+},
+{
+"word": "this",
+"start": 4.4,
+"end": 4.62
+},
+{
+"word": "ancient",
+"start": 4.62,
+"end": 5.0
+},
+{
+"word": "book",
+"start": 5.0,
+"end": 5.3
+},
+{
+"word": "survive?",
+"start": 5.3,
+"end": 5.82
+},
+{
+"word": "For",
+"start": 6.7,
+"end": 6.92
+},
+{
+"word": "centuries,",
+"start": 6.92,
+"end": 7.46
+},
+{
+"word": "first",
+"start": 7.88,
+"end": 8.04
+},
+{
+"word": "Enoch",
+"start": 8.04,
+"end": 8.4
+},
+{
+"word": "was",
+"start": 8.4,
+"end": 8.6
+},
+{
+"word": "largely",
+"start": 8.6,
+"end": 9.1
+},
+{
+"word": "unknown",
+"start": 9.1,
+"end": 9.6
+},
+{
+"word": "in",
+"start": 9.6,
+"end": 9.86
+},
+{
+"word": "the",
+"start": 9.86,
+"end": 9.96
+},
+{
+"word": "Western",
+"start": 9.96,
+"end": 10.26
+},
+{
+"word": "world.",
+"start": 10.26,
+"end": 10.66
+},
+{
+"word": "Then,",
+"start": 11.18,
+"end": 11.48
+},
+{
+"word": "in",
+"start": 11.64,
+"end": 11.92
+},
+{
+"word": "the",
+"start": 11.92,
+"end": 12.06
+},
+{
+"word": "20th",
+"start": 12.06,
+"end": 12.58
+},
+{
+"word": "century,",
+"start": 12.58,
+"end": 12.96
+},
+{
+"word": "fragments",
+"start": 13.42,
+"end": 13.66
+},
+{
+"word": "of",
+"start": 13.66,
+"end": 13.94
+},
+{
+"word": "the",
+"start": 13.94,
+"end": 14.06
+},
+{
+"word": "Enochic",
+"start": 14.06,
+"end": 14.56
+},
+{
+"word": "books",
+"start": 14.56,
+"end": 14.9
+},
+{
+"word": "were",
+"start": 14.9,
+"end": 15.28
+},
+{
+"word": "found",
+"start": 15.28,
+"end": 15.58
+},
+{
+"word": "among",
+"start": 15.58,
+"end": 15.84
+},
+{
+"word": "the",
+"start": 15.84,
+"end": 16.04
+},
+{
+"word": "Dead",
+"start": 16.04,
+"end": 16.24
+},
+{
+"word": "Sea",
+"start": 16.24,
+"end": 16.58
+},
+{
+"word": "Scrolls",
+"start": 16.58,
+"end": 16.9
+},
+{
+"word": "at",
+"start": 16.9,
+"end": 17.32
+},
+{
+"word": "Qumran,",
+"start": 17.32,
+"end": 17.88
+},
+{
+"word": "written",
+"start": 18.32,
+"end": 18.54
+},
+{
+"word": "in",
+"start": 18.54,
+"end": 18.72
+},
+{
+"word": "Aramaic.",
+"start": 18.72,
+"end": 19.28
+},
+{
+"word": "Someone",
+"start": 20.0,
+"end": 20.32
+},
+{
+"word": "had",
+"start": 20.32,
+"end": 20.54
+},
+{
+"word": "copied",
+"start": 20.54,
+"end": 20.92
+},
+{
+"word": "these",
+"start": 20.92,
+"end": 21.18
+},
+{
+"word": "writings,",
+"start": 21.18,
+"end": 21.54
+},
+{
+"word": "studied",
+"start": 21.96,
+"end": 22.32
+},
+{
+"word": "them,",
+"start": 22.32,
+"end": 22.7
+},
+{
+"word": "and",
+"start": 22.92,
+"end": 23.16
+},
+{
+"word": "stored",
+"start": 23.16,
+"end": 23.48
+},
+{
+"word": "them",
+"start": 23.48,
+"end": 23.7
+},
+{
+"word": "alongside",
+"start": 23.7,
+"end": 24.0
+},
+{
+"word": "the",
+"start": 24.0,
+"end": 24.44
+},
+{
+"word": "books",
+"start": 24.44,
+"end": 24.64
+},
+{
+"word": "of",
+"start": 24.64,
+"end": 25.3
+},
+{
+"word": "scripture.",
+"start": 25.3,
+"end": 25.3
+},
+{
+"word": "Portions",
+"start": 25.3,
+"end": 26.58
+},
+{
+"word": "also",
+"start": 26.58,
+"end": 26.92
+},
+{
+"word": "survived",
+"start": 26.92,
+"end": 27.5
+},
+{
+"word": "in",
+"start": 27.5,
+"end": 27.72
+},
+{
+"word": "Greek.",
+"start": 27.72,
+"end": 28.0
+},
+{
+"word": "But",
+"start": 28.82,
+"end": 28.84
+},
+{
+"word": "the",
+"start": 28.84,
+"end": 28.98
+},
+{
+"word": "complete",
+"start": 28.98,
+"end": 29.4
+},
+{
+"word": "work",
+"start": 29.4,
+"end": 29.76
+},
+{
+"word": "was",
+"start": 29.76,
+"end": 30.12
+},
+{
+"word": "preserved",
+"start": 30.12,
+"end": 30.58
+},
+{
+"word": "in",
+"start": 30.58,
+"end": 30.82
+},
+{
+"word": "only",
+"start": 30.82,
+"end": 31.06
+},
+{
+"word": "one",
+"start": 31.06,
+"end": 31.42
+},
+{
+"word": "tradition,",
+"start": 31.42,
+"end": 31.9
+},
+{
+"word": "in",
+"start": 32.4,
+"end": 32.54
+},
+{
+"word": "Ethiopia,",
+"start": 32.54,
+"end": 33.06
+},
+{
+"word": "in",
+"start": 33.6,
+"end": 33.76
+},
+{
+"word": "the",
+"start": 33.76,
+"end": 33.9
+},
+{
+"word": "ancient",
+"start": 33.9,
+"end": 34.24
+},
+{
+"word": "language",
+"start": 34.24,
+"end": 34.66
+},
+{
+"word": "of",
+"start": 34.66,
+"end": 35.02
+},
+{
+"word": "Ghe",
+"start": 35.02,
+"end": 35.08
+},
+{
+"word": "'ez.",
+"start": 35.08,
+"end": 35.46
+},
+{
+"word": "In",
+"start": 36.24,
+"end": 36.38
+},
+{
+"word": "the",
+"start": 36.38,
+"end": 36.48
+},
+{
+"word": "Ethiopian",
+"start": 36.48,
+"end": 37.08
+},
+{
+"word": "Orthodox",
+"start": 37.08,
+"end": 37.76
+},
+{
+"word": "Tewahedo",
+"start": 37.76,
+"end": 38.48
+},
+{
+"word": "Church,",
+"start": 38.48,
+"end": 38.76
+},
+{
+"word": "first",
+"start": 39.42,
+"end": 39.6
+},
+{
+"word": "Enoch",
+"start": 39.6,
+"end": 40.1
+},
+{
+"word": "is",
+"start": 40.1,
+"end": 40.4
+},
+{
+"word": "part",
+"start": 40.4,
+"end": 40.7
+},
+{
+"word": "of",
+"start": 40.7,
+"end": 40.92
+},
+{
+"word": "the",
+"start": 40.92,
+"end": 41.02
+},
+{
+"word": "biblical",
+"start": 41.02,
+"end": 41.34
+},
+{
+"word": "canon.",
+"start": 41.34,
+"end": 41.76
+},
+{
+"word": "In",
+"start": 42.6,
+"end": 42.7
+},
+{
+"word": "most",
+"start": 42.7,
+"end": 42.92
+},
+{
+"word": "other",
+"start": 42.92,
+"end": 43.26
+},
+{
+"word": "Christian",
+"start": 43.26,
+"end": 43.64
+},
+{
+"word": "traditions,",
+"start": 43.64,
+"end": 44.16
+},
+{
+"word": "it",
+"start": 44.6,
+"end": 44.68
+},
+{
+"word": "is",
+"start": 44.68,
+"end": 44.82
+},
+{
+"word": "not.",
+"start": 44.82,
+"end": 45.12
+},
+{
+"word": "That",
+"start": 45.94,
+"end": 46.1
+},
+{
+"word": "distinction",
+"start": 46.1,
+"end": 46.54
+},
+{
+"word": "matters.",
+"start": 46.54,
+"end": 47.14
+},
+{
+"word": "Historical",
+"start": 48.5,
+"end": 48.5
+},
+{
+"word": "importance",
+"start": 48.5,
+"end": 49.1
+},
+{
+"word": "is",
+"start": 49.1,
+"end": 49.4
+},
+{
+"word": "not",
+"start": 49.4,
+"end": 49.6
+},
+{
+"word": "the",
+"start": 49.6,
+"end": 49.78
+},
+{
+"word": "same",
+"start": 49.78,
+"end": 50.0
+},
+{
+"word": "as",
+"start": 50.0,
+"end": 50.22
+},
+{
+"word": "scriptural",
+"start": 50.22,
+"end": 50.76
+},
+{
+"word": "authority.",
+"start": 50.76,
+"end": 51.14
+},
+{
+"word": "A",
+"start": 51.88,
+"end": 52.12
+},
+{
+"word": "book",
+"start": 52.12,
+"end": 52.36
+},
+{
+"word": "can",
+"start": 52.36,
+"end": 52.62
+},
+{
+"word": "illuminate",
+"start": 52.62,
+"end": 53.04
+},
+{
+"word": "how",
+"start": 53.04,
+"end": 53.44
+},
+{
+"word": "ancient",
+"start": 53.44,
+"end": 53.88
+},
+{
+"word": "believers",
+"start": 53.88,
+"end": 54.38
+},
+{
+"word": "understood",
+"start": 54.38,
+"end": 55.06
+},
+{
+"word": "Genesis,",
+"start": 55.06,
+"end": 55.64
+},
+{
+"word": "angels,",
+"start": 56.26,
+"end": 56.56
+},
+{
+"word": "and",
+"start": 56.76,
+"end": 56.9
+},
+{
+"word": "judgment",
+"start": 56.9,
+"end": 57.24
+},
+{
+"word": "without",
+"start": 57.24,
+"end": 57.68
+},
+{
+"word": "being",
+"start": 57.68,
+"end": 58.04
+},
+{
+"word": "Scripture",
+"start": 58.04,
+"end": 58.46
+},
+{
+"word": "itself.",
+"start": 58.46,
+"end": 58.94
+},
+{
+"word": "You",
+"start": 59.92,
+"end": 60.04
+},
+{
+"word": "may",
+"start": 60.04,
+"end": 60.18
+},
+{
+"word": "have",
+"start": 60.18,
+"end": 60.32
+},
+{
+"word": "heard",
+"start": 60.32,
+"end": 60.5
+},
+{
+"word": "it",
+"start": 60.5,
+"end": 60.68
+},
+{
+"word": "said",
+"start": 60.68,
+"end": 60.9
+},
+{
+"word": "that",
+"start": 60.9,
+"end": 61.12
+},
+{
+"word": "Enoch",
+"start": 61.12,
+"end": 61.54
+},
+{
+"word": "was",
+"start": 61.54,
+"end": 61.76
+},
+{
+"word": "deliberately",
+"start": 61.76,
+"end": 62.24
+},
+{
+"word": "suppressed",
+"start": 62.24,
+"end": 62.86
+},
+{
+"word": "to",
+"start": 62.86,
+"end": 63.16
+},
+{
+"word": "hide",
+"start": 63.16,
+"end": 63.5
+},
+{
+"word": "forbidden",
+"start": 63.5,
+"end": 63.92
+},
+{
+"word": "knowledge.",
+"start": 63.92,
+"end": 64.46
+},
+{
+"word": "The",
+"start": 65.06,
+"end": 65.2
+},
+{
+"word": "evidence",
+"start": 65.2,
+"end": 65.56
+},
+{
+"word": "does",
+"start": 65.56,
+"end": 65.86
+},
+{
+"word": "not",
+"start": 65.86,
+"end": 66.1
+},
+{
+"word": "support",
+"start": 66.1,
+"end": 66.54
+},
+{
+"word": "that",
+"start": 66.54,
+"end": 66.84
+},
+{
+"word": "claim.",
+"start": 66.84,
+"end": 67.22
+},
+{
+"word": "Like",
+"start": 67.8,
+"end": 68.0
+},
+{
+"word": "many",
+"start": 68.0,
+"end": 68.28
+},
+{
+"word": "ancient",
+"start": 68.28,
+"end": 68.72
+},
+{
+"word": "writings,",
+"start": 68.72,
+"end": 69.16
+},
+{
+"word": "it",
+"start": 69.52,
+"end": 69.62
+},
+{
+"word": "fell",
+"start": 69.62,
+"end": 69.88
+},
+{
+"word": "out",
+"start": 69.88,
+"end": 70.08
+},
+{
+"word": "of",
+"start": 70.08,
+"end": 70.2
+},
+{
+"word": "use",
+"start": 70.2,
+"end": 70.42
+},
+{
+"word": "in",
+"start": 70.42,
+"end": 70.64
+},
+{
+"word": "some",
+"start": 70.64,
+"end": 70.86
+},
+{
+"word": "regions",
+"start": 70.86,
+"end": 71.28
+},
+{
+"word": "and",
+"start": 71.28,
+"end": 71.82
+},
+{
+"word": "was",
+"start": 71.82,
+"end": 71.96
+},
+{
+"word": "faithfully",
+"start": 71.96,
+"end": 72.38
+},
+{
+"word": "preserved",
+"start": 72.38,
+"end": 73.0
+},
+{
+"word": "in",
+"start": 73.0,
+"end": 73.32
+},
+{
+"word": "others.",
+"start": 73.32,
+"end": 73.58
+},
+{
+"word": "Perhaps",
+"start": 74.46,
+"end": 74.72
+},
+{
+"word": "the",
+"start": 74.72,
+"end": 74.96
+},
+{
+"word": "more",
+"start": 74.96,
+"end": 75.12
+},
+{
+"word": "remarkable",
+"start": 75.12,
+"end": 75.68
+},
+{
+"word": "story",
+"start": 75.68,
+"end": 76.24
+},
+{
+"word": "is",
+"start": 76.24,
+"end": 76.8
+},
+{
+"word": "not",
+"start": 76.8,
+"end": 77.02
+},
+{
+"word": "that",
+"start": 77.02,
+"end": 77.2
+},
+{
+"word": "it",
+"start": 77.2,
+"end": 77.34
+},
+{
+"word": "disappeared,",
+"start": 77.34,
+"end": 77.88
+},
+{
+"word": "but",
+"start": 78.22,
+"end": 78.56
+},
+{
+"word": "that",
+"start": 78.56,
+"end": 78.72
+},
+{
+"word": "it",
+"start": 78.72,
+"end": 78.84
+},
+{
+"word": "endured.",
+"start": 78.84,
+"end": 79.26
+}
+],
+"08_discernment": [
+{
+"word": "Now",
+"start": 0.0,
+"end": 0.34
+},
+{
+"word": "I",
+"start": 0.34,
+"end": 0.52
+},
+{
+"word": "want",
+"start": 0.52,
+"end": 0.66
+},
+{
+"word": "to",
+"start": 0.66,
+"end": 0.78
+},
+{
+"word": "bring",
+"start": 0.78,
+"end": 0.9
+},
+{
+"word": "this",
+"start": 0.9,
+"end": 1.1
+},
+{
+"word": "investigation",
+"start": 1.1,
+"end": 1.72
+},
+{
+"word": "closer",
+"start": 1.72,
+"end": 2.2
+},
+{
+"word": "to",
+"start": 2.2,
+"end": 2.48
+},
+{
+"word": "home.",
+"start": 2.48,
+"end": 2.8
+},
+{
+"word": "Studying",
+"start": 3.44,
+"end": 3.74
+},
+{
+"word": "these",
+"start": 3.74,
+"end": 3.98
+},
+{
+"word": "ancient",
+"start": 3.98,
+"end": 4.42
+},
+{
+"word": "traditions",
+"start": 4.42,
+"end": 4.9
+},
+{
+"word": "can",
+"start": 4.9,
+"end": 5.16
+},
+{
+"word": "be",
+"start": 5.16,
+"end": 5.32
+},
+{
+"word": "unsettling.",
+"start": 5.32,
+"end": 5.88
+},
+{
+"word": "Watchers,",
+"start": 6.78,
+"end": 7.18
+},
+{
+"word": "giants,",
+"start": 7.44,
+"end": 7.82
+},
+{
+"word": "wandering",
+"start": 8.08,
+"end": 8.36
+},
+{
+"word": "spirits.",
+"start": 8.36,
+"end": 8.86
+},
+{
+"word": "It",
+"start": 9.5,
+"end": 9.58
+},
+{
+"word": "is",
+"start": 9.58,
+"end": 9.7
+},
+{
+"word": "easy",
+"start": 9.7,
+"end": 10.02
+},
+{
+"word": "to",
+"start": 10.02,
+"end": 10.26
+},
+{
+"word": "begin",
+"start": 10.26,
+"end": 10.52
+},
+{
+"word": "seeing",
+"start": 10.52,
+"end": 10.86
+},
+{
+"word": "darkness",
+"start": 10.86,
+"end": 11.36
+},
+{
+"word": "behind",
+"start": 11.36,
+"end": 11.74
+},
+{
+"word": "every",
+"start": 11.74,
+"end": 12.22
+},
+{
+"word": "unexplained",
+"start": 12.22,
+"end": 12.88
+},
+{
+"word": "event,",
+"start": 12.88,
+"end": 13.36
+},
+{
+"word": "but",
+"start": 13.78,
+"end": 14.02
+},
+{
+"word": "not",
+"start": 14.02,
+"end": 14.28
+},
+{
+"word": "every",
+"start": 14.28,
+"end": 14.72
+},
+{
+"word": "unusual",
+"start": 14.72,
+"end": 15.3
+},
+{
+"word": "experience",
+"start": 15.3,
+"end": 16.02
+},
+{
+"word": "is",
+"start": 16.02,
+"end": 16.32
+},
+{
+"word": "supernatural.",
+"start": 16.32,
+"end": 16.86
+},
+{
+"word": "Not",
+"start": 17.74,
+"end": 17.88
+},
+{
+"word": "every",
+"start": 17.88,
+"end": 18.26
+},
+{
+"word": "unexplained",
+"start": 18.26,
+"end": 18.92
+},
+{
+"word": "event",
+"start": 18.92,
+"end": 19.34
+},
+{
+"word": "is",
+"start": 19.34,
+"end": 19.58
+},
+{
+"word": "evidence",
+"start": 19.58,
+"end": 19.96
+},
+{
+"word": "of",
+"start": 19.96,
+"end": 20.24
+},
+{
+"word": "an",
+"start": 20.24,
+"end": 20.34
+},
+{
+"word": "evil",
+"start": 20.34,
+"end": 20.66
+},
+{
+"word": "presence,",
+"start": 20.66,
+"end": 21.12
+},
+{
+"word": "and",
+"start": 21.54,
+"end": 21.88
+},
+{
+"word": "knowledge",
+"start": 21.88,
+"end": 22.24
+},
+{
+"word": "should",
+"start": 22.24,
+"end": 22.54
+},
+{
+"word": "lead",
+"start": 22.54,
+"end": 22.78
+},
+{
+"word": "us",
+"start": 22.78,
+"end": 23.0
+},
+{
+"word": "toward",
+"start": 23.0,
+"end": 23.24
+},
+{
+"word": "discernment,",
+"start": 23.24,
+"end": 24.04
+},
+{
+"word": "not",
+"start": 24.44,
+"end": 24.52
+},
+{
+"word": "obsession.",
+"start": 24.52,
+"end": 24.98
+},
+{
+"word": "John",
+"start": 25.76,
+"end": 26.4
+},
+{
+"word": "writes,",
+"start": 26.4,
+"end": 26.9
+},
+{
+"word": "Beloved,",
+"start": 27.64,
+"end": 28.0
+},
+{
+"word": "believe",
+"start": 28.76,
+"end": 28.76
+},
+{
+"word": "not",
+"start": 28.76,
+"end": 29.06
+},
+{
+"word": "every",
+"start": 29.06,
+"end": 29.5
+},
+{
+"word": "spirit,",
+"start": 29.5,
+"end": 29.94
+},
+{
+"word": "but",
+"start": 30.3,
+"end": 30.46
+},
+{
+"word": "try",
+"start": 30.46,
+"end": 30.78
+},
+{
+"word": "the",
+"start": 30.78,
+"end": 30.98
+},
+{
+"word": "spirits",
+"start": 30.98,
+"end": 31.32
+},
+{
+"word": "whether",
+"start": 31.32,
+"end": 31.64
+},
+{
+"word": "they",
+"start": 31.64,
+"end": 31.88
+},
+{
+"word": "are",
+"start": 31.88,
+"end": 32.06
+},
+{
+"word": "of",
+"start": 32.06,
+"end": 32.2
+},
+{
+"word": "God,",
+"start": 32.2,
+"end": 32.54
+},
+{
+"word": "because",
+"start": 32.88,
+"end": 33.26
+},
+{
+"word": "many",
+"start": 33.26,
+"end": 33.62
+},
+{
+"word": "false",
+"start": 33.62,
+"end": 33.98
+},
+{
+"word": "prophets",
+"start": 33.98,
+"end": 34.44
+},
+{
+"word": "are",
+"start": 34.44,
+"end": 34.68
+},
+{
+"word": "gone",
+"start": 34.68,
+"end": 34.88
+},
+{
+"word": "out",
+"start": 34.88,
+"end": 35.08
+},
+{
+"word": "into",
+"start": 35.08,
+"end": 35.28
+},
+{
+"word": "the",
+"start": 35.28,
+"end": 35.44
+},
+{
+"word": "world.",
+"start": 35.44,
+"end": 35.72
+},
+{
+"word": "In",
+"start": 36.84,
+"end": 36.96
+},
+{
+"word": "context,",
+"start": 36.96,
+"end": 37.52
+},
+{
+"word": "John",
+"start": 38.1,
+"end": 38.18
+},
+{
+"word": "is",
+"start": 38.18,
+"end": 38.34
+},
+{
+"word": "warning",
+"start": 38.34,
+"end": 38.68
+},
+{
+"word": "about",
+"start": 38.68,
+"end": 39.04
+},
+{
+"word": "false",
+"start": 39.04,
+"end": 39.36
+},
+{
+"word": "teaching.",
+"start": 39.36,
+"end": 39.84
+},
+{
+"word": "His",
+"start": 40.6,
+"end": 40.7
+},
+{
+"word": "answer",
+"start": 40.7,
+"end": 41.02
+},
+{
+"word": "is",
+"start": 41.02,
+"end": 41.28
+},
+{
+"word": "to",
+"start": 41.28,
+"end": 41.44
+},
+{
+"word": "test",
+"start": 41.44,
+"end": 41.72
+},
+{
+"word": "what",
+"start": 41.72,
+"end": 41.98
+},
+{
+"word": "we",
+"start": 41.98,
+"end": 42.16
+},
+{
+"word": "hear",
+"start": 42.16,
+"end": 42.56
+},
+{
+"word": "carefully",
+"start": 42.56,
+"end": 43.3
+},
+{
+"word": "and",
+"start": 43.3,
+"end": 43.6
+},
+{
+"word": "calmly.",
+"start": 43.6,
+"end": 44.08
+},
+{
+"word": "Paul",
+"start": 45.02,
+"end": 45.2
+},
+{
+"word": "writes",
+"start": 45.2,
+"end": 45.46
+},
+{
+"word": "to",
+"start": 45.46,
+"end": 45.72
+},
+{
+"word": "Timothy,",
+"start": 45.72,
+"end": 46.06
+},
+{
+"word": "For",
+"start": 47.04,
+"end": 47.06
+},
+{
+"word": "God",
+"start": 47.06,
+"end": 47.4
+},
+{
+"word": "hath",
+"start": 47.4,
+"end": 47.58
+},
+{
+"word": "not",
+"start": 47.58,
+"end": 47.84
+},
+{
+"word": "given",
+"start": 47.84,
+"end": 48.1
+},
+{
+"word": "us",
+"start": 48.1,
+"end": 48.34
+},
+{
+"word": "the",
+"start": 48.34,
+"end": 48.52
+},
+{
+"word": "spirit",
+"start": 48.52,
+"end": 48.84
+},
+{
+"word": "of",
+"start": 48.84,
+"end": 49.02
+},
+{
+"word": "fear,",
+"start": 49.02,
+"end": 49.32
+},
+{
+"word": "but",
+"start": 49.7,
+"end": 49.88
+},
+{
+"word": "of",
+"start": 49.88,
+"end": 50.04
+},
+{
+"word": "power,",
+"start": 50.04,
+"end": 50.46
+},
+{
+"word": "and",
+"start": 50.88,
+"end": 51.02
+},
+{
+"word": "of",
+"start": 51.02,
+"end": 51.14
+},
+{
+"word": "love,",
+"start": 51.14,
+"end": 51.5
+},
+{
+"word": "and",
+"start": 51.92,
+"end": 52.06
+},
+{
+"word": "of",
+"start": 52.06,
+"end": 52.18
+},
+{
+"word": "a",
+"start": 52.18,
+"end": 52.32
+},
+{
+"word": "sound",
+"start": 52.32,
+"end": 52.64
+},
+{
+"word": "mind.",
+"start": 52.64,
+"end": 53.08
+},
+{
+"word": "A",
+"start": 53.08,
+"end": 54.1
+},
+{
+"word": "sound",
+"start": 54.1,
+"end": 54.46
+},
+{
+"word": "mind,",
+"start": 54.46,
+"end": 54.86
+},
+{
+"word": "not",
+"start": 55.42,
+"end": 55.62
+},
+{
+"word": "a",
+"start": 55.62,
+"end": 55.8
+},
+{
+"word": "frightened",
+"start": 55.8,
+"end": 56.08
+},
+{
+"word": "one,",
+"start": 56.08,
+"end": 56.44
+},
+{
+"word": "and",
+"start": 56.94,
+"end": 57.06
+},
+{
+"word": "in",
+"start": 57.06,
+"end": 57.22
+},
+{
+"word": "Ephesians,",
+"start": 57.22,
+"end": 57.84
+},
+{
+"word": "Paul",
+"start": 58.24,
+"end": 58.34
+},
+{
+"word": "does",
+"start": 58.34,
+"end": 58.64
+},
+{
+"word": "acknowledge",
+"start": 58.64,
+"end": 59.1
+},
+{
+"word": "a",
+"start": 59.1,
+"end": 59.4
+},
+{
+"word": "real",
+"start": 59.4,
+"end": 59.7
+},
+{
+"word": "spiritual",
+"start": 59.7,
+"end": 60.2
+},
+{
+"word": "struggle.",
+"start": 60.2,
+"end": 60.76
+},
+{
+"word": "For",
+"start": 61.36,
+"end": 61.5
+},
+{
+"word": "we",
+"start": 61.5,
+"end": 61.68
+},
+{
+"word": "wrestle",
+"start": 61.68,
+"end": 62.04
+},
+{
+"word": "not",
+"start": 62.04,
+"end": 62.32
+},
+{
+"word": "against",
+"start": 62.32,
+"end": 62.72
+},
+{
+"word": "flesh",
+"start": 62.72,
+"end": 63.0
+},
+{
+"word": "and",
+"start": 63.0,
+"end": 63.22
+},
+{
+"word": "blood,",
+"start": 63.22,
+"end": 63.52
+},
+{
+"word": "but",
+"start": 64.0,
+"end": 64.12
+},
+{
+"word": "against",
+"start": 64.12,
+"end": 64.46
+},
+{
+"word": "principalities,",
+"start": 64.46,
+"end": 65.44
+},
+{
+"word": "against",
+"start": 65.98,
+"end": 66.16
+},
+{
+"word": "powers,",
+"start": 66.16,
+"end": 66.72
+},
+{
+"word": "against",
+"start": 67.36,
+"end": 67.52
+},
+{
+"word": "the",
+"start": 67.52,
+"end": 67.8
+},
+{
+"word": "rulers",
+"start": 67.8,
+"end": 68.1
+},
+{
+"word": "of",
+"start": 68.1,
+"end": 68.44
+},
+{
+"word": "the",
+"start": 68.44,
+"end": 68.58
+},
+{
+"word": "darkness",
+"start": 68.58,
+"end": 68.92
+},
+{
+"word": "of",
+"start": 68.92,
+"end": 69.18
+},
+{
+"word": "this",
+"start": 69.18,
+"end": 69.36
+},
+{
+"word": "world.",
+"start": 69.36,
+"end": 69.72
+},
+{
+"word": "But",
+"start": 70.28,
+"end": 70.48
+},
+{
+"word": "he",
+"start": 70.48,
+"end": 70.62
+},
+{
+"word": "says",
+"start": 70.62,
+"end": 70.9
+},
+{
+"word": "this",
+"start": 70.9,
+"end": 71.2
+},
+{
+"word": "while",
+"start": 71.2,
+"end": 71.44
+},
+{
+"word": "describing",
+"start": 71.44,
+"end": 71.96
+},
+{
+"word": "the",
+"start": 71.96,
+"end": 72.26
+},
+{
+"word": "armor",
+"start": 72.26,
+"end": 72.5
+},
+{
+"word": "of",
+"start": 72.5,
+"end": 72.8
+},
+{
+"word": "God,",
+"start": 72.8,
+"end": 73.14
+},
+{
+"word": "which",
+"start": 73.72,
+"end": 73.78
+},
+{
+"word": "is",
+"start": 73.78,
+"end": 74.06
+},
+{
+"word": "truth,",
+"start": 74.06,
+"end": 74.34
+},
+{
+"word": "righteousness,",
+"start": 75.0,
+"end": 75.34
+},
+{
+"word": "faith,",
+"start": 76.1,
+"end": 76.32
+},
+{
+"word": "and",
+"start": 76.84,
+"end": 76.98
+},
+{
+"word": "the",
+"start": 76.98,
+"end": 77.12
+},
+{
+"word": "Word",
+"start": 77.12,
+"end": 77.28
+},
+{
+"word": "of",
+"start": 77.28,
+"end": 77.48
+},
+{
+"word": "God.",
+"start": 77.48,
+"end": 77.8
+},
+{
+"word": "The",
+"start": 78.38,
+"end": 78.56
+},
+{
+"word": "struggle",
+"start": 78.56,
+"end": 78.86
+},
+{
+"word": "is",
+"start": 78.86,
+"end": 79.14
+},
+{
+"word": "real,",
+"start": 79.14,
+"end": 79.48
+},
+{
+"word": "but",
+"start": 79.94,
+"end": 80.18
+},
+{
+"word": "it",
+"start": 80.18,
+"end": 80.3
+},
+{
+"word": "is",
+"start": 80.3,
+"end": 80.44
+},
+{
+"word": "not",
+"start": 80.44,
+"end": 80.68
+},
+{
+"word": "met",
+"start": 80.68,
+"end": 80.94
+},
+{
+"word": "with",
+"start": 80.94,
+"end": 81.2
+},
+{
+"word": "fear.",
+"start": 81.2,
+"end": 81.52
+},
+{
+"word": "it",
+"start": 81.52,
+"end": 82.34
+},
+{
+"word": "is",
+"start": 82.34,
+"end": 82.48
+},
+{
+"word": "met",
+"start": 82.48,
+"end": 82.7
+},
+{
+"word": "with",
+"start": 82.7,
+"end": 82.92
+},
+{
+"word": "truth.",
+"start": 82.92,
+"end": 83.22
+}
+],
+"09_learned": [
+{
+"word": "Let",
+"start": 0.0,
+"end": 0.34
+},
+{
+"word": "us",
+"start": 0.34,
+"end": 0.54
+},
+{
+"word": "gather",
+"start": 0.54,
+"end": 0.8
+},
+{
+"word": "what",
+"start": 0.8,
+"end": 1.06
+},
+{
+"word": "we",
+"start": 1.06,
+"end": 1.24
+},
+{
+"word": "have",
+"start": 1.24,
+"end": 1.36
+},
+{
+"word": "found.",
+"start": 1.36,
+"end": 1.74
+},
+{
+"word": "First,",
+"start": 2.26,
+"end": 2.5
+},
+{
+"word": "the",
+"start": 2.96,
+"end": 3.08
+},
+{
+"word": "rebellion",
+"start": 3.08,
+"end": 3.42
+},
+{
+"word": "of",
+"start": 3.42,
+"end": 3.76
+},
+{
+"word": "the",
+"start": 3.76,
+"end": 3.94
+},
+{
+"word": "Watchers.",
+"start": 3.94,
+"end": 4.38
+},
+{
+"word": "Scripture",
+"start": 5.18,
+"end": 5.28
+},
+{
+"word": "tells",
+"start": 5.28,
+"end": 5.66
+},
+{
+"word": "us",
+"start": 5.66,
+"end": 5.92
+},
+{
+"word": "that",
+"start": 5.92,
+"end": 6.06
+},
+{
+"word": "the",
+"start": 6.06,
+"end": 6.26
+},
+{
+"word": "sons",
+"start": 6.26,
+"end": 6.44
+},
+{
+"word": "of",
+"start": 6.44,
+"end": 6.68
+},
+{
+"word": "God",
+"start": 6.68,
+"end": 6.98
+},
+{
+"word": "took",
+"start": 6.98,
+"end": 7.24
+},
+{
+"word": "wives",
+"start": 7.24,
+"end": 7.72
+},
+{
+"word": "of",
+"start": 7.72,
+"end": 7.98
+},
+{
+"word": "the",
+"start": 7.98,
+"end": 8.14
+},
+{
+"word": "daughters",
+"start": 8.14,
+"end": 8.4
+},
+{
+"word": "of",
+"start": 8.4,
+"end": 8.68
+},
+{
+"word": "men.",
+"start": 8.68,
+"end": 8.96
+},
+{
+"word": "Enoch",
+"start": 9.82,
+"end": 10.02
+},
+{
+"word": "tells",
+"start": 10.02,
+"end": 10.3
+},
+{
+"word": "us",
+"start": 10.3,
+"end": 10.58
+},
+{
+"word": "they",
+"start": 10.58,
+"end": 10.68
+},
+{
+"word": "were",
+"start": 10.68,
+"end": 10.86
+},
+{
+"word": "angels",
+"start": 10.86,
+"end": 11.28
+},
+{
+"word": "who",
+"start": 11.28,
+"end": 11.58
+},
+{
+"word": "descended",
+"start": 11.58,
+"end": 12.0
+},
+{
+"word": "on",
+"start": 12.0,
+"end": 12.28
+},
+{
+"word": "Mount",
+"start": 12.28,
+"end": 12.52
+},
+{
+"word": "Hermon.",
+"start": 12.52,
+"end": 12.9
+},
+{
+"word": "The",
+"start": 13.44,
+"end": 13.7
+},
+{
+"word": "identity",
+"start": 13.7,
+"end": 14.06
+},
+{
+"word": "of",
+"start": 14.06,
+"end": 14.4
+},
+{
+"word": "the",
+"start": 14.4,
+"end": 14.56
+},
+{
+"word": "sons",
+"start": 14.56,
+"end": 14.72
+},
+{
+"word": "of",
+"start": 14.72,
+"end": 14.94
+},
+{
+"word": "God",
+"start": 14.94,
+"end": 15.24
+},
+{
+"word": "remains",
+"start": 15.24,
+"end": 15.58
+},
+{
+"word": "a",
+"start": 15.58,
+"end": 15.8
+},
+{
+"word": "matter",
+"start": 15.8,
+"end": 16.0
+},
+{
+"word": "of",
+"start": 16.0,
+"end": 16.22
+},
+{
+"word": "interpretation.",
+"start": 16.22,
+"end": 16.84
+},
+{
+"word": "Second,",
+"start": 17.58,
+"end": 17.92
+},
+{
+"word": "the",
+"start": 18.28,
+"end": 18.4
+},
+{
+"word": "Nephilim.",
+"start": 18.4,
+"end": 19.0
+},
+{
+"word": "Genesis",
+"start": 19.84,
+"end": 19.84
+},
+{
+"word": "says",
+"start": 19.84,
+"end": 20.26
+},
+{
+"word": "there",
+"start": 20.26,
+"end": 20.48
+},
+{
+"word": "were",
+"start": 20.48,
+"end": 20.66
+},
+{
+"word": "giants",
+"start": 20.66,
+"end": 21.02
+},
+{
+"word": "in",
+"start": 21.02,
+"end": 21.32
+},
+{
+"word": "the",
+"start": 21.32,
+"end": 21.44
+},
+{
+"word": "earth",
+"start": 21.44,
+"end": 21.6
+},
+{
+"word": "in",
+"start": 21.6,
+"end": 21.8
+},
+{
+"word": "those",
+"start": 21.8,
+"end": 22.02
+},
+{
+"word": "days,",
+"start": 22.02,
+"end": 22.32
+},
+{
+"word": "and",
+"start": 22.68,
+"end": 22.98
+},
+{
+"word": "also",
+"start": 22.98,
+"end": 23.36
+},
+{
+"word": "after",
+"start": 23.36,
+"end": 23.74
+},
+{
+"word": "that.",
+"start": 23.74,
+"end": 24.16
+},
+{
+"word": "What",
+"start": 24.7,
+"end": 24.88
+},
+{
+"word": "they",
+"start": 24.88,
+"end": 25.08
+},
+{
+"word": "were",
+"start": 25.08,
+"end": 25.4
+},
+{
+"word": "and",
+"start": 25.4,
+"end": 25.92
+},
+{
+"word": "how",
+"start": 25.92,
+"end": 26.12
+},
+{
+"word": "they",
+"start": 26.12,
+"end": 26.32
+},
+{
+"word": "survived",
+"start": 26.32,
+"end": 26.72
+},
+{
+"word": "the",
+"start": 26.72,
+"end": 26.94
+},
+{
+"word": "flood,",
+"start": 26.94,
+"end": 27.24
+},
+{
+"word": "Scripture",
+"start": 27.24,
+"end": 27.86
+},
+{
+"word": "does",
+"start": 27.86,
+"end": 28.2
+},
+{
+"word": "not",
+"start": 28.2,
+"end": 28.44
+},
+{
+"word": "fully",
+"start": 28.44,
+"end": 28.78
+},
+{
+"word": "explain.",
+"start": 28.78,
+"end": 29.4
+},
+{
+"word": "Third,",
+"start": 30.3,
+"end": 30.3
+},
+{
+"word": "the",
+"start": 30.86,
+"end": 30.86
+},
+{
+"word": "origin",
+"start": 30.86,
+"end": 31.2
+},
+{
+"word": "of",
+"start": 31.2,
+"end": 31.52
+},
+{
+"word": "demons.",
+"start": 31.52,
+"end": 31.84
+},
+{
+"word": "First",
+"start": 32.92,
+"end": 32.92
+},
+{
+"word": "Enoch",
+"start": 32.92,
+"end": 33.36
+},
+{
+"word": "teaches",
+"start": 33.36,
+"end": 33.68
+},
+{
+"word": "that",
+"start": 33.68,
+"end": 33.94
+},
+{
+"word": "evil",
+"start": 33.94,
+"end": 34.26
+},
+{
+"word": "spirits",
+"start": 34.26,
+"end": 34.66
+},
+{
+"word": "came",
+"start": 34.66,
+"end": 34.98
+},
+{
+"word": "from",
+"start": 34.98,
+"end": 35.18
+},
+{
+"word": "the",
+"start": 35.18,
+"end": 35.38
+},
+{
+"word": "giants.",
+"start": 35.38,
+"end": 35.74
+},
+{
+"word": "The",
+"start": 36.52,
+"end": 36.54
+},
+{
+"word": "New",
+"start": 36.54,
+"end": 36.68
+},
+{
+"word": "Testament",
+"start": 36.68,
+"end": 37.1
+},
+{
+"word": "describes",
+"start": 37.1,
+"end": 37.66
+},
+{
+"word": "unclean",
+"start": 37.66,
+"end": 38.42
+},
+{
+"word": "spirits",
+"start": 38.42,
+"end": 38.84
+},
+{
+"word": "but",
+"start": 38.84,
+"end": 39.08
+},
+{
+"word": "never",
+"start": 39.08,
+"end": 39.32
+},
+{
+"word": "states",
+"start": 39.32,
+"end": 39.68
+},
+{
+"word": "their",
+"start": 39.68,
+"end": 39.96
+},
+{
+"word": "origin.",
+"start": 39.96,
+"end": 40.44
+},
+{
+"word": "That",
+"start": 41.16,
+"end": 41.26
+},
+{
+"word": "connection",
+"start": 41.26,
+"end": 41.76
+},
+{
+"word": "belongs",
+"start": 41.76,
+"end": 42.16
+},
+{
+"word": "to",
+"start": 42.16,
+"end": 42.5
+},
+{
+"word": "tradition.",
+"start": 42.5,
+"end": 42.96
+},
+{
+"word": "Fourth,",
+"start": 44.18,
+"end": 44.18
+},
+{
+"word": "judgment.",
+"start": 44.7,
+"end": 44.96
+},
+{
+"word": "Here",
+"start": 45.66,
+"end": 45.8
+},
+{
+"word": "the",
+"start": 45.8,
+"end": 45.98
+},
+{
+"word": "two",
+"start": 45.98,
+"end": 46.18
+},
+{
+"word": "speak",
+"start": 46.18,
+"end": 46.46
+},
+{
+"word": "most",
+"start": 46.46,
+"end": 46.78
+},
+{
+"word": "closely",
+"start": 46.78,
+"end": 47.26
+},
+{
+"word": "together.",
+"start": 47.26,
+"end": 47.68
+},
+{
+"word": "Jude",
+"start": 48.22,
+"end": 48.3
+},
+{
+"word": "and",
+"start": 48.3,
+"end": 48.46
+},
+{
+"word": "Peter",
+"start": 48.46,
+"end": 48.8
+},
+{
+"word": "describe",
+"start": 48.8,
+"end": 49.26
+},
+{
+"word": "angels",
+"start": 49.26,
+"end": 49.78
+},
+{
+"word": "reserved",
+"start": 49.78,
+"end": 50.26
+},
+{
+"word": "for",
+"start": 50.26,
+"end": 50.54
+},
+{
+"word": "judgment.",
+"start": 50.54,
+"end": 50.94
+},
+{
+"word": "The",
+"start": 51.44,
+"end": 51.56
+},
+{
+"word": "Gospels",
+"start": 51.56,
+"end": 51.9
+},
+{
+"word": "record",
+"start": 51.9,
+"end": 52.32
+},
+{
+"word": "spirits",
+"start": 52.32,
+"end": 52.84
+},
+{
+"word": "who",
+"start": 52.84,
+"end": 53.14
+},
+{
+"word": "knew",
+"start": 53.14,
+"end": 53.3
+},
+{
+"word": "their",
+"start": 53.3,
+"end": 53.5
+},
+{
+"word": "time",
+"start": 53.5,
+"end": 53.8
+},
+{
+"word": "was",
+"start": 53.8,
+"end": 53.98
+},
+{
+"word": "appointed,",
+"start": 53.98,
+"end": 54.48
+},
+{
+"word": "and",
+"start": 54.88,
+"end": 55.16
+},
+{
+"word": "Jude",
+"start": 55.16,
+"end": 55.36
+},
+{
+"word": "himself",
+"start": 55.36,
+"end": 55.9
+},
+{
+"word": "quotes",
+"start": 55.9,
+"end": 56.3
+},
+{
+"word": "Enoch's",
+"start": 56.3,
+"end": 56.92
+},
+{
+"word": "prophecy",
+"start": 56.92,
+"end": 57.24
+},
+{
+"word": "of",
+"start": 57.24,
+"end": 57.48
+},
+{
+"word": "the",
+"start": 57.48,
+"end": 57.62
+},
+{
+"word": "Lord",
+"start": 57.62,
+"end": 57.84
+},
+{
+"word": "coming",
+"start": 57.84,
+"end": 58.18
+},
+{
+"word": "to",
+"start": 58.18,
+"end": 58.46
+},
+{
+"word": "judge.",
+"start": 58.46,
+"end": 58.76
+},
+{
+"word": "Some",
+"start": 59.56,
+"end": 59.76
+},
+{
+"word": "questions",
+"start": 59.76,
+"end": 60.22
+},
+{
+"word": "remain",
+"start": 60.22,
+"end": 60.62
+},
+{
+"word": "unanswered,",
+"start": 60.62,
+"end": 61.18
+},
+{
+"word": "and",
+"start": 61.62,
+"end": 61.66
+},
+{
+"word": "I",
+"start": 61.66,
+"end": 61.8
+},
+{
+"word": "believe",
+"start": 61.8,
+"end": 62.06
+},
+{
+"word": "it",
+"start": 62.06,
+"end": 62.24
+},
+{
+"word": "is",
+"start": 62.24,
+"end": 62.36
+},
+{
+"word": "right",
+"start": 62.36,
+"end": 62.6
+},
+{
+"word": "to",
+"start": 62.6,
+"end": 62.82
+},
+{
+"word": "leave",
+"start": 62.82,
+"end": 63.0
+},
+{
+"word": "them",
+"start": 63.0,
+"end": 63.18
+},
+{
+"word": "that",
+"start": 63.18,
+"end": 63.38
+},
+{
+"word": "way.",
+"start": 63.38,
+"end": 63.64
+}
+],
+"10_closing": [
+{
+"word": "We",
+"start": 0.0,
+"end": 0.28
+},
+{
+"word": "began",
+"start": 0.28,
+"end": 0.66
+},
+{
+"word": "this",
+"start": 0.66,
+"end": 0.92
+},
+{
+"word": "journey",
+"start": 0.92,
+"end": 1.22
+},
+{
+"word": "with",
+"start": 1.22,
+"end": 1.46
+},
+{
+"word": "an",
+"start": 1.46,
+"end": 1.64
+},
+{
+"word": "ancient",
+"start": 1.64,
+"end": 2.02
+},
+{
+"word": "book",
+"start": 2.02,
+"end": 2.4
+},
+{
+"word": "and",
+"start": 2.4,
+"end": 2.66
+},
+{
+"word": "a",
+"start": 2.66,
+"end": 2.78
+},
+{
+"word": "question.",
+"start": 2.78,
+"end": 3.26
+},
+{
+"word": "Along",
+"start": 4.08,
+"end": 4.34
+},
+{
+"word": "the",
+"start": 4.34,
+"end": 4.54
+},
+{
+"word": "way,",
+"start": 4.54,
+"end": 4.82
+},
+{
+"word": "we",
+"start": 5.32,
+"end": 5.34
+},
+{
+"word": "encountered",
+"start": 5.34,
+"end": 5.76
+},
+{
+"word": "accounts",
+"start": 5.76,
+"end": 6.2
+},
+{
+"word": "of",
+"start": 6.2,
+"end": 6.44
+},
+{
+"word": "rebellion,",
+"start": 6.44,
+"end": 6.92
+},
+{
+"word": "forbidden",
+"start": 7.38,
+"end": 7.62
+},
+{
+"word": "knowledge,",
+"start": 7.62,
+"end": 8.18
+},
+{
+"word": "corruption,",
+"start": 8.68,
+"end": 9.12
+},
+{
+"word": "judgment,",
+"start": 10.04,
+"end": 10.04
+},
+{
+"word": "and",
+"start": 10.44,
+"end": 10.54
+},
+{
+"word": "the",
+"start": 10.54,
+"end": 10.66
+},
+{
+"word": "consequences",
+"start": 10.66,
+"end": 11.22
+},
+{
+"word": "of",
+"start": 11.22,
+"end": 11.56
+},
+{
+"word": "crossing",
+"start": 11.56,
+"end": 11.94
+},
+{
+"word": "boundaries",
+"start": 11.94,
+"end": 12.5
+},
+{
+"word": "established",
+"start": 12.5,
+"end": 12.98
+},
+{
+"word": "by",
+"start": 12.98,
+"end": 13.4
+},
+{
+"word": "God.",
+"start": 13.4,
+"end": 13.7
+},
+{
+"word": "Some",
+"start": 14.66,
+"end": 14.9
+},
+{
+"word": "of",
+"start": 14.9,
+"end": 15.04
+},
+{
+"word": "these",
+"start": 15.04,
+"end": 15.24
+},
+{
+"word": "accounts",
+"start": 15.24,
+"end": 15.62
+},
+{
+"word": "appear",
+"start": 15.62,
+"end": 15.98
+},
+{
+"word": "directly",
+"start": 15.98,
+"end": 16.4
+},
+{
+"word": "within",
+"start": 16.4,
+"end": 16.84
+},
+{
+"word": "Holy",
+"start": 16.84,
+"end": 17.16
+},
+{
+"word": "Scripture.",
+"start": 17.16,
+"end": 17.58
+},
+{
+"word": "Others",
+"start": 18.58,
+"end": 18.58
+},
+{
+"word": "belong",
+"start": 18.58,
+"end": 18.94
+},
+{
+"word": "to",
+"start": 18.94,
+"end": 19.2
+},
+{
+"word": "an",
+"start": 19.2,
+"end": 19.32
+},
+{
+"word": "ancient",
+"start": 19.32,
+"end": 19.7
+},
+{
+"word": "tradition",
+"start": 19.7,
+"end": 20.12
+},
+{
+"word": "that",
+"start": 20.12,
+"end": 20.42
+},
+{
+"word": "has",
+"start": 20.42,
+"end": 20.58
+},
+{
+"word": "survived",
+"start": 20.58,
+"end": 21.06
+},
+{
+"word": "for",
+"start": 21.06,
+"end": 21.36
+},
+{
+"word": "centuries.",
+"start": 21.36,
+"end": 21.94
+},
+{
+"word": "There",
+"start": 22.66,
+"end": 22.8
+},
+{
+"word": "are",
+"start": 22.8,
+"end": 22.96
+},
+{
+"word": "connections",
+"start": 22.96,
+"end": 23.48
+},
+{
+"word": "that",
+"start": 23.48,
+"end": 23.76
+},
+{
+"word": "deserve",
+"start": 23.76,
+"end": 24.12
+},
+{
+"word": "examination,",
+"start": 24.12,
+"end": 24.8
+},
+{
+"word": "and",
+"start": 25.42,
+"end": 25.6
+},
+{
+"word": "there",
+"start": 25.6,
+"end": 25.76
+},
+{
+"word": "are",
+"start": 25.76,
+"end": 25.92
+},
+{
+"word": "mysteries",
+"start": 25.92,
+"end": 26.36
+},
+{
+"word": "that",
+"start": 26.36,
+"end": 26.7
+},
+{
+"word": "remain",
+"start": 26.7,
+"end": 27.04
+},
+{
+"word": "unresolved.",
+"start": 27.04,
+"end": 27.68
+},
+{
+"word": "But",
+"start": 27.68,
+"end": 28.58
+},
+{
+"word": "the",
+"start": 28.58,
+"end": 28.76
+},
+{
+"word": "purpose",
+"start": 28.76,
+"end": 29.02
+},
+{
+"word": "of",
+"start": 29.02,
+"end": 29.3
+},
+{
+"word": "our",
+"start": 29.3,
+"end": 29.46
+},
+{
+"word": "investigation",
+"start": 29.46,
+"end": 30.04
+},
+{
+"word": "was",
+"start": 30.04,
+"end": 30.46
+},
+{
+"word": "never",
+"start": 30.46,
+"end": 30.82
+},
+{
+"word": "to",
+"start": 30.82,
+"end": 31.04
+},
+{
+"word": "replace",
+"start": 31.04,
+"end": 31.44
+},
+{
+"word": "Scripture",
+"start": 31.44,
+"end": 31.78
+},
+{
+"word": "with",
+"start": 31.78,
+"end": 32.18
+},
+{
+"word": "speculation.",
+"start": 32.18,
+"end": 32.78
+},
+{
+"word": "It",
+"start": 33.58,
+"end": 33.68
+},
+{
+"word": "was",
+"start": 33.68,
+"end": 33.84
+},
+{
+"word": "to",
+"start": 33.84,
+"end": 34.02
+},
+{
+"word": "encourage",
+"start": 34.02,
+"end": 34.48
+},
+{
+"word": "study,",
+"start": 34.48,
+"end": 34.96
+},
+{
+"word": "to",
+"start": 35.42,
+"end": 35.58
+},
+{
+"word": "ask",
+"start": 35.58,
+"end": 35.78
+},
+{
+"word": "questions,",
+"start": 35.78,
+"end": 36.3
+},
+{
+"word": "to",
+"start": 36.94,
+"end": 37.04
+},
+{
+"word": "examine",
+"start": 37.04,
+"end": 37.4
+},
+{
+"word": "the",
+"start": 37.4,
+"end": 37.62
+},
+{
+"word": "evidence",
+"start": 37.62,
+"end": 38.06
+},
+{
+"word": "available",
+"start": 38.06,
+"end": 38.38
+},
+{
+"word": "to",
+"start": 38.38,
+"end": 38.8
+},
+{
+"word": "us,",
+"start": 38.8,
+"end": 39.04
+},
+{
+"word": "and",
+"start": 39.42,
+"end": 39.54
+},
+{
+"word": "to",
+"start": 39.54,
+"end": 39.68
+},
+{
+"word": "recognize",
+"start": 39.68,
+"end": 40.18
+},
+{
+"word": "the",
+"start": 40.18,
+"end": 40.5
+},
+{
+"word": "difference",
+"start": 40.5,
+"end": 40.82
+},
+{
+"word": "between",
+"start": 40.82,
+"end": 41.2
+},
+{
+"word": "what",
+"start": 41.2,
+"end": 41.42
+},
+{
+"word": "we",
+"start": 41.42,
+"end": 41.62
+},
+{
+"word": "know,",
+"start": 41.62,
+"end": 41.9
+},
+{
+"word": "what",
+"start": 42.34,
+"end": 42.52
+},
+{
+"word": "we",
+"start": 42.52,
+"end": 42.68
+},
+{
+"word": "believe,",
+"start": 42.68,
+"end": 43.12
+},
+{
+"word": "and",
+"start": 43.58,
+"end": 43.78
+},
+{
+"word": "what",
+"start": 43.78,
+"end": 43.94
+},
+{
+"word": "we",
+"start": 43.94,
+"end": 44.12
+},
+{
+"word": "have",
+"start": 44.12,
+"end": 44.26
+},
+{
+"word": "yet",
+"start": 44.26,
+"end": 44.5
+},
+{
+"word": "to",
+"start": 44.5,
+"end": 44.74
+},
+{
+"word": "understand.",
+"start": 44.74,
+"end": 45.28
+},
+{
+"word": "I",
+"start": 46.18,
+"end": 46.44
+},
+{
+"word": "hope",
+"start": 46.44,
+"end": 46.6
+},
+{
+"word": "this",
+"start": 46.6,
+"end": 46.84
+},
+{
+"word": "series",
+"start": 46.84,
+"end": 47.14
+},
+{
+"word": "has",
+"start": 47.14,
+"end": 47.36
+},
+{
+"word": "encouraged",
+"start": 47.36,
+"end": 47.84
+},
+{
+"word": "you",
+"start": 47.84,
+"end": 48.16
+},
+{
+"word": "to",
+"start": 48.16,
+"end": 48.32
+},
+{
+"word": "open",
+"start": 48.32,
+"end": 48.56
+},
+{
+"word": "your",
+"start": 48.56,
+"end": 48.78
+},
+{
+"word": "Bible",
+"start": 48.78,
+"end": 48.98
+},
+{
+"word": "and",
+"start": 48.98,
+"end": 49.32
+},
+{
+"word": "examine",
+"start": 49.32,
+"end": 49.74
+},
+{
+"word": "these",
+"start": 49.74,
+"end": 50.06
+},
+{
+"word": "passages",
+"start": 50.06,
+"end": 50.48
+},
+{
+"word": "for",
+"start": 50.48,
+"end": 50.88
+},
+{
+"word": "yourself.",
+"start": 50.88,
+"end": 51.3
+},
+{
+"word": "And",
+"start": 52.1,
+"end": 52.22
+},
+{
+"word": "remember,",
+"start": 52.22,
+"end": 52.54
+},
+{
+"word": "never",
+"start": 53.24,
+"end": 53.44
+},
+{
+"word": "allow",
+"start": 53.44,
+"end": 53.86
+},
+{
+"word": "fear",
+"start": 53.86,
+"end": 54.2
+},
+{
+"word": "to",
+"start": 54.2,
+"end": 54.44
+},
+{
+"word": "become",
+"start": 54.44,
+"end": 54.72
+},
+{
+"word": "a",
+"start": 54.72,
+"end": 54.92
+},
+{
+"word": "substitute",
+"start": 54.92,
+"end": 55.3
+},
+{
+"word": "for",
+"start": 55.3,
+"end": 55.72
+},
+{
+"word": "understanding.",
+"start": 55.72,
+"end": 56.32
+},
+{
+"word": "I",
+"start": 57.02,
+"end": 57.58
+},
+{
+"word": "am",
+"start": 57.58,
+"end": 57.78
+},
+{
+"word": "Lady",
+"start": 57.78,
+"end": 58.06
+},
+{
+"word": "Zelda.",
+"start": 58.06,
+"end": 58.42
+},
+{
+"word": "Thank",
+"start": 59.26,
+"end": 59.42
+},
+{
+"word": "you",
+"start": 59.42,
+"end": 59.6
+},
+{
+"word": "for",
+"start": 59.6,
+"end": 59.78
+},
+{
+"word": "joining",
+"start": 59.78,
+"end": 60.04
+},
+{
+"word": "me",
+"start": 60.04,
+"end": 60.32
+},
+{
+"word": "throughout",
+"start": 60.32,
+"end": 60.58
+},
+{
+"word": "this",
+"start": 60.58,
+"end": 60.86
+},
+{
+"word": "investigation.",
+"start": 60.86,
+"end": 61.42
+},
+{
+"word": "Until",
+"start": 62.16,
+"end": 62.42
+},
+{
+"word": "our",
+"start": 62.42,
+"end": 62.58
+},
+{
+"word": "next",
+"start": 62.58,
+"end": 62.86
+},
+{
+"word": "journey,",
+"start": 62.86,
+"end": 63.22
+},
+{
+"word": "continue",
+"start": 63.8,
+"end": 63.94
+},
+{
+"word": "seeking",
+"start": 63.94,
+"end": 64.44
+},
+{
+"word": "wisdom,",
+"start": 64.44,
+"end": 64.9
+},
+{
+"word": "understanding,",
+"start": 65.36,
+"end": 65.82
+},
+{
+"word": "and",
+"start": 66.04,
+"end": 66.1
+},
+{
+"word": "truth.",
+"start": 66.1,
+"end": 66.4
+},
+{
+"word": "This",
+"start": 67.18,
+"end": 67.3
+},
+{
+"word": "is",
+"start": 67.3,
+"end": 67.46
+},
+{
+"word": "Bible,",
+"start": 67.46,
+"end": 67.84
+},
+{
+"word": "Sword",
+"start": 68.44,
+"end": 68.66
+},
+{
+"word": "and",
+"start": 68.66,
+"end": 68.86
+},
+{
+"word": "Truth.",
+"start": 68.86,
+"end": 69.14
+}
+]
+}

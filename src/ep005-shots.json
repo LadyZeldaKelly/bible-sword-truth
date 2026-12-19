@@ -1,0 +1,2079 @@
+{
+ "fps": 24,
+ "opening": 12.78,
+ "total": 869.251,
+ "voiceEnd": 849.751,
+ "shots": [
+  {
+   "i": 0,
+   "kind": "img",
+   "ch": 0,
+   "start": 12.78,
+   "src": "ep005/img/E01-mountain-storm-reveal",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 17.74
+  },
+  {
+   "i": 1,
+   "kind": "img",
+   "ch": 0,
+   "start": 17.74,
+   "src": "ep005/img/E02-descent-through-clouds",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 24.22
+  },
+  {
+   "i": 2,
+   "kind": "img",
+   "ch": 0,
+   "start": 24.22,
+   "src": "ep005/img/E03-confined-watchers",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 29.06
+  },
+  {
+   "i": 3,
+   "kind": "img",
+   "ch": 0,
+   "start": 29.06,
+   "src": "ep005/img/E05-far-shore-two-figures",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.42,
+    0.58
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Matthew 8 · the country of the Gergesenes",
+   "tagKind": "scripture",
+   "end": 42.24
+  },
+  {
+   "i": 4,
+   "kind": "kjv",
+   "ch": 0,
+   "start": 42.24,
+   "ref": "Matthew 8:29",
+   "verses": [
+    [
+     "29",
+     "And, behold, they cried out, saying, What have we to do with thee, Jesus, thou Son of God? art thou come hither to torment us before the time?"
+    ]
+   ],
+   "bg": "ep005/img/E05-far-shore-two-figures",
+   "highlight": "before the time",
+   "end": 48.94
+  },
+  {
+   "i": 5,
+   "kind": "words",
+   "ch": 0,
+   "start": 48.94,
+   "words": [
+    "Before the time"
+   ],
+   "bg": "ep005/img/E03-confined-watchers",
+   "end": 54.86
+  },
+  {
+   "i": 6,
+   "kind": "img",
+   "ch": 0,
+   "start": 54.86,
+   "src": "ep005/img/E04-manuscript-lectern",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 62.94
+  },
+  {
+   "i": 7,
+   "kind": "card",
+   "ch": 0,
+   "start": 62.94,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "What the Bible says",
+     "label": "SCRIPTURE · KJV",
+     "lines": [
+      "Holy Scripture"
+     ],
+     "at": 0.64,
+     "kind": "scripture"
+    },
+    {
+     "head": "What the tradition describes",
+     "label": "1 ENOCH",
+     "lines": [
+      "the ancient tradition"
+     ],
+     "at": 2.1,
+     "kind": "enoch"
+    }
+   ],
+   "foot": [
+    "Where the two meet — and where they part",
+    4.16
+   ],
+   "bg": "ep005/img/E04-manuscript-lectern",
+   "end": 70.12
+  },
+  {
+   "i": 8,
+   "kind": "title",
+   "ch": 0,
+   "start": 70.12,
+   "bg": "ep005/img/EP5-popup-landing",
+   "end": 77.657
+  },
+  {
+   "i": 9,
+   "kind": "img",
+   "ch": 1,
+   "start": 77.657,
+   "src": "ep005/img/E06-scribe-genesis",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter One",
+   "chapterTitle": "The Rebellion Remembered",
+   "end": 80.777
+  },
+  {
+   "i": 10,
+   "kind": "kjv",
+   "ch": 1,
+   "start": 80.777,
+   "ref": "Genesis 6:2",
+   "verses": [
+    [
+     "2",
+     "That the sons of God saw the daughters of men that they [were] fair; and they took them wives of all which they chose."
+    ]
+   ],
+   "bg": "ep005/img/E06-scribe-genesis",
+   "highlight": "took them wives of all which they chose",
+   "end": 90.157
+  },
+  {
+   "i": 11,
+   "kind": "kjv",
+   "ch": 1,
+   "start": 90.157,
+   "ref": "Genesis 6:4",
+   "verses": [
+    [
+     "4",
+     "There were giants in the earth in those days; and also after that, when the sons of God came in unto the daughters of men, and they bare [children] to them, the same [became] mighty men which [were] of old, men of renown."
+    ]
+   ],
+   "bg": "ep005/img/E06-scribe-genesis",
+   "highlight": "There were giants in the earth in those days; and also after that",
+   "end": 94.757
+  },
+  {
+   "i": 12,
+   "kind": "card",
+   "ch": 1,
+   "start": 94.757,
+   "look": "question",
+   "lines": [
+    "Scripture says no more."
+   ],
+   "foot": [
+    "Interpreters have debated these verses for centuries",
+    1.62
+   ],
+   "bg": "ep005/img/E06-scribe-genesis",
+   "end": 99.757
+  },
+  {
+   "i": 13,
+   "kind": "img",
+   "ch": 1,
+   "start": 99.757,
+   "src": "ep005/img/E07-watchers-hermon-dusk",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "1 Enoch 6–10 · the Watchers",
+   "tagKind": "enoch",
+   "end": 108.817
+  },
+  {
+   "i": 14,
+   "kind": "img",
+   "ch": 1,
+   "start": 108.817,
+   "src": "ep005/img/E08-the-oath-circle",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 114.557
+  },
+  {
+   "i": 15,
+   "kind": "img",
+   "ch": 1,
+   "start": 114.557,
+   "src": "ep005/img/E09-crafts-taught",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 117.977
+  },
+  {
+   "i": 16,
+   "kind": "img",
+   "ch": 1,
+   "start": 117.977,
+   "src": "ep005/img/E10-giants-over-fields",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "According to 1 Enoch",
+   "tagKind": "enoch",
+   "end": 124.377
+  },
+  {
+   "i": 17,
+   "kind": "card",
+   "ch": 1,
+   "start": 124.377,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Genesis",
+     "label": "SCRIPTURE",
+     "lines": [
+      "the event"
+     ],
+     "at": 2.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "1 Enoch",
+     "label": "ANCIENT TRADITION",
+     "lines": [
+      "an expanded narrative",
+      "names · oaths · consequences"
+     ],
+     "at": 4.3,
+     "kind": "enoch"
+    }
+   ],
+   "bg": "ep005/img/E10-giants-over-fields",
+   "end": 135.537
+  },
+  {
+   "i": 18,
+   "kind": "img",
+   "ch": 1,
+   "start": 135.537,
+   "src": "ep005/img/E11-landscape-darkening",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 147.857
+  },
+  {
+   "i": 19,
+   "kind": "img",
+   "ch": 1,
+   "start": 147.857,
+   "src": "ep005/img/E12-messengers-before-light",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "1 Enoch 9 · Artistic interpretation",
+   "tagKind": "interp",
+   "end": 155.725
+  },
+  {
+   "i": 20,
+   "kind": "img",
+   "ch": 2,
+   "start": 155.725,
+   "src": "ep005/img/E13-raphael-binds-azazel",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "1 Enoch 10 · Raphael and Azâzêl",
+   "tagKind": "enoch",
+   "chapter": "Chapter Two",
+   "chapterTitle": "The Prison of the Watchers",
+   "end": 160.445
+  },
+  {
+   "i": 21,
+   "kind": "card",
+   "ch": 2,
+   "start": 160.445,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 10:4 · excerpt",
+   "lines": [
+    "“Bind Azâzêl hand and foot, and cast him into the darkness …”"
+   ],
+   "bg": "ep005/img/E13-raphael-binds-azazel",
+   "end": 165.205
+  },
+  {
+   "i": 22,
+   "kind": "img",
+   "ch": 2,
+   "start": 165.205,
+   "src": "ep005/img/E15-bound-in-valleys",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 168.645
+  },
+  {
+   "i": 23,
+   "kind": "card",
+   "ch": 2,
+   "start": 168.645,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 10:12 · excerpt",
+   "lines": [
+    "“… fast for seventy generations in the valleys of the earth, till the day of their judgement …”"
+   ],
+   "bg": "ep005/img/E15-bound-in-valleys",
+   "end": 174.045
+  },
+  {
+   "i": 24,
+   "kind": "img",
+   "ch": 2,
+   "start": 174.045,
+   "src": "ep005/img/E14-dudael-opening",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "A confinement now · a judgment still to come",
+   "tagKind": "enoch",
+   "end": 179.905
+  },
+  {
+   "i": 25,
+   "kind": "img",
+   "ch": 2,
+   "start": 179.905,
+   "src": "ep005/img/E17-chains-in-shadow",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 182.945
+  },
+  {
+   "i": 26,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 182.945,
+   "ref": "Jude 1:6",
+   "verses": [
+    [
+     "6",
+     "And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day."
+    ]
+   ],
+   "bg": "ep005/img/E17-chains-in-shadow",
+   "highlight": "reserved in everlasting chains under darkness",
+   "end": 195.625
+  },
+  {
+   "i": 27,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 195.625,
+   "ref": "2 Peter 2:4",
+   "verses": [
+    [
+     "4",
+     "For if God spared not the angels that sinned, but cast [them] down to hell, and delivered [them] into chains of darkness, to be reserved unto judgment;"
+    ]
+   ],
+   "bg": "ep005/img/E17-chains-in-shadow",
+   "highlight": "cast [them] down to hell",
+   "end": 206.985
+  },
+  {
+   "i": 28,
+   "kind": "greek",
+   "ch": 2,
+   "start": 206.985,
+   "word": "ταρταρόω",
+   "translit": "tartaroō",
+   "num": "G5020",
+   "meaning": "to cast down to Tartarus",
+   "lines": [
+    "2 Peter 2:4 · KJV “cast them down to hell”",
+    "Its only occurrence in the New Testament"
+   ],
+   "bg": "ep005/img/E17-chains-in-shadow",
+   "end": 215.185
+  },
+  {
+   "i": 29,
+   "kind": "img",
+   "ch": 2,
+   "start": 215.185,
+   "src": "ep005/img/E16-vertical-chamber-light",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Jude 1:6 · 2 Peter 2:4",
+   "tagKind": "scripture",
+   "end": 220.405
+  },
+  {
+   "i": 30,
+   "kind": "img",
+   "ch": 2,
+   "start": 220.405,
+   "src": "ep005/img/E18-sealed-stone-door",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 223.585
+  },
+  {
+   "i": 31,
+   "kind": "card",
+   "ch": 2,
+   "start": 223.585,
+   "look": "list",
+   "label": "SCRIPTURE · JUDE 1:6 · 2 PETER 2:4",
+   "title": "Read carefully",
+   "items": [
+    [
+     "Particular angels — those who left their own habitation",
+     2.12
+    ],
+    [
+     "Not every rebellious spirit is presently in chains",
+     8.16
+    ],
+    [
+     "Evil spirits are still active in the world",
+     12.62
+    ]
+   ],
+   "bg": "ep005/img/E18-sealed-stone-door",
+   "end": 241.125
+  },
+  {
+   "i": 32,
+   "kind": "img",
+   "ch": 2,
+   "start": 241.125,
+   "src": "ep005/img/E19-spirits-on-road",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.38,
+    0.62
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 247.819
+  },
+  {
+   "i": 33,
+   "kind": "img",
+   "ch": 3,
+   "start": 247.819,
+   "src": "ep005/img/E20-abandoned-settlement",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Three",
+   "chapterTitle": "The Spirits That Remained",
+   "end": 253.979
+  },
+  {
+   "i": 34,
+   "kind": "card",
+   "ch": 3,
+   "start": 253.979,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 15:8 · excerpt",
+   "lines": [
+    "“… produced from the spirits and flesh, shall be called evil spirits upon the earth, and on the earth shall be their dwelling.”"
+   ],
+   "bg": "ep005/img/E20-abandoned-settlement",
+   "end": 266.519
+  },
+  {
+   "i": 35,
+   "kind": "img",
+   "ch": 3,
+   "start": 266.519,
+   "src": "ep005/img/E21-spirits-over-ruins",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "According to 1 Enoch · Artistic interpretation",
+   "tagKind": "enoch",
+   "end": 273.539
+  },
+  {
+   "i": 36,
+   "kind": "card",
+   "ch": 3,
+   "start": 273.539,
+   "look": "quote",
+   "label": "1 ENOCH · TR. R. H. CHARLES (1917)",
+   "title": "1 Enoch 16:1 · excerpt",
+   "lines": [
+    "“… until the day of the consummation, the great judgement in which the age shall be consummated.”"
+   ],
+   "bg": "ep005/img/E21-spirits-over-ruins",
+   "end": 283.719
+  },
+  {
+   "i": 37,
+   "kind": "img",
+   "ch": 3,
+   "start": 283.719,
+   "src": "ep005/img/E22-dry-places-wind",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 287.159
+  },
+  {
+   "i": 38,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 287.159,
+   "ref": "Matthew 12:43",
+   "verses": [
+    [
+     "43",
+     "When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none."
+    ]
+   ],
+   "bg": "ep005/img/E22-dry-places-wind",
+   "highlight": "seeking rest, and findeth none",
+   "end": 295.339
+  },
+  {
+   "i": 39,
+   "kind": "img",
+   "ch": 3,
+   "start": 295.339,
+   "src": "ep005/img/E23-swept-garnished-room",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Matthew 12:44 · “empty, swept, and garnished”",
+   "tagKind": "scripture",
+   "end": 305.959
+  },
+  {
+   "i": 40,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 305.959,
+   "ref": "Matthew 12:44–45",
+   "verses": [
+    [
+     "44",
+     "Then he saith, I will return into my house from whence I came out; and when he is come, he findeth [it] empty, swept, and garnished."
+    ],
+    [
+     "45",
+     "Then goeth he, and taketh with himself seven other spirits more wicked than himself, and they enter in and dwell there: and the last [state] of that man is worse than the first. Even so shall it be also unto this wicked generation."
+    ]
+   ],
+   "bg": "ep005/img/E23-swept-garnished-room",
+   "highlight": "seven other spirits more wicked than himself",
+   "end": 310.319
+  },
+  {
+   "i": 41,
+   "kind": "img",
+   "ch": 3,
+   "start": 310.319,
+   "src": "ep005/img/E24-seven-at-threshold",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 314.679
+  },
+  {
+   "i": 42,
+   "kind": "card",
+   "ch": 3,
+   "start": 314.679,
+   "look": "question",
+   "lines": [
+    "The New Testament never identifies demons as the disembodied spirits of the Nephilim."
+   ],
+   "foot": [
+    "That connection comes from the ancient tradition — not from the Gospels",
+    8.38
+   ],
+   "bg": "ep005/img/E24-seven-at-threshold",
+   "end": 326.919
+  },
+  {
+   "i": 43,
+   "kind": "card",
+   "ch": 3,
+   "start": 326.919,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "A theological interpretation",
+     "label": "INTERPRETATION",
+     "lines": [
+      "deserves to be examined"
+     ],
+     "at": 0.0,
+     "kind": "interp"
+    },
+    {
+     "head": "Not an established biblical fact",
+     "label": "SCRIPTURE",
+     "lines": [
+      "not stated in the New Testament"
+     ],
+     "at": 4.32,
+     "kind": "scripture"
+    }
+   ],
+   "bg": "ep005/img/E24-seven-at-threshold",
+   "end": 336.197
+  },
+  {
+   "i": 44,
+   "kind": "img",
+   "ch": 4,
+   "start": 336.197,
+   "src": "ep005/img/E25-gergesene-shore-tombs",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Four",
+   "chapterTitle": "Before the Appointed Time",
+   "end": 341.097
+  },
+  {
+   "i": 45,
+   "kind": "img",
+   "ch": 4,
+   "start": 341.097,
+   "src": "ep005/img/E26-two-men-at-tombs",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Matthew 8:28",
+   "tagKind": "scripture",
+   "end": 343.817
+  },
+  {
+   "i": 46,
+   "kind": "img",
+   "ch": 4,
+   "start": 343.817,
+   "src": "ep005/img/E27-light-on-shore-path",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Symbolic · light on the shore path",
+   "tagKind": "interp",
+   "end": 348.077
+  },
+  {
+   "i": 47,
+   "kind": "img",
+   "ch": 4,
+   "start": 348.077,
+   "src": "ep005/img/E28-figures-turn-to-light",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 353.417
+  },
+  {
+   "i": 48,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 353.417,
+   "ref": "Matthew 8:28–29",
+   "verses": [
+    [
+     "28",
+     "And when he was come to the other side into the country of the Gergesenes, there met him two possessed with devils, coming out of the tombs, exceeding fierce, so that no man might pass by that way."
+    ],
+    [
+     "29",
+     "And, behold, they cried out, saying, What have we to do with thee, Jesus, thou Son of God? art thou come hither to torment us before the time?"
+    ]
+   ],
+   "bg": "ep005/img/E28-figures-turn-to-light",
+   "highlight": "before the time",
+   "end": 359.197
+  },
+  {
+   "i": 49,
+   "kind": "card",
+   "ch": 4,
+   "start": 359.197,
+   "look": "list",
+   "label": "SCRIPTURE · MATTHEW 8:29",
+   "title": "What the spirits seem to know",
+   "items": [
+    [
+     "A time of judgment exists",
+     0.0
+    ],
+    [
+     "It is appointed",
+     3.2
+    ],
+    [
+     "It has not yet arrived",
+     5.42
+    ]
+   ],
+   "bg": "ep005/img/E28-figures-turn-to-light",
+   "end": 368.397
+  },
+  {
+   "i": 50,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 368.397,
+   "ref": "Luke 8:31",
+   "verses": [
+    [
+     "31",
+     "And they besought him that he would not command them to go out into the deep."
+    ]
+   ],
+   "bg": "ep005/img/E26-two-men-at-tombs",
+   "highlight": "into the deep",
+   "end": 377.757
+  },
+  {
+   "i": 51,
+   "kind": "greek",
+   "ch": 4,
+   "start": 377.757,
+   "word": "ἄβυσσος",
+   "translit": "abyssos",
+   "num": "G12",
+   "meaning": "bottomless; the abyss",
+   "lines": [
+    "Luke 8:31 · KJV “the deep”",
+    "Revelation 9:1 · KJV “the bottomless pit”"
+   ],
+   "bg": "ep005/img/E29-abyss-depths",
+   "end": 384.837
+  },
+  {
+   "i": 52,
+   "kind": "img",
+   "ch": 4,
+   "start": 384.837,
+   "src": "ep005/img/E29-abyss-depths",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "end": 395.517
+  },
+  {
+   "i": 53,
+   "kind": "card",
+   "ch": 4,
+   "start": 395.517,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "1 Enoch 16:1",
+     "label": "1 ENOCH · CHARLES (1917)",
+     "lines": [
+      "“until the day of the",
+      "consummation, the great",
+      "judgement”"
+     ],
+     "at": 0.0,
+     "kind": "enoch"
+    },
+    {
+     "head": "Matthew 8:29",
+     "label": "SCRIPTURE · KJV",
+     "lines": [
+      "“art thou come hither to",
+      "torment us before the time?”"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    }
+   ],
+   "bg": "ep005/img/E29-abyss-depths",
+   "end": 405.117
+  },
+  {
+   "i": 54,
+   "kind": "img",
+   "ch": 4,
+   "start": 405.117,
+   "src": "ep005/img/E30-tomb-hillside-dawn",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 419.838
+  },
+  {
+   "i": 55,
+   "kind": "presenter",
+   "ch": 5,
+   "start": 419.838,
+   "side": "left",
+   "promo": "thoughts",
+   "warm": true,
+   "end": 430.258
+  },
+  {
+   "i": 56,
+   "kind": "presenter",
+   "ch": 5,
+   "start": 430.258,
+   "side": "left",
+   "promo": "like",
+   "warm": true,
+   "stay": true,
+   "end": 435.058
+  },
+  {
+   "i": 57,
+   "kind": "presenter",
+   "ch": 5,
+   "start": 435.058,
+   "side": "left",
+   "promo": "subscribe",
+   "warm": true,
+   "stay": true,
+   "end": 440.058
+  },
+  {
+   "i": 58,
+   "kind": "library",
+   "ch": 5,
+   "start": 440.058,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "warm": true,
+   "end": 444.408
+  },
+  {
+   "i": 59,
+   "kind": "img",
+   "ch": 6,
+   "start": 444.408,
+   "src": "ep005/img/E31-clouds-golden-band",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Five",
+   "chapterTitle": "The Great Judgment",
+   "end": 453.228
+  },
+  {
+   "i": 60,
+   "kind": "kjv",
+   "ch": 6,
+   "start": 453.228,
+   "ref": "Matthew 25:41",
+   "verses": [
+    [
+     "41",
+     "Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels:"
+    ]
+   ],
+   "bg": "ep005/img/E31-clouds-golden-band",
+   "highlight": "prepared for the devil and his angels",
+   "end": 466.348
+  },
+  {
+   "i": 61,
+   "kind": "card",
+   "ch": 6,
+   "start": 466.348,
+   "look": "list",
+   "label": "SCRIPTURE · MATTHEW 25:41",
+   "title": "Notice the order",
+   "items": [
+    [
+     "Prepared first for the devil and his angels",
+     1.4
+    ],
+    [
+     "Not prepared for mankind",
+     4.18
+    ]
+   ],
+   "bg": "ep005/img/E31-clouds-golden-band",
+   "end": 473.968
+  },
+  {
+   "i": 62,
+   "kind": "img",
+   "ch": 6,
+   "start": 473.968,
+   "src": "ep005/img/E32-scroll-in-light",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 478.628
+  },
+  {
+   "i": 63,
+   "kind": "kjv",
+   "ch": 6,
+   "start": 478.628,
+   "ref": "Revelation 20:10",
+   "verses": [
+    [
+     "10",
+     "And the devil that deceived them was cast into the lake of fire and brimstone, where the beast and the false prophet [are], and shall be tormented day and night for ever and ever."
+    ]
+   ],
+   "bg": "ep005/img/E32-scroll-in-light",
+   "highlight": "cast into the lake of fire and brimstone",
+   "end": 485.408
+  },
+  {
+   "i": 64,
+   "kind": "img",
+   "ch": 6,
+   "start": 485.408,
+   "src": "ep005/img/E33-judgment-light",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Symbolic · no figure is depicted",
+   "tagKind": "interp",
+   "end": 489.868
+  },
+  {
+   "i": 65,
+   "kind": "kjv",
+   "ch": 6,
+   "start": 489.868,
+   "ref": "Revelation 20:11–12",
+   "verses": [
+    [
+     "11",
+     "And I saw a great white throne, and him that sat on it, from whose face the earth and the heaven fled away; and there was found no place for them."
+    ],
+    [
+     "12",
+     "And I saw the dead, small and great, stand before God; and the books were opened: and another book was opened, which is [the book] of life: and the dead were judged out of those things which were written in the books, according to their works."
+    ]
+   ],
+   "bg": "ep005/img/E33-judgment-light",
+   "highlight": "small and great",
+   "end": 495.208
+  },
+  {
+   "i": 66,
+   "kind": "img",
+   "ch": 6,
+   "start": 495.208,
+   "src": "ep005/img/E34-books-opened",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "end": 500.148
+  },
+  {
+   "i": 67,
+   "kind": "img",
+   "ch": 6,
+   "start": 500.148,
+   "src": "ep005/img/E35-multitude-facing-light",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 504.308
+  },
+  {
+   "i": 68,
+   "kind": "card",
+   "ch": 6,
+   "start": 504.308,
+   "look": "list",
+   "label": "SCRIPTURE",
+   "title": "Each addressed in its own place",
+   "items": [
+    [
+     "The devil — Revelation 20:10",
+     0.3
+    ],
+    [
+     "The angels who sinned — Jude 1:6 · 2 Peter 2:4",
+     1.0
+    ],
+    [
+     "The unclean spirits — Matthew 8:29",
+     1.7
+    ],
+    [
+     "Humanity — Revelation 20:12",
+     2.4
+    ]
+   ],
+   "bg": "ep005/img/E35-multitude-facing-light",
+   "end": 509.608
+  },
+  {
+   "i": 69,
+   "kind": "img",
+   "ch": 6,
+   "start": 509.608,
+   "src": "ep005/img/E36-enoch-ten-thousands",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "tag": "Enoch, “the seventh from Adam” · Artistic interpretation",
+   "tagKind": "interp",
+   "end": 513.688
+  },
+  {
+   "i": 70,
+   "kind": "kjv",
+   "ch": 6,
+   "start": 513.688,
+   "ref": "Jude 1:14–15",
+   "verses": [
+    [
+     "14",
+     "And Enoch also, the seventh from Adam, prophesied of these, saying, Behold, the Lord cometh with ten thousands of his saints,"
+    ],
+    [
+     "15",
+     "To execute judgment upon all, and to convince all that are ungodly among them of all their ungodly deeds which they have ungodly committed, and of all their hard [speeches] which ungodly sinners have spoken against him."
+    ]
+   ],
+   "bg": "ep005/img/E36-enoch-ten-thousands",
+   "highlight": "with ten thousands of his saints",
+   "end": 524.328
+  },
+  {
+   "i": 71,
+   "kind": "card",
+   "ch": 6,
+   "start": 524.328,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Jude 1:14–15",
+     "label": "SCRIPTURE · KJV",
+     "lines": [
+      "“Behold, the Lord cometh",
+      "with ten thousands of his saints,",
+      "To execute judgment upon all”"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "1 Enoch 1:9",
+     "label": "1 ENOCH · CHARLES (1917)",
+     "lines": [
+      "“And behold! He cometh",
+      "with ten thousands of His holy ones",
+      "To execute judgement upon all”"
+     ],
+     "at": 2.84,
+     "kind": "enoch"
+    }
+   ],
+   "bg": "ep005/img/E36-enoch-ten-thousands",
+   "end": 533.748
+  },
+  {
+   "i": 72,
+   "kind": "card",
+   "ch": 6,
+   "start": 533.748,
+   "look": "question",
+   "lines": [
+    "A book of the New Testament quotes a prophecy found in the Book of Enoch."
+   ],
+   "foot": [
+    "And the prophecy it chose is a prophecy of judgment",
+    5.7
+   ],
+   "bg": "ep005/img/E36-enoch-ten-thousands",
+   "end": 544.675
+  },
+  {
+   "i": 73,
+   "kind": "img",
+   "ch": 7,
+   "start": 544.675,
+   "src": "ep005/img/E37-qumran-scribes",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Artistic interpretation",
+   "tagKind": "interp",
+   "chapter": "Chapter Six",
+   "chapterTitle": "Why Was Enoch Preserved?",
+   "end": 551.375
+  },
+  {
+   "i": 74,
+   "kind": "img",
+   "ch": 7,
+   "start": 551.375,
+   "src": "ep005/img/E42-library-through-centuries",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 555.855
+  },
+  {
+   "i": 75,
+   "kind": "img",
+   "ch": 7,
+   "start": 555.855,
+   "src": "ep005/img/E39-qumran-cliffs-dawn",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Qumran · the Dead Sea Scrolls",
+   "tagKind": "enoch",
+   "end": 564.675
+  },
+  {
+   "i": 76,
+   "kind": "img",
+   "ch": 7,
+   "start": 564.675,
+   "src": "ep005/img/E38-jars-in-cave",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Aramaic fragments of the Enochic books · Qumran",
+   "tagKind": "enoch",
+   "end": 569.975
+  },
+  {
+   "i": 77,
+   "kind": "img",
+   "ch": 7,
+   "start": 569.975,
+   "src": "ep005/img/E40-papyrus-fragments",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Illustration · Greek fragments",
+   "tagKind": "interp",
+   "end": 573.495
+  },
+  {
+   "i": 78,
+   "kind": "img",
+   "ch": 7,
+   "start": 573.495,
+   "src": "ep005/img/E41-ethiopian-scriptorium",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Illustration · a Ge'ez manuscript, Ethiopia",
+   "tagKind": "interp",
+   "end": 580.915
+  },
+  {
+   "i": 79,
+   "kind": "card",
+   "ch": 7,
+   "start": 580.915,
+   "look": "section",
+   "label": "1 ENOCH · CANON",
+   "title": "1 Enoch",
+   "lines": [
+    "Part of the biblical canon of the Ethiopian Orthodox Tewahedo Church",
+    "Not in the canon of most other Christian traditions"
+   ],
+   "bg": "ep005/img/E41-ethiopian-scriptorium",
+   "end": 590.615
+  },
+  {
+   "i": 80,
+   "kind": "img",
+   "ch": 7,
+   "start": 590.615,
+   "src": "ep005/img/E43-bible-beside-enoch",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 593.175
+  },
+  {
+   "i": 81,
+   "kind": "card",
+   "ch": 7,
+   "start": 593.175,
+   "look": "question",
+   "lines": [
+    "Historical importance is not the same as scriptural authority."
+   ],
+   "bg": "ep005/img/E43-bible-beside-enoch",
+   "end": 604.595
+  },
+  {
+   "i": 82,
+   "kind": "card",
+   "ch": 7,
+   "start": 604.595,
+   "look": "interp",
+   "label": "A COMMON CLAIM",
+   "title": "“Deliberately suppressed”?",
+   "items": [
+    [
+     "The evidence does not support that claim",
+     5.14
+    ],
+    [
+     "It fell out of use in some regions",
+     9.6
+    ],
+    [
+     "It was faithfully preserved in others",
+     11.36
+    ]
+   ],
+   "bg": "ep005/img/E40-papyrus-fragments",
+   "end": 619.135
+  },
+  {
+   "i": 83,
+   "kind": "card",
+   "ch": 7,
+   "start": 619.135,
+   "look": "question",
+   "lines": [
+    "Not that it disappeared, but that it endured."
+   ],
+   "bg": "ep005/img/E39-qumran-cliffs-dawn",
+   "end": 626.459
+  },
+  {
+   "i": 84,
+   "kind": "img",
+   "ch": 8,
+   "start": 626.459,
+   "src": "ep005/img/E44-solitary-study-candle",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Seven",
+   "chapterTitle": "Knowledge, Fear and Discernment",
+   "end": 635.959
+  },
+  {
+   "i": 85,
+   "kind": "img",
+   "ch": 8,
+   "start": 635.959,
+   "src": "ep005/img/E45-house-at-night",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 640.239
+  },
+  {
+   "i": 86,
+   "kind": "card",
+   "ch": 8,
+   "start": 640.239,
+   "look": "interp",
+   "label": "DISCERNMENT",
+   "title": "Knowledge should lead to discernment",
+   "items": [
+    [
+     "Not every unusual experience is supernatural",
+     0.0
+    ],
+    [
+     "Not every unexplained event is evidence of an evil presence",
+     3.96
+    ],
+    [
+     "Discernment, not obsession",
+     7.76
+    ]
+   ],
+   "bg": "ep005/img/E45-house-at-night",
+   "end": 652.219
+  },
+  {
+   "i": 87,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 652.219,
+   "ref": "1 John 4:1",
+   "verses": [
+    [
+     "1",
+     "Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world."
+    ]
+   ],
+   "bg": "ep005/img/E44-solitary-study-candle",
+   "highlight": "try the spirits whether they are of God",
+   "end": 663.299
+  },
+  {
+   "i": 88,
+   "kind": "card",
+   "ch": 8,
+   "start": 663.299,
+   "look": "list",
+   "label": "SCRIPTURE · 1 JOHN 4:1 · IN CONTEXT",
+   "title": "Test what we hear",
+   "items": [
+    [
+     "A warning about false teaching",
+     0.0
+    ],
+    [
+     "Carefully and calmly",
+     3.76
+    ]
+   ],
+   "bg": "ep005/img/E44-solitary-study-candle",
+   "end": 671.479
+  },
+  {
+   "i": 89,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 671.479,
+   "ref": "2 Timothy 1:7",
+   "verses": [
+    [
+     "7",
+     "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind."
+    ]
+   ],
+   "bg": "ep005/img/E46-parchment-to-landscape",
+   "highlight": "of power, and of love, and of a sound mind",
+   "end": 679.539
+  },
+  {
+   "i": 90,
+   "kind": "img",
+   "ch": 8,
+   "start": 679.539,
+   "src": "ep005/img/E46-parchment-to-landscape",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "end": 683.399
+  },
+  {
+   "i": 91,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 683.399,
+   "ref": "Ephesians 6:12",
+   "verses": [
+    [
+     "12",
+     "For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high [places]."
+    ]
+   ],
+   "bg": "ep005/img/E47-sword-and-bible-dawn",
+   "highlight": "we wrestle not against flesh and blood",
+   "end": 696.739
+  },
+  {
+   "i": 92,
+   "kind": "img",
+   "ch": 8,
+   "start": 696.739,
+   "src": "ep005/img/E47-sword-and-bible-dawn",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Ephesians 6 · the armour of God",
+   "tagKind": "scripture",
+   "end": 704.839
+  },
+  {
+   "i": 93,
+   "kind": "img",
+   "ch": 8,
+   "start": 704.839,
+   "src": "ep005/img/E48-darkness-to-dawn-hills",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.35,
+    0.65
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 714.45
+  },
+  {
+   "i": 94,
+   "kind": "img",
+   "ch": 9,
+   "start": 714.45,
+   "src": "ep005/img/E49-hermon-first-light-watchers",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "tag": "1 · The rebellion of the Watchers",
+   "tagKind": "interp",
+   "chapter": "Chapter Eight",
+   "chapterTitle": "What Have We Learned?",
+   "end": 717.37
+  },
+  {
+   "i": 95,
+   "kind": "card",
+   "ch": 9,
+   "start": 717.37,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Scripture states",
+     "label": "GENESIS 6",
+     "lines": [
+      "the sons of God took wives",
+      "of the daughters of men"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "1 Enoch describes",
+     "label": "1 ENOCH",
+     "lines": [
+      "angels who descended",
+      "on Mount Hermon"
+     ],
+     "at": 4.64,
+     "kind": "enoch"
+    }
+   ],
+   "foot": [
+    "Interpretation: the identity of the sons of God remains debated",
+    8.26
+   ],
+   "bg": "ep005/img/E49-hermon-first-light-watchers",
+   "end": 729.77
+  },
+  {
+   "i": 96,
+   "kind": "img",
+   "ch": 9,
+   "start": 729.77,
+   "src": "ep005/img/E50-ark-at-rest",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "2 · The Nephilim — Genesis 6:4",
+   "tagKind": "scripture",
+   "end": 742.49
+  },
+  {
+   "i": 97,
+   "kind": "img",
+   "ch": 9,
+   "start": 742.49,
+   "src": "ep005/img/E51-spirits-over-dunes",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "3 · The origin of demons",
+   "tagKind": "interp",
+   "end": 748.71
+  },
+  {
+   "i": 98,
+   "kind": "card",
+   "ch": 9,
+   "start": 748.71,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "1 Enoch describes",
+     "label": "1 ENOCH 15",
+     "lines": [
+      "evil spirits came",
+      "from the giants"
+     ],
+     "at": 0.0,
+     "kind": "enoch"
+    },
+    {
+     "head": "Scripture states",
+     "label": "THE NEW TESTAMENT",
+     "lines": [
+      "unclean spirits —",
+      "origin never stated"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    }
+   ],
+   "foot": [
+    "That connection belongs to tradition",
+    4.64
+   ],
+   "bg": "ep005/img/E51-spirits-over-dunes",
+   "end": 756.37
+  },
+  {
+   "i": 99,
+   "kind": "img",
+   "ch": 9,
+   "start": 756.37,
+   "src": "ep005/img/E52-sealed-gate-in-earth",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "4 · Judgment",
+   "tagKind": "scripture",
+   "end": 760.41
+  },
+  {
+   "i": 100,
+   "kind": "card",
+   "ch": 9,
+   "start": 760.41,
+   "look": "list",
+   "label": "SCRIPTURE",
+   "title": "Where they speak most closely",
+   "items": [
+    [
+     "Jude 1:6 · 2 Peter 2:4 — angels reserved for judgment",
+     0.0
+    ],
+    [
+     "Matthew 8:29 — spirits who knew their time was appointed",
+     3.22
+    ],
+    [
+     "Jude 1:14–15 — Enoch's prophecy of the Lord coming to judge",
+     6.66
+    ]
+   ],
+   "bg": "ep005/img/E52-sealed-gate-in-earth",
+   "end": 771.75
+  },
+  {
+   "i": 101,
+   "kind": "img",
+   "ch": 9,
+   "start": 771.75,
+   "src": "ep005/img/E53-galilee-nets-morning",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 778.138
+  },
+  {
+   "i": 102,
+   "kind": "img",
+   "ch": 10,
+   "start": 778.138,
+   "src": "ep005/img/E54-codex-closing",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Closing",
+   "chapterTitle": "The Search for Truth",
+   "end": 782.218
+  },
+  {
+   "i": 103,
+   "kind": "img",
+   "ch": 10,
+   "start": 782.218,
+   "src": "ep005/img/E55-road-to-sunrise",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "end": 792.798
+  },
+  {
+   "i": 104,
+   "kind": "card",
+   "ch": 10,
+   "start": 792.798,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Holy Scripture",
+     "label": "SCRIPTURE",
+     "lines": [
+      "appear directly within it"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "Ancient tradition",
+     "label": "1 ENOCH",
+     "lines": [
+      "survived for centuries"
+     ],
+     "at": 3.92,
+     "kind": "enoch"
+    }
+   ],
+   "bg": "ep005/img/E55-road-to-sunrise",
+   "end": 800.798
+  },
+  {
+   "i": 105,
+   "kind": "library",
+   "ch": 10,
+   "start": 800.798,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.68
+   ],
+   "end": 805.818
+  },
+  {
+   "i": 106,
+   "kind": "presenter",
+   "ch": 10,
+   "start": 805.818,
+   "side": "right",
+   "warm": true,
+   "end": 815.078
+  },
+  {
+   "i": 107,
+   "kind": "card",
+   "ch": 10,
+   "start": 815.078,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "What we know",
+     "label": "THE DIFFERENCE BETWEEN",
+     "lines": [
+      "the evidence"
+     ],
+     "at": 4.26,
+     "kind": "scripture"
+    },
+    {
+     "head": "What we believe",
+     "label": "THE DIFFERENCE BETWEEN",
+     "lines": [
+      "faith and conviction"
+     ],
+     "at": 5.4,
+     "kind": "interp"
+    },
+    {
+     "head": "Yet to understand",
+     "label": "THE DIFFERENCE BETWEEN",
+     "lines": [
+      "the questions that remain"
+     ],
+     "at": 6.84,
+     "kind": "enoch"
+    }
+   ],
+   "bg": "ep005/img/E56-bible-by-candlelight",
+   "end": 824.318
+  },
+  {
+   "i": 108,
+   "kind": "img",
+   "ch": 10,
+   "start": 824.318,
+   "src": "ep005/img/E56-bible-by-candlelight",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 830.238
+  },
+  {
+   "i": 109,
+   "kind": "card",
+   "ch": 10,
+   "start": 830.238,
+   "look": "question",
+   "lines": [
+    "Never allow fear to become a substitute for understanding."
+   ],
+   "bg": "ep005/img/E56-bible-by-candlelight",
+   "end": 835.158
+  },
+  {
+   "i": 110,
+   "kind": "closing",
+   "ch": 10,
+   "start": 835.158,
+   "thanksAt": 5.14,
+   "end": 851.251
+  },
+  {
+   "i": 111,
+   "kind": "endcards",
+   "ch": 10,
+   "start": 851.251,
+   "end": 869.251
+  }
+ ]
+}

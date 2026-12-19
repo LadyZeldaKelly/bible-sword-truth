@@ -1,0 +1,83 @@
+{
+ "lead": 4.0,
+ "sections": [
+  {
+   "n": 0,
+   "key": "00_opening",
+   "file": "P4_00_opening.mp3",
+   "start": 4.0,
+   "dur": 71.657
+  },
+  {
+   "n": 1,
+   "key": "01_rebellion",
+   "file": "P4_01_rebellion.mp3",
+   "start": 77.657,
+   "dur": 76.069
+  },
+  {
+   "n": 2,
+   "key": "02_prison",
+   "file": "P4_02_prison.mp3",
+   "start": 155.725,
+   "dur": 90.093
+  },
+  {
+   "n": 3,
+   "key": "03_spirits",
+   "file": "P4_03_spirits.mp3",
+   "start": 247.819,
+   "dur": 86.378
+  },
+  {
+   "n": 4,
+   "key": "04_appointed",
+   "file": "P4_04_appointed.mp3",
+   "start": 336.197,
+   "dur": 81.641
+  },
+  {
+   "n": 5,
+   "key": "05_midpoint",
+   "file": "P4_05_midpoint.mp3",
+   "start": 419.838,
+   "dur": 22.57
+  },
+  {
+   "n": 6,
+   "key": "06_judgment",
+   "file": "P4_06_judgment.mp3",
+   "start": 444.408,
+   "dur": 98.267
+  },
+  {
+   "n": 7,
+   "key": "07_preserved",
+   "file": "P4_07_preserved.mp3",
+   "start": 544.675,
+   "dur": 79.784
+  },
+  {
+   "n": 8,
+   "key": "08_discernment",
+   "file": "P4_08_discernment.mp3",
+   "start": 626.459,
+   "dur": 83.731
+  },
+  {
+   "n": 9,
+   "key": "09_learned",
+   "file": "P4_09_learned.mp3",
+   "start": 712.19,
+   "dur": 63.948
+  },
+  {
+   "n": 10,
+   "key": "10_closing",
+   "file": "P4_10_closing.mp3",
+   "start": 778.138,
+   "dur": 69.613
+  }
+ ],
+ "total": 849.751
+}
