@@ -1,0 +1,10 @@
+# Part Four ElevenLabs jobs (account in workspace 5912974084434d93a191a526ca3755d1)
+# 18 Dec 2026 narration: flow 1zEA6ukoEYeZHuCaRfgF, eleven_multilingual_v2, Best Lady Zelda Voice rgKV3eVRorUoocUYMdpB, 1 take each
+pronunciation-test 144
+P4_00..P4_10 (11 files) 6255
+# 19 Dec 2026 test round (approved): flow CX8GAGxVxilQJIYtFdSP, gpt-image-2.5-sunburst 16:9 1K high
+# reference node U2ryIAwqB3DeZWlpAhXq = public/ep002/sheets/CS3-watchers.png (style reference only)
+E03 confined-watchers  HFgr55ekgXS8MxdWP9Jn 216 (with CS3 reference)
+E25 gergesene-shore-tombs GPZNv2WWm0hu6kPGkTLp 95
+E33 judgment-light      ArcNDitVf5GvkcKarbJx 95
+# test round total 406 (estimate was ≈1,050) → episode running total 6,805
