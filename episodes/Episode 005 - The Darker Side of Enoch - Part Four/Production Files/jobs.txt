@@ -40,3 +40,34 @@ E24-seven-at-threshold	gjFeSJzdVZKM37rVAaOL	0XUX8qv54E8d9Jo0SVRI	433
 E26-two-men-at-tombs	nq6Qh7EHlbmDxW4UZnDY	3jHU2KwJcHu1UqZaMHbA	190
 E27-light-on-shore-path	UWtEb27N3swf1q5ivkhV	DyJqZvQQMtGaUn4HOD9j	190
 # batches 1–3 total 4,537 (95/216 per image until mid-batch 3, then 190/433). Paused: remaining 28 images at 190/433 ≈6,050 would exceed the approved ≈7,800 → asked Lady Zelda.
+# batch 4 (approved higher cost, 'Approve Higher Cost'): name, session, model, credits
+E28-figures-turn-to-light	KyUdl0aqaqr29HwzoqB1	-	190
+E29-abyss-depths	BvL89Erp68ZLbPcGd2LN	-	190
+E30-tomb-hillside-dawn	yhsSs1OQJ1ibytcDXPvw	-	190
+E31-clouds-golden-band	IyP3sGMDQGj3ici6Uhyr	-	190
+E32-scroll-in-light	nuy7rRY3klutVXocIArj	-	190
+E34-books-opened	tN6s5eSYIgeTAEfrWQoC	-	190
+E35-multitude-facing-light	J41lbaj6QtLGQhmmFsSm	-	190
+E36-enoch-ten-thousands	jADpDcbSTTjEKWkyofnl	-	433
+E37-qumran-scribes	WIZPghJ9Jf3Ba3BMW5HI	-	190
+E38-jars-in-cave	lGByi6jfgoFx7KxuPHOo	-	190
+E39-qumran-cliffs-dawn	mcD2gCEY5gafGSeDPjmj	-	190
+E40-papyrus-fragments	Dl4r5s5C5bywLUmFvzbA	-	190
+E41-ethiopian-scriptorium	UU7ACAebcHeYVBuO9T9p	-	190
+E42-library-through-centuries	Mf5vdecxk8JdTTV1c0mM	-	190
+E43-bible-beside-enoch	QbR383lW7kFFFaJWeLO8	-	190
+E44-solitary-study-candle	7TtDY546TLVZUJGVV6fY	-	190
+E45-house-at-night	J9XC38GKj5JkNedYMHru	-	190
+E46-parchment-to-landscape	OOB02756czBY4ulT8pTY	-	190
+E47-sword-and-bible-dawn	dWr34jUMT3qEulhlR0hH	-	190
+E48-darkness-to-dawn-hills	iE5IKMXiMmXBf1xmLTi1	-	190
+E49-hermon-first-light-watchers	9sXBQzrT1dKQHYBqRVMd	-	433
+E50-ark-at-rest	f5VlyWxiRKdJ8a2DzpFl	-	190
+E51-spirits-over-dunes	oJ5EUJjHMHwWD4kWzhsf	-	433
+E52-sealed-gate-in-earth	p50HwNOEXkbEknfc3eAi	-	190
+E53-galilee-nets-morning	YPSWv6ydy8TCyCcRWctC	-	190
+E54-codex-closing	f3jx92SHyRGD9rbREH07	-	190
+E55-road-to-sunrise	ojHxya7F2OeKji73v5Vc	-	190
+E56-bible-by-candlelight	5mSGgSMPbCScw5A1Wb6z	-	190
+# batch 4 total 6,049. All 56 scene images + 5 pop-up layers done. Image total: test 406 + 4,537 + 6,049 = 10,992.
+# QA flags: E36 Enoch face visible in profile; E44 fleur-de-lis banner (emblem); E32 a few cypress; earlier: E12 messenger faces, EP2 Petra-like facades.
