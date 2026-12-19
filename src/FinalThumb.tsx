@@ -68,3 +68,34 @@ export const FinalThumbC: React.FC = () => (
     <Series style={{ position: "absolute", left: 56, bottom: 40 }} />
   </AbsoluteFill>
 );
+
+// FINAL (Lady Zelda, 19 Dec): mock-up B revised — typography and composition only, same two Part Four images.
+// "THE FINAL JUDGMENT?" dominant (white + red), "PART FOUR" large in bright gold, no secondary labels; sized for phones.
+const GOLD = "#FFC83D";
+const ink = "0 3px 0 rgba(0,0,0,0.6), 0 0 2px rgba(0,0,0,0.9), 0 10px 30px rgba(0,0,0,0.85)";
+const Panel: React.FC<{ src: string; x: number; y: number; scale: number; side: "left" | "right" }> = ({ src, x, y, scale, side }) => {
+  const W = 1280 * scale, H = 720 * scale;
+  return (
+    <div style={{ position: "absolute", top: 0, bottom: 0, width: 640, [side]: 0, overflow: "hidden" }}>
+      <Img src={staticFile(src)} style={{ position: "absolute", width: W, height: H, left: 320 - x * W, top: 380 - y * H }} />
+    </div>
+  );
+};
+export const FinalThumb: React.FC = () => (
+  <AbsoluteFill style={{ backgroundColor: "#0B0F18", overflow: "hidden" }}>
+    <Panel side="left" src="ep005/img/E17-chains-in-shadow.png" x={0.5} y={0.5} scale={1.2} />
+    <Panel side="right" src="ep005/img/E33-judgment-light.png" x={0.5} y={0.45} scale={1.15} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(8,10,16,0.94) 0%, rgba(8,10,16,0.7) 24%, rgba(8,10,16,0) 42%, rgba(8,10,16,0) 62%, rgba(8,10,16,0.82) 82%, rgba(8,10,16,0.95) 100%)" }} />
+    <div style={{ position: "absolute", left: 636, top: 200, bottom: 150, width: 8, background: C.gold, boxShadow: "0 0 18px rgba(0,0,0,0.8)" }} />
+    <div style={{ position: "absolute", left: 640 - 78, top: 372 - 78, width: 156, height: 156, borderRadius: 78, background: RED, border: `6px solid ${GOLD}`,
+      display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 10px 26px rgba(0,0,0,0.7)" }}>
+      <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 128, lineHeight: 1, color: "#FFFFFF", marginTop: -6 }}>?</div>
+    </div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 22, textAlign: "center", lineHeight: 0.98, textShadow: ink }}>
+      <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 96, letterSpacing: -1, color: "#FFFFFF" }}>THE FINAL</div>
+      <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 118, letterSpacing: -2, color: RED }}>JUDGMENT?</div>
+    </div>
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: 26, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 104, letterSpacing: 10, color: GOLD,
+      textShadow: "0 3px 0 rgba(60,35,0,0.9), 0 0 2px rgba(0,0,0,0.9), 0 10px 30px rgba(0,0,0,0.85)" }}>PART FOUR</div>
+  </AbsoluteFill>
+);
