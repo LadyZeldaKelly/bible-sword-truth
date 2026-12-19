@@ -71,3 +71,8 @@ E55-road-to-sunrise	ojHxya7F2OeKji73v5Vc	-	190
 E56-bible-by-candlelight	5mSGgSMPbCScw5A1Wb6z	-	190
 # batch 4 total 6,049. All 56 scene images + 5 pop-up layers done. Image total: test 406 + 4,537 + 6,049 = 10,992.
 # QA flags: E36 Enoch face visible in profile; E44 fleur-de-lis banner (emblem); E32 a few cypress; earlier: E12 messenger faces, EP2 Petra-like facades.
+# redo (approved 'Redo Three Images'): replaced files in place
+E36-enoch-ten-thousands	q7yZv5MniqcXT1tb8hNO	sXqghOrdx1mQV48BE80S	433
+E44-solitary-study-candle	SIi3xXfpgv2kBYmZPyyS	o1LY84AIQk96EqjYuSA0	190
+E12-messengers-before-light	vIWzBBCLQ0PQRJ3TCC7z	irG5yBYjPMUf5GU2bc2g	433
+# redo total 1,056. Image total now 12,048. Fixed: E12 faces hidden, E36 Enoch from behind, E44 no banner.
