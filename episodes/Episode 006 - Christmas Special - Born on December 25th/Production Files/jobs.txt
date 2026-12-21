@@ -15,3 +15,6 @@ Running total: 1,520
   S2 mary-joseph          cSdpNfqr9QdifbUjUndU / pOasPZWk6YgDLAoCn0TU
   S3 gabriel              Elsle5J4itS578tzmylG / obY1lVSD8Khq0lk46VxL
 Running total: 2,090
+21 Dec 2026  Stage Four scene images (gpt-image-2.5-sunburst, 16:9, 1 take each), flow cRCzuXC9a3Z5wonHpo45
+  75 images (70 scenes + pop-up layers CP1–CP5): 60 × 190 (no reference) + 12 × 433 (one character sheet) + 3 × 675 (two sheets: C22, C30, C37) = 18,621 (ids in scene-jobs.tsv). All downloaded to Visual Assets/scenes/ and checked (Visual Assets/scene-qa.md)
+Running total: 20,711
