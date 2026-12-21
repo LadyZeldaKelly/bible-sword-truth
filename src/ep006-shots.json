@@ -1,0 +1,2325 @@
+{
+ "fps": 24,
+ "opening": 15.52,
+ "total": 1449.36,
+ "voiceEnd": 1419.36,
+ "shots": [
+  {
+   "i": 0,
+   "kind": "img",
+   "ch": 0,
+   "start": 15.52,
+   "src": "ep006/img/C03-carollers",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.42,
+    0.58
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 23.52
+  },
+  {
+   "i": 1,
+   "kind": "img",
+   "ch": 0,
+   "start": 23.52,
+   "src": "ep006/img/C02-family-decorating",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 27.82
+  },
+  {
+   "i": 2,
+   "kind": "card",
+   "ch": 0,
+   "start": 27.82,
+   "look": "question",
+   "lines": [
+    "Does the Bible actually tell us that Jesus was born on December the twenty-fifth?"
+   ],
+   "bg": "ep006/img/C02-family-decorating",
+   "end": 32.36
+  },
+  {
+   "i": 3,
+   "kind": "img",
+   "ch": 0,
+   "start": 32.36,
+   "src": "ep006/img/C05-bethlehem-star",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "end": 40.68
+  },
+  {
+   "i": 4,
+   "kind": "card",
+   "ch": 0,
+   "start": 40.68,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "The beginning",
+     "label": "A QUESTION TO EXAMINE",
+     "lines": [
+      "of His earthly life?"
+     ],
+     "at": 1.92,
+     "kind": "interp"
+    },
+    {
+     "head": "The day He was born",
+     "label": "THE TRADITION",
+     "lines": [
+      "December the twenty-fifth"
+     ],
+     "at": 3.98,
+     "kind": "scripture"
+    }
+   ],
+   "bg": "ep006/img/C05-bethlehem-star",
+   "end": 46.98
+  },
+  {
+   "i": 5,
+   "kind": "img",
+   "ch": 0,
+   "start": 46.98,
+   "src": "ep006/img/C06-path-to-jerusalem",
+   "zoom": [
+    1.14,
+    1.2
+   ],
+   "focus": [
+    0.32,
+    0.72
+   ],
+   "end": 52.44
+  },
+  {
+   "i": 6,
+   "kind": "card",
+   "ch": 0,
+   "start": 52.44,
+   "look": "list",
+   "label": "OUR JOURNEY",
+   "title": "Following a trail through Scripture",
+   "items": [
+    [
+     "The priesthood established by King David",
+     1.16
+    ],
+    [
+     "An angel appearing inside the Temple",
+     3.94
+    ],
+    [
+     "Two women whose lives were about to change the world",
+     6.98
+    ],
+    [
+     "A connection with one of God's appointed feasts",
+     10.9
+    ]
+   ],
+   "bg": "ep006/img/C06-path-to-jerusalem",
+   "end": 71.06
+  },
+  {
+   "i": 7,
+   "kind": "title",
+   "ch": 0,
+   "start": 71.06,
+   "bg": "ep006/img/C04-bible-window-candle",
+   "plate": "C04",
+   "end": 80.48
+  },
+  {
+   "i": 8,
+   "kind": "img",
+   "ch": 1,
+   "start": 80.48,
+   "src": "ep006/img/C07-monk-window",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "chapter": "Chapter One",
+   "chapterTitle": "Understanding Historical Time",
+   "end": 90.78
+  },
+  {
+   "i": 9,
+   "kind": "card",
+   "ch": 1,
+   "start": 90.78,
+   "look": "list",
+   "label": "DATING TERMS",
+   "title": "What the letters mean",
+   "items": [
+    [
+     "B.C. — Before Christ",
+     2.86
+    ],
+    [
+     "A.D. — Anno Domini: “In the Year of Our Lord”",
+     6.64
+    ],
+    [
+     "A.D. does not mean “After Death”",
+     13.38
+    ],
+    [
+     "B.C.E. / C.E. — Before the Common Era / Common Era",
+     18.46
+    ]
+   ],
+   "foot": [
+    "The same numerical dating system",
+    26.46
+   ],
+   "bg": "ep006/img/C07-monk-window",
+   "end": 121.34
+  },
+  {
+   "i": 10,
+   "kind": "img",
+   "ch": 1,
+   "start": 121.34,
+   "src": "ep006/img/C09-cloister",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.42,
+    0.58
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 124.98
+  },
+  {
+   "i": 11,
+   "kind": "img",
+   "ch": 1,
+   "start": 124.98,
+   "src": "ep006/img/C08-quill-parchment",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "Dionysius Exiguus · around A.D. 525",
+   "tagKind": "interp",
+   "end": 144.18
+  },
+  {
+   "i": 12,
+   "kind": "img",
+   "ch": 1,
+   "start": 144.18,
+   "src": "ep006/img/C10-judea-dawn",
+   "zoom": [
+    1.06,
+    1.14
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "tag": "Many historians: about 6–4 B.C.",
+   "tagKind": "interp",
+   "end": 164.84
+  },
+  {
+   "i": 13,
+   "kind": "card",
+   "ch": 1,
+   "start": 164.84,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Not a contradiction",
+     "label": "IN THE BIBLE",
+     "lines": [
+      "Scripture is not in error"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "A discrepancy",
+     "label": "IN A LATER DATING SYSTEM",
+     "lines": [
+      "developed centuries later"
+     ],
+     "at": 1.86,
+     "kind": "interp"
+    }
+   ],
+   "bg": "ep006/img/C10-judea-dawn",
+   "end": 173.08
+  },
+  {
+   "i": 14,
+   "kind": "timeline",
+   "ch": 1,
+   "start": 173.08,
+   "plate": "C11",
+   "rv": [
+    0.0,
+    2.9,
+    5.78
+   ],
+   "end": 196.72
+  },
+  {
+   "i": 15,
+   "kind": "img",
+   "ch": 2,
+   "start": 196.72,
+   "src": "ep006/img/C12-king-david-priests",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "chapter": "Chapter Two",
+   "chapterTitle": "The Twenty-Four Courses",
+   "end": 203.4
+  },
+  {
+   "i": 16,
+   "kind": "img",
+   "ch": 2,
+   "start": 203.4,
+   "src": "ep006/img/C13-priests-lots",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "end": 214.46
+  },
+  {
+   "i": 17,
+   "kind": "img",
+   "ch": 2,
+   "start": 214.46,
+   "src": "ep006/img/C15-bronze-laver",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 220.14
+  },
+  {
+   "i": 18,
+   "kind": "img",
+   "ch": 2,
+   "start": 220.14,
+   "src": "ep006/img/C14-scroll-stand",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "1 Chronicles 24",
+   "tagKind": "scripture",
+   "end": 240.66
+  },
+  {
+   "i": 19,
+   "kind": "kjv",
+   "ch": 2,
+   "start": 240.66,
+   "ref": "1 Chronicles 24:10",
+   "verses": [
+    [
+     "10",
+     "The seventh to Hakkoz, the eighth to Abijah,"
+    ]
+   ],
+   "bg": "ep006/img/C14-scroll-stand",
+   "highlight": "the eighth to Abijah",
+   "end": 249.453
+  },
+  {
+   "i": 20,
+   "kind": "words",
+   "ch": 2,
+   "start": 249.453,
+   "words": [
+    "Abijah",
+    "The eighth course"
+   ],
+   "bg": "ep006/img/C13-priests-lots",
+   "at": [
+    0.0,
+    2.77
+   ],
+   "end": 254.82
+  },
+  {
+   "i": 21,
+   "kind": "courses",
+   "ch": 2,
+   "start": 254.82,
+   "rv": [
+    9.64
+   ],
+   "end": 267.78
+  },
+  {
+   "i": 22,
+   "kind": "img",
+   "ch": 2,
+   "start": 267.78,
+   "src": "ep006/img/C16-temple-wheat",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "One reconstruction: June 13–19",
+   "tagKind": "interp",
+   "end": 280.24
+  },
+  {
+   "i": 23,
+   "kind": "card",
+   "ch": 2,
+   "start": 280.24,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "The Bible identifies",
+     "label": "SCRIPTURE",
+     "lines": [
+      "the priestly course —",
+      "Abijah"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "Dates reconstructed",
+     "label": "RECONSTRUCTION",
+     "lines": [
+      "a possibility to examine,",
+      "not certainty"
+     ],
+     "at": 8.86,
+     "kind": "interp"
+    }
+   ],
+   "bg": "ep006/img/C16-temple-wheat",
+   "end": 308.88
+  },
+  {
+   "i": 24,
+   "kind": "img",
+   "ch": 3,
+   "start": 308.88,
+   "src": "ep006/img/C17-jerusalem-temple",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "chapter": "Chapter Three",
+   "chapterTitle": "An Angel in the Temple",
+   "end": 316.12
+  },
+  {
+   "i": 25,
+   "kind": "img",
+   "ch": 3,
+   "start": 316.12,
+   "src": "ep006/img/C18-luke-writing",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "end": 320.56
+  },
+  {
+   "i": 26,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 320.56,
+   "ref": "Luke 1:5",
+   "verses": [
+    [
+     "5",
+     "There was in the days of Herod, the king of Judaea, a certain priest named Zacharias, of the course of Abia: and his wife [was] of the daughters of Aaron, and her name [was] Elisabeth."
+    ]
+   ],
+   "bg": "ep006/img/C18-luke-writing",
+   "highlight": "of the course of Abia",
+   "end": 339.32
+  },
+  {
+   "i": 27,
+   "kind": "words",
+   "ch": 3,
+   "start": 339.32,
+   "words": [
+    "The course of Abia"
+   ],
+   "bg": "ep006/img/C17-jerusalem-temple",
+   "at": [
+    0.0
+   ],
+   "end": 342.149
+  },
+  {
+   "i": 28,
+   "kind": "card",
+   "ch": 3,
+   "start": 342.149,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Abijah",
+     "label": "1 CHRONICLES 24:10",
+     "lines": [
+      "the eighth course"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "Abia",
+     "label": "LUKE 1:5",
+     "lines": [
+      "the New Testament form"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    }
+   ],
+   "foot": [
+    "The eighth division of the priesthood",
+    3.85
+   ],
+   "bg": "ep006/img/C17-jerusalem-temple",
+   "end": 352.04
+  },
+  {
+   "i": 29,
+   "kind": "img",
+   "ch": 3,
+   "start": 352.04,
+   "src": "ep006/img/C19-zacharias-elisabeth-home",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 360.58
+  },
+  {
+   "i": 30,
+   "kind": "img",
+   "ch": 3,
+   "start": 360.58,
+   "src": "ep006/img/C20-zacharias-chosen-lot",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.42,
+    0.58
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 366.42
+  },
+  {
+   "i": 31,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 366.42,
+   "ref": "Luke 1:11",
+   "verses": [
+    [
+     "11",
+     "And there appeared unto him an angel of the Lord standing on the right side of the altar of incense."
+    ]
+   ],
+   "bg": "ep006/img/C21-zacharias-altar",
+   "highlight": "on the right side of the altar of incense",
+   "end": 374.54
+  },
+  {
+   "i": 32,
+   "kind": "img",
+   "ch": 3,
+   "start": 374.54,
+   "src": "ep006/img/C21-zacharias-altar",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 380.6
+  },
+  {
+   "i": 33,
+   "kind": "img",
+   "ch": 3,
+   "start": 380.6,
+   "src": "ep006/img/C22-gabriel-at-altar",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "end": 386.7
+  },
+  {
+   "i": 34,
+   "kind": "img",
+   "ch": 3,
+   "start": 386.7,
+   "src": "ep006/img/C23-people-praying",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 406.26
+  },
+  {
+   "i": 35,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 406.26,
+   "ref": "Luke 1:19",
+   "verses": [
+    [
+     "19",
+     "And the angel answering said unto him, I am Gabriel, that stand in the presence of God; and am sent to speak unto thee, and to shew thee these glad tidings."
+    ]
+   ],
+   "bg": "ep006/img/C22-gabriel-at-altar",
+   "highlight": "I am Gabriel, that stand in the presence of God",
+   "end": 421.22
+  },
+  {
+   "i": 36,
+   "kind": "img",
+   "ch": 3,
+   "start": 421.22,
+   "src": "ep006/img/C24-zacharias-mute-beckons",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "end": 431.98
+  },
+  {
+   "i": 37,
+   "kind": "img",
+   "ch": 3,
+   "start": 431.98,
+   "src": "ep006/img/C25-zacharias-walks-home",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "end": 436.98
+  },
+  {
+   "i": 38,
+   "kind": "kjv",
+   "ch": 3,
+   "start": 436.98,
+   "ref": "Luke 1:23–24",
+   "verses": [
+    [
+     "23",
+     "And it came to pass, that, as soon as the days of his ministration were accomplished, he departed to his own house."
+    ],
+    [
+     "24",
+     "And after those days his wife Elisabeth conceived, and hid herself five months, saying,"
+    ]
+   ],
+   "bg": "ep006/img/C26-couple-at-doorway",
+   "highlight": "his wife Elisabeth conceived",
+   "end": 453.465
+  },
+  {
+   "i": 39,
+   "kind": "img",
+   "ch": 3,
+   "start": 453.465,
+   "src": "ep006/img/C26-couple-at-doorway",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Proposed: about June 24 · Reconstruction · not stated in Scripture",
+   "tagKind": "interp",
+   "end": 466.86
+  },
+  {
+   "i": 40,
+   "kind": "card",
+   "ch": 3,
+   "start": 466.86,
+   "look": "question",
+   "lines": [
+    "A calculated date, rather than one explicitly stated in Scripture."
+   ],
+   "bg": "ep006/img/C26-couple-at-doorway",
+   "end": 476.4
+  },
+  {
+   "i": 41,
+   "kind": "img",
+   "ch": 4,
+   "start": 476.4,
+   "src": "ep006/img/C27-elisabeth-seclusion",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Four",
+   "chapterTitle": "Six Months Later",
+   "end": 481.08
+  },
+  {
+   "i": 42,
+   "kind": "months",
+   "ch": 4,
+   "start": 481.08,
+   "upto": 5,
+   "rv": [
+    0.0,
+    5.6,
+    6.18,
+    7.26,
+    8.36,
+    9.46,
+    10.8
+   ],
+   "end": 493.84
+  },
+  {
+   "i": 43,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 493.84,
+   "ref": "Luke 1:26",
+   "verses": [
+    [
+     "26",
+     "And in the sixth month the angel Gabriel was sent from God unto a city of Galilee, named Nazareth,"
+    ]
+   ],
+   "bg": "ep006/img/C28-nazareth",
+   "highlight": "in the sixth month",
+   "end": 505.14
+  },
+  {
+   "i": 44,
+   "kind": "img",
+   "ch": 4,
+   "start": 505.14,
+   "src": "ep006/img/C28-nazareth",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 517.74
+  },
+  {
+   "i": 45,
+   "kind": "months",
+   "ch": 4,
+   "start": 517.74,
+   "upto": 6,
+   "second": true,
+   "rv": [
+    0.0,
+    6.76,
+    12.76
+   ],
+   "end": 533.76
+  },
+  {
+   "i": 46,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 533.76,
+   "ref": "Luke 1:30–31",
+   "verses": [
+    [
+     "30",
+     "And the angel said unto her, Fear not, Mary: for thou hast found favour with God."
+    ],
+    [
+     "31",
+     "And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS."
+    ]
+   ],
+   "bg": "ep006/img/C29-mary-at-window",
+   "highlight": "Fear not, Mary",
+   "end": 549.76
+  },
+  {
+   "i": 47,
+   "kind": "img",
+   "ch": 4,
+   "start": 549.76,
+   "src": "ep006/img/C29-mary-at-window",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "end": 556.88
+  },
+  {
+   "i": 48,
+   "kind": "img",
+   "ch": 4,
+   "start": 556.88,
+   "src": "ep006/img/C30-gabriel-appears-mary",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 562.92
+  },
+  {
+   "i": 49,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 562.92,
+   "ref": "Luke 1:35",
+   "verses": [
+    [
+     "35",
+     "And the angel answered and said unto her, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God."
+    ]
+   ],
+   "bg": "ep006/img/C31-mary-overshadowed",
+   "highlight": "the power of the Highest shall overshadow thee",
+   "end": 576.365
+  },
+  {
+   "i": 50,
+   "kind": "img",
+   "ch": 4,
+   "start": 576.365,
+   "src": "ep006/img/C32-isaiah-writing",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "end": 581.84
+  },
+  {
+   "i": 51,
+   "kind": "kjv",
+   "ch": 4,
+   "start": 581.84,
+   "ref": "Isaiah 7:14",
+   "verses": [
+    [
+     "14",
+     "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel."
+    ]
+   ],
+   "bg": "ep006/img/C32-isaiah-writing",
+   "highlight": "Immanuel",
+   "end": 593.18
+  },
+  {
+   "i": 52,
+   "kind": "words",
+   "ch": 4,
+   "start": 593.18,
+   "words": [
+    "Immanuel",
+    "God with us"
+   ],
+   "bg": "ep006/img/C33-light-over-village",
+   "at": [
+    0.0,
+    1.04
+   ],
+   "end": 599.78
+  },
+  {
+   "i": 53,
+   "kind": "img",
+   "ch": 4,
+   "start": 599.78,
+   "src": "ep006/img/C33-light-over-village",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "end": 604.9
+  },
+  {
+   "i": 54,
+   "kind": "img",
+   "ch": 4,
+   "start": 604.9,
+   "src": "ep006/img/C31-mary-overshadowed",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "end": 614.84
+  },
+  {
+   "i": 55,
+   "kind": "img",
+   "ch": 4,
+   "start": 614.84,
+   "src": "ep006/img/C34-mary-sets-out",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "end": 621.6
+  },
+  {
+   "i": 56,
+   "kind": "img",
+   "ch": 5,
+   "start": 621.6,
+   "src": "ep006/img/C35-mary-hill-path",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.42,
+    0.58
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Five",
+   "chapterTitle": "Two Mothers, Two Miracles",
+   "end": 627.66
+  },
+  {
+   "i": 57,
+   "kind": "kjv",
+   "ch": 5,
+   "start": 627.66,
+   "ref": "Luke 1:41",
+   "verses": [
+    [
+     "41",
+     "And it came to pass, that, when Elisabeth heard the salutation of Mary, the babe leaped in her womb; and Elisabeth was filled with the Holy Ghost:"
+    ]
+   ],
+   "bg": "ep006/img/C36-elisabeth-welcomes-mary",
+   "highlight": "the babe leaped in her womb",
+   "end": 639.72
+  },
+  {
+   "i": 58,
+   "kind": "img",
+   "ch": 5,
+   "start": 639.72,
+   "src": "ep006/img/C36-elisabeth-welcomes-mary",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 643.76
+  },
+  {
+   "i": 59,
+   "kind": "kjv",
+   "ch": 5,
+   "start": 643.76,
+   "ref": "Luke 1:43–44",
+   "verses": [
+    [
+     "43",
+     "And whence [is] this to me, that the mother of my Lord should come to me?"
+    ],
+    [
+     "44",
+     "For, lo, as soon as the voice of thy salutation sounded in mine ears, the babe leaped in my womb for joy."
+    ]
+   ],
+   "bg": "ep006/img/C37-women-embrace",
+   "highlight": "the mother of my Lord",
+   "end": 661.955
+  },
+  {
+   "i": 60,
+   "kind": "img",
+   "ch": 5,
+   "start": 661.955,
+   "src": "ep006/img/C37-women-embrace",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 664.86
+  },
+  {
+   "i": 61,
+   "kind": "img",
+   "ch": 5,
+   "start": 664.86,
+   "src": "ep006/img/C38-empty-stable",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 678.02
+  },
+  {
+   "i": 62,
+   "kind": "img",
+   "ch": 5,
+   "start": 678.02,
+   "src": "ep006/img/C39-sunrise-hills",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "end": 688.52
+  },
+  {
+   "i": 63,
+   "kind": "card",
+   "ch": 5,
+   "start": 688.52,
+   "look": "list",
+   "label": "IF THE PROPOSED CHRONOLOGY IS CORRECT",
+   "title": "December 25",
+   "items": [
+    [
+     "Christmas Day would commemorate the beginning of Christ's earthly human life",
+     3.4
+    ],
+    [
+     "The miracle of the Incarnation",
+     8.24
+    ],
+    [
+     "Even more meaningful",
+     13.88
+    ]
+   ],
+   "bg": "ep006/img/C39-sunrise-hills",
+   "end": 716.8
+  },
+  {
+   "i": 64,
+   "kind": "img",
+   "ch": 6,
+   "start": 716.8,
+   "src": "ep006/img/C40-calendar-wheel",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Six",
+   "chapterTitle": "The Calendar of the Bible",
+   "end": 722.64
+  },
+  {
+   "i": 65,
+   "kind": "card",
+   "ch": 6,
+   "start": 722.64,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Hebrew calendar",
+     "label": "LUNISOLAR",
+     "lines": [
+      "months follow the moon,",
+      "adjusted to the solar year"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    },
+    {
+     "head": "Gregorian calendar",
+     "label": "PRIMARILY SOLAR",
+     "lines": [
+      "our modern calendar"
+     ],
+     "at": 10.34,
+     "kind": "interp"
+    }
+   ],
+   "bg": "ep006/img/C40-calendar-wheel",
+   "end": 738.24
+  },
+  {
+   "i": 66,
+   "kind": "img",
+   "ch": 6,
+   "start": 738.24,
+   "src": "ep006/img/C44-lunar-vs-julian",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.42,
+    0.58
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 749.74
+  },
+  {
+   "i": 67,
+   "kind": "img",
+   "ch": 6,
+   "start": 749.74,
+   "src": "ep006/img/C41-nisan-spring",
+   "zoom": [
+    1.08,
+    1.14
+   ],
+   "focus": [
+    0.45,
+    0.62
+   ],
+   "tag": "Nisan · generally March or April · Passover",
+   "tagKind": "scripture",
+   "end": 758.16
+  },
+  {
+   "i": 68,
+   "kind": "img",
+   "ch": 6,
+   "start": 758.16,
+   "src": "ep006/img/C42-sivan-wheat",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Sivan · generally May or June",
+   "tagKind": "scripture",
+   "end": 762.98
+  },
+  {
+   "i": 69,
+   "kind": "img",
+   "ch": 6,
+   "start": 762.98,
+   "src": "ep006/img/C43-tishri-harvest",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Tishri · generally September or October",
+   "tagKind": "scripture",
+   "end": 775.84
+  },
+  {
+   "i": 70,
+   "kind": "tishri",
+   "ch": 6,
+   "start": 775.84,
+   "rv": [
+    0.0,
+    7.92,
+    12.48
+   ],
+   "end": 798.3
+  },
+  {
+   "i": 71,
+   "kind": "img",
+   "ch": 6,
+   "start": 798.3,
+   "src": "ep006/img/C45-full-moon-jerusalem",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "tag": "One proposal: September 29 · Reconstruction · not stated in Scripture",
+   "tagKind": "interp",
+   "end": 812.72
+  },
+  {
+   "i": 72,
+   "kind": "img",
+   "ch": 7,
+   "start": 812.72,
+   "src": "ep006/img/C46-building-booths",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.4,
+    0.6
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Sukkot · the Feast of Tabernacles",
+   "tagKind": "scripture",
+   "chapter": "Chapter Seven",
+   "chapterTitle": "The Feast of Tabernacles",
+   "end": 818.92
+  },
+  {
+   "i": 73,
+   "kind": "kjv",
+   "ch": 7,
+   "start": 818.92,
+   "ref": "Leviticus 23:34",
+   "verses": [
+    [
+     "34",
+     "Speak unto the children of Israel, saying, The fifteenth day of this seventh month [shall be] the feast of tabernacles [for] seven days unto the LORD."
+    ]
+   ],
+   "bg": "ep006/img/C46-building-booths",
+   "highlight": "The fifteenth day of this seventh month",
+   "end": 833.9
+  },
+  {
+   "i": 74,
+   "kind": "img",
+   "ch": 7,
+   "start": 833.9,
+   "src": "ep006/img/C47-rooftop-booths",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 852.88
+  },
+  {
+   "i": 75,
+   "kind": "img",
+   "ch": 7,
+   "start": 852.88,
+   "src": "ep006/img/C48-children-branches",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 855.38
+  },
+  {
+   "i": 76,
+   "kind": "kjv",
+   "ch": 7,
+   "start": 855.38,
+   "ref": "Leviticus 23:42–43",
+   "verses": [
+    [
+     "42",
+     "Ye shall dwell in booths seven days; all that are Israelites born shall dwell in booths:"
+    ],
+    [
+     "43",
+     "That your generations may know that I made the children of Israel to dwell in booths, when I brought them out of the land of Egypt: I [am] the LORD your God."
+    ]
+   ],
+   "bg": "ep006/img/C48-children-branches",
+   "highlight": "Ye shall dwell in booths seven days",
+   "end": 872.78
+  },
+  {
+   "i": 77,
+   "kind": "img",
+   "ch": 7,
+   "start": 872.78,
+   "src": "ep006/img/C49-wilderness-tents",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 876.86
+  },
+  {
+   "i": 78,
+   "kind": "img",
+   "ch": 7,
+   "start": 876.86,
+   "src": "ep006/img/C50-john-writing",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "end": 882.64
+  },
+  {
+   "i": 79,
+   "kind": "kjv",
+   "ch": 7,
+   "start": 882.64,
+   "ref": "John 1:14",
+   "verses": [
+    [
+     "14",
+     "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth."
+    ]
+   ],
+   "bg": "ep006/img/C50-john-writing",
+   "highlight": "dwelt among us",
+   "end": 895.49
+  },
+  {
+   "i": 80,
+   "kind": "greek",
+   "ch": 7,
+   "start": 895.49,
+   "word": "σκηνόω",
+   "translit": "skēnoō",
+   "num": "G4637",
+   "meaning": "to dwell · to live in a tent · to pitch one's tent",
+   "lines": [
+    "John 1:14 · KJV “dwelt” · ἐσκήνωσεν (eskēnōsen)"
+   ],
+   "bg": "ep006/img/C49-wilderness-tents",
+   "end": 903.02
+  },
+  {
+   "i": 81,
+   "kind": "words",
+   "ch": 7,
+   "start": 903.02,
+   "words": [
+    "Dwelt among us"
+   ],
+   "bg": "ep006/img/C51-booth-to-nativity",
+   "at": [
+    0.0
+   ],
+   "gold": true,
+   "end": 908.62
+  },
+  {
+   "i": 82,
+   "kind": "img",
+   "ch": 7,
+   "start": 908.62,
+   "src": "ep006/img/C51-booth-to-nativity",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 924.94
+  },
+  {
+   "i": 83,
+   "kind": "card",
+   "ch": 7,
+   "start": 924.94,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "A theological parallel",
+     "label": "INTERPRETATION",
+     "lines": [
+      "that invites us to examine",
+      "the possibility"
+     ],
+     "at": 3.1,
+     "kind": "interp"
+    },
+    {
+     "head": "Not proof of the date",
+     "label": "THE SYMBOLISM",
+     "lines": [
+      "does not prove",
+      "the date"
+     ],
+     "at": 0.0,
+     "kind": "scripture"
+    }
+   ],
+   "bg": "ep006/img/C51-booth-to-nativity",
+   "end": 937.44
+  },
+  {
+   "i": 84,
+   "kind": "days",
+   "ch": 8,
+   "start": 937.44,
+   "rv": [
+    0.0,
+    3.26
+   ],
+   "chapter": "Chapter Eight",
+   "chapterTitle": "The Eighth Day",
+   "end": 943.8
+  },
+  {
+   "i": 85,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 943.8,
+   "ref": "Leviticus 23:36 (excerpt)",
+   "verses": [
+    [
+     "36",
+     "Seven days ye shall offer an offering made by fire unto the LORD: on the eighth day shall be an holy convocation unto you;"
+    ]
+   ],
+   "bg": "ep006/img/C52-eighth-day-assembly",
+   "highlight": "on the eighth day shall be an holy convocation",
+   "end": 957.18
+  },
+  {
+   "i": 86,
+   "kind": "img",
+   "ch": 8,
+   "start": 957.18,
+   "src": "ep006/img/C52-eighth-day-assembly",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 960.62
+  },
+  {
+   "i": 87,
+   "kind": "kjv",
+   "ch": 8,
+   "start": 960.62,
+   "ref": "Luke 2:21",
+   "verses": [
+    [
+     "21",
+     "And when eight days were accomplished for the circumcising of the child, his name was called JESUS, which was so named of the angel before he was conceived in the womb."
+    ]
+   ],
+   "bg": "ep006/img/C53-glowing-bundle-temple",
+   "highlight": "when eight days were accomplished",
+   "end": 972.16
+  },
+  {
+   "i": 88,
+   "kind": "img",
+   "ch": 8,
+   "start": 972.16,
+   "src": "ep006/img/C53-glowing-bundle-temple",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "end": 976.74
+  },
+  {
+   "i": 89,
+   "kind": "card",
+   "ch": 8,
+   "start": 976.74,
+   "look": "interp",
+   "label": "UNDER THE PROPOSED CHRONOLOGY",
+   "title": "If the birth was on September 29",
+   "items": [
+    [
+     "The eighth day: October 6 (inclusive counting)",
+     3.24
+    ],
+    [
+     "The sacred assembly after the seven days of the feast",
+     8.12
+    ],
+    [
+     "— if the proposed festival alignment is correct",
+     13.36
+    ]
+   ],
+   "bg": "ep006/img/C53-glowing-bundle-temple",
+   "end": 993.46
+  },
+  {
+   "i": 90,
+   "kind": "img",
+   "ch": 8,
+   "start": 993.46,
+   "src": "ep006/img/C54-sunrise-bethlehem",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1003.26
+  },
+  {
+   "i": 91,
+   "kind": "card",
+   "ch": 8,
+   "start": 1003.26,
+   "look": "question",
+   "lines": [
+    "The connection is meaningful, but it cannot independently establish the precise date of His birth."
+   ],
+   "bg": "ep006/img/C54-sunrise-bethlehem",
+   "end": 1023.2
+  },
+  {
+   "i": 92,
+   "kind": "img",
+   "ch": 9,
+   "start": 1023.2,
+   "src": "ep006/img/C55-autumn-hills-sheep",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.42,
+    0.58
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Nine",
+   "chapterTitle": "The Shepherds in the Field",
+   "end": 1032.2
+  },
+  {
+   "i": 93,
+   "kind": "kjv",
+   "ch": 9,
+   "start": 1032.2,
+   "ref": "Luke 2:8",
+   "verses": [
+    [
+     "8",
+     "And there were in the same country shepherds abiding in the field, keeping watch over their flock by night."
+    ]
+   ],
+   "bg": "ep006/img/C57-shepherds-fire",
+   "highlight": "abiding in the field",
+   "end": 1043.44
+  },
+  {
+   "i": 94,
+   "kind": "img",
+   "ch": 9,
+   "start": 1043.44,
+   "src": "ep006/img/C57-shepherds-fire",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 1054.04
+  },
+  {
+   "i": 95,
+   "kind": "img",
+   "ch": 9,
+   "start": 1054.04,
+   "src": "ep006/img/C56-winter-hills-rain",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Winter in Judea · cooler, more rain",
+   "tagKind": "interp",
+   "end": 1058.86
+  },
+  {
+   "i": 96,
+   "kind": "card",
+   "ch": 9,
+   "start": 1058.86,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Autumn",
+     "label": "SOME RESEARCHERS",
+     "lines": [
+      "may fit the shepherds",
+      "more comfortably"
+     ],
+     "at": 0.0,
+     "kind": "interp"
+    },
+    {
+     "head": "Late December",
+     "label": "BUT",
+     "lines": [
+      "shepherds could be outdoors",
+      "in winter too"
+     ],
+     "at": 7.94,
+     "kind": "interp"
+    }
+   ],
+   "foot": [
+    "Another detail worth considering",
+    17.22
+   ],
+   "bg": "ep006/img/C56-winter-hills-rain",
+   "end": 1079.24
+  },
+  {
+   "i": 97,
+   "kind": "img",
+   "ch": 9,
+   "start": 1079.24,
+   "src": "ep006/img/C58-angels-heavens-open",
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "end": 1083.58
+  },
+  {
+   "i": 98,
+   "kind": "kjv",
+   "ch": 9,
+   "start": 1083.58,
+   "ref": "Luke 2:10–11",
+   "verses": [
+    [
+     "10",
+     "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people."
+    ],
+    [
+     "11",
+     "For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
+    ]
+   ],
+   "bg": "ep006/img/C58-angels-heavens-open",
+   "highlight": "good tidings of great joy",
+   "end": 1088.26
+  },
+  {
+   "i": 99,
+   "kind": "img",
+   "ch": 9,
+   "start": 1088.26,
+   "src": "ep006/img/C59-shepherds-wonder",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "end": 1108.56
+  },
+  {
+   "i": 100,
+   "kind": "img",
+   "ch": 9,
+   "start": 1108.56,
+   "src": "ep006/img/C60-bethlehem-asleep",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "end": 1118.48
+  },
+  {
+   "i": 101,
+   "kind": "img",
+   "ch": 10,
+   "start": 1118.48,
+   "src": "ep006/img/C61-study-desk",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "chapter": "Chapter Ten",
+   "chapterTitle": "Putting the Dates Together",
+   "end": 1122.56
+  },
+  {
+   "i": 102,
+   "kind": "summary",
+   "ch": 10,
+   "start": 1122.56,
+   "rv": [
+    0.0,
+    7.76,
+    14.44,
+    23.68,
+    27.62,
+    34.2
+   ],
+   "end": 1159.72
+  },
+  {
+   "i": 103,
+   "kind": "img",
+   "ch": 10,
+   "start": 1159.72,
+   "src": "ep006/img/C62-open-bible-linen",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 1168.28
+  },
+  {
+   "i": 104,
+   "kind": "card",
+   "ch": 10,
+   "start": 1168.28,
+   "look": "list",
+   "label": "SCRIPTURE · WHAT WE KNOW",
+   "title": "We know",
+   "items": [
+    [
+     "Zacharias belonged to the course of Abijah",
+     0.0
+    ],
+    [
+     "Gabriel appeared to him during his service",
+     3.66
+    ],
+    [
+     "Elisabeth conceived after Zacharias returned home",
+     6.64
+    ],
+    [
+     "Gabriel appeared to Mary in Elisabeth's sixth month",
+     11.2
+    ],
+    [
+     "Jesus was born in Bethlehem",
+     15.18
+    ],
+    [
+     "He was circumcised on the eighth day",
+     18.14
+    ]
+   ],
+   "bg": "ep006/img/C62-open-bible-linen",
+   "end": 1189.6
+  },
+  {
+   "i": 105,
+   "kind": "card",
+   "ch": 10,
+   "start": 1189.6,
+   "look": "interp",
+   "label": "WHAT WE CALCULATE",
+   "title": "The dates depend on assumptions",
+   "items": [
+    [
+     "The ancient priestly rotation",
+     0.0
+    ],
+    [
+     "The calendar conversions",
+     5.74
+    ],
+    [
+     "The duration of the pregnancies",
+     7.2
+    ]
+   ],
+   "bg": "ep006/img/C61-study-desk",
+   "end": 1199.0
+  },
+  {
+   "i": 106,
+   "kind": "img",
+   "ch": 10,
+   "start": 1199.0,
+   "src": "ep006/img/C63-mother-sewing",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1209.18
+  },
+  {
+   "i": 107,
+   "kind": "card",
+   "ch": 10,
+   "start": 1209.18,
+   "look": "interp",
+   "label": "CONCLUSION OF THE CALCULATION",
+   "title": "September 29",
+   "items": [
+    [
+     "Not the proven birthday of Jesus Christ",
+     0.0
+    ],
+    [
+     "An interesting proposed date",
+     6.0
+    ],
+    [
+     "Rich in biblical symbolism",
+     9.18
+    ]
+   ],
+   "bg": "ep006/img/C63-mother-sewing",
+   "end": 1224.0
+  },
+  {
+   "i": 108,
+   "kind": "img",
+   "ch": 11,
+   "start": 1224.0,
+   "src": "ep006/img/C64-evergreen-winter",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "chapter": "Chapter Eleven",
+   "chapterTitle": "The Christmas Tree",
+   "end": 1230.844
+  },
+  {
+   "i": 109,
+   "kind": "img",
+   "ch": 11,
+   "start": 1230.844,
+   "src": "ep006/img/C65-tree-natural-decor",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "end": 1243.6
+  },
+  {
+   "i": 110,
+   "kind": "card",
+   "ch": 11,
+   "start": 1243.6,
+   "look": "compare",
+   "cols": [
+    {
+     "head": "Worshipping an object",
+     "label": "IDOL WORSHIP",
+     "lines": [
+      "the concern"
+     ],
+     "at": 0.0,
+     "kind": "interp"
+    },
+    {
+     "head": "Using an object as a symbol",
+     "label": "A SYMBOL",
+     "lines": [
+      "of eternal life,",
+      "for some Christians"
+     ],
+     "at": 3.16,
+     "kind": "scripture"
+    }
+   ],
+   "bg": "ep006/img/C65-tree-natural-decor",
+   "end": 1249.64
+  },
+  {
+   "i": 111,
+   "kind": "img",
+   "ch": 11,
+   "start": 1249.64,
+   "src": "ep006/img/C66-fir-ephraim",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "end": 1252.44
+  },
+  {
+   "i": 112,
+   "kind": "kjv",
+   "ch": 11,
+   "start": 1252.44,
+   "ref": "Hosea 14:8",
+   "verses": [
+    [
+     "8",
+     "Ephraim [shall say], What have I to do any more with idols? I have heard [him], and observed him: I [am] like a green fir tree. From me is thy fruit found."
+    ]
+   ],
+   "bg": "ep006/img/C66-fir-ephraim",
+   "highlight": "I am like a green fir tree",
+   "end": 1273.48
+  },
+  {
+   "i": 113,
+   "kind": "img",
+   "ch": 11,
+   "start": 1273.48,
+   "src": "ep006/img/C67-family-tree-together",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1281.46
+  },
+  {
+   "i": 114,
+   "kind": "card",
+   "ch": 11,
+   "start": 1281.46,
+   "look": "list",
+   "label": "HOSEA 14:8 · READ CAREFULLY",
+   "title": "What the passage is — and is not",
+   "items": [
+    [
+     "Not a commandment to decorate a Christmas tree",
+     0.0
+    ],
+    [
+     "Not the historical origin of our traditions",
+     4.94
+    ],
+    [
+     "Natural objects can carry spiritual symbolism",
+     9.48
+    ]
+   ],
+   "foot": [
+    "A personal decision",
+    16.6
+   ],
+   "bg": "ep006/img/C66-fir-ephraim",
+   "end": 1301.94
+  },
+  {
+   "i": 115,
+   "kind": "img",
+   "ch": 11,
+   "start": 1301.94,
+   "src": "ep006/img/C68-prayer-by-hearth",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "end": 1310.88
+  },
+  {
+   "i": 116,
+   "kind": "img",
+   "ch": 12,
+   "start": 1310.88,
+   "src": "ep006/img/C69-nativity-light",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "chapter": "Conclusion",
+   "chapterTitle": "The Gift of Christmas",
+   "end": 1321.56
+  },
+  {
+   "i": 117,
+   "kind": "card",
+   "ch": 12,
+   "start": 1321.56,
+   "look": "list",
+   "label": "EACH POSSIBILITY",
+   "title": "Whatever the date",
+   "items": [
+    [
+     "If December 25 — a miraculous beginning",
+     0.0
+    ],
+    [
+     "If September 29 — the Feast of Tabernacles",
+     6.34
+    ],
+    [
+     "If neither — the central message remains unchanged",
+     15.3
+    ]
+   ],
+   "bg": "ep006/img/C69-nativity-light",
+   "end": 1343.62
+  },
+  {
+   "i": 118,
+   "kind": "words",
+   "ch": 12,
+   "start": 1343.62,
+   "words": [
+    "The Word was made flesh",
+    "And He dwelt among us"
+   ],
+   "bg": "ep006/img/C51-booth-to-nativity",
+   "at": [
+    2.46,
+    4.66
+   ],
+   "gold": true,
+   "end": 1350.4
+  },
+  {
+   "i": 119,
+   "kind": "img",
+   "ch": 12,
+   "start": 1350.4,
+   "src": "ep006/img/C74-dawn-over-world",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1358.72
+  },
+  {
+   "i": 120,
+   "kind": "img",
+   "ch": 12,
+   "start": 1358.72,
+   "src": "ep006/img/C70-elderly-at-window",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "end": 1362.78
+  },
+  {
+   "i": 121,
+   "kind": "img",
+   "ch": 12,
+   "start": 1362.78,
+   "src": "ep006/img/C72-extra-place-at-table",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "end": 1366.49
+  },
+  {
+   "i": 122,
+   "kind": "img",
+   "ch": 12,
+   "start": 1366.49,
+   "src": "ep006/img/C71-neighbour-basket",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "end": 1375.46
+  },
+  {
+   "i": 123,
+   "kind": "img",
+   "ch": 12,
+   "start": 1375.46,
+   "src": "ep006/img/C73-simple-gift",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "end": 1382.58
+  },
+  {
+   "i": 124,
+   "kind": "kjv",
+   "ch": 12,
+   "start": 1382.58,
+   "ref": "John 3:16",
+   "verses": [
+    [
+     "16",
+     "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+    ]
+   ],
+   "bg": "ep006/img/C39-sunrise-hills",
+   "highlight": "For God so loved the world",
+   "end": 1394.407
+  },
+  {
+   "i": 125,
+   "kind": "presenter",
+   "ch": 12,
+   "start": 1394.407,
+   "side": "right",
+   "end": 1413.02
+  },
+  {
+   "i": 126,
+   "kind": "closing",
+   "ch": 12,
+   "start": 1413.02,
+   "plate": "C75",
+   "starLen": 14.34,
+   "end": 1435.36
+  },
+  {
+   "i": 127,
+   "kind": "endcards",
+   "ch": 12,
+   "start": 1435.36,
+   "end": 1449.36
+  }
+ ]
+}

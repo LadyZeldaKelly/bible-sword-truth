@@ -1,5 +1,5 @@
 """Christmas Special — assemble the approved chapter narration (Narration/chapters/NN-*.mp3, eleven_v4, approved 21 Dec).
-Same method as Part Four: each chapter loudness-normalised (-18 LUFS), narration starts 4 s into the signature opening,
+Same method as Part Four: each chapter loudness-normalised (-18 LUFS), narration starts 6 s into (the opening lands in the C01 village before the first cut) the signature opening,
 2.0 s between chapters (a beat for each chapter card). NEW for the Christmas Special (brief: "allow time to read Scripture on
 screen"): a 1.6 s silent hold is inserted in the pause after each of the 20 Scripture passages, so the card stays up after
 the last word. Nothing is cut from the narration. Writes work/voiceover.wav, public/ep006/voiceover.mp3, clip-offsets.json."""
@@ -9,7 +9,7 @@ import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from align import local_words, scripture_ends, norm
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000
-LEAD, GAP, TAIL, HOLD = 4.0, 2.0, 2.0, 1.6
+LEAD, GAP, TAIL, HOLD = 6.0, 2.0, 2.0, 1.6
 CH = "../Narration/chapters"
 FILES = sorted(f for f in os.listdir(CH) if f.endswith(".mp3") and f[:2].isdigit())
 assert len(FILES) == 13, FILES

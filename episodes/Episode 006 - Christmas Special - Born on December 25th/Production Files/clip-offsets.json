@@ -1,5 +1,5 @@
 {
- "lead": 4.0,
+ "lead": 6.0,
  "gap": 2.0,
  "hold": 1.6,
  "sections": [
@@ -7,7 +7,7 @@
    "n": 0,
    "key": "00-opening",
    "file": "00-opening.mp3",
-   "start": 4.0,
+   "start": 6.0,
    "dur": 72.48,
    "raw": 72.48,
    "holds": []
@@ -16,7 +16,7 @@
    "n": 1,
    "key": "01-understanding-historical-time",
    "file": "01-understanding-historical-time.mp3",
-   "start": 78.48,
+   "start": 80.48,
    "dur": 114.24,
    "raw": 114.24,
    "holds": []
@@ -25,7 +25,7 @@
    "n": 2,
    "key": "02-twenty-four-courses",
    "file": "02-twenty-four-courses.mp3",
-   "start": 194.72,
+   "start": 196.72,
    "dur": 110.16,
    "raw": 108.56,
    "holds": [
@@ -40,7 +40,7 @@
    "n": 3,
    "key": "03-angel-in-the-temple",
    "file": "03-angel-in-the-temple.mp3",
-   "start": 306.88,
+   "start": 308.88,
    "dur": 165.52,
    "raw": 159.12,
    "holds": [
@@ -70,7 +70,7 @@
    "n": 4,
    "key": "04-six-months-later",
    "file": "04-six-months-later.mp3",
-   "start": 474.4,
+   "start": 476.4,
    "dur": 143.2,
    "raw": 136.8,
    "holds": [
@@ -100,7 +100,7 @@
    "n": 5,
    "key": "05-two-mothers",
    "file": "05-two-mothers.mp3",
-   "start": 619.6,
+   "start": 621.6,
    "dur": 93.2,
    "raw": 90.0,
    "holds": [
@@ -120,7 +120,7 @@
    "n": 6,
    "key": "06-calendar-of-the-bible",
    "file": "06-calendar-of-the-bible.mp3",
-   "start": 714.8,
+   "start": 716.8,
    "dur": 93.92,
    "raw": 93.92,
    "holds": []
@@ -129,7 +129,7 @@
    "n": 7,
    "key": "07-feast-of-tabernacles",
    "file": "07-feast-of-tabernacles.mp3",
-   "start": 810.72,
+   "start": 812.72,
    "dur": 122.72,
    "raw": 117.92,
    "holds": [
@@ -154,7 +154,7 @@
    "n": 8,
    "key": "08-the-eighth-day",
    "file": "08-the-eighth-day.mp3",
-   "start": 935.44,
+   "start": 937.44,
    "dur": 83.76,
    "raw": 80.56,
    "holds": [
@@ -174,7 +174,7 @@
    "n": 9,
    "key": "09-shepherds-in-the-field",
    "file": "09-shepherds-in-the-field.mp3",
-   "start": 1021.2,
+   "start": 1023.2,
    "dur": 93.28,
    "raw": 90.08,
    "holds": [
@@ -194,7 +194,7 @@
    "n": 10,
    "key": "10-putting-the-dates-together",
    "file": "10-putting-the-dates-together.mp3",
-   "start": 1116.48,
+   "start": 1118.48,
    "dur": 103.52,
    "raw": 103.52,
    "holds": []
@@ -203,7 +203,7 @@
    "n": 11,
    "key": "11-the-christmas-tree",
    "file": "11-the-christmas-tree.mp3",
-   "start": 1222.0,
+   "start": 1224.0,
    "dur": 84.88,
    "raw": 83.28,
    "holds": [
@@ -218,7 +218,7 @@
    "n": 12,
    "key": "12-conclusion",
    "file": "12-conclusion.mp3",
-   "start": 1308.88,
+   "start": 1310.88,
    "dur": 106.48,
    "raw": 104.88,
    "holds": [
@@ -230,5 +230,5 @@
    ]
   }
  ],
- "total": 1417.36
+ "total": 1419.36
 }
