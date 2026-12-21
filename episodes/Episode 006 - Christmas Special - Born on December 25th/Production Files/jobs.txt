@@ -1,0 +1,9 @@
+Episode 006 Christmas Special — ElevenLabs spend log
+21 Dec 2026  Stage Two test round (approved "Approve Test Round"): 5 images, gpt-image-2.5-sunburst 16:9, 190 each = 950
+  flow cRCzuXC9a3Z5wonHpo45
+  C01 christmas-village      Wc1ffRms6hvY5lDzffTG / NSCyAlD3ZIPMHwQRVuOh
+  C21 zacharias-altar        d07AzQA67ns1CkCrH4kI / rZQhHqFiUfTiGGOldgUe
+  C36 elisabeth-welcomes-mary xg8FEWf79BAcPEOS1U7P / nZ6qpBlVMaRFdqGJXdxQ
+  C46 building-booths        cclguRywYNoTuxLVzbt3 / O6BgHOwqtZKHKAvbayBk
+  C69 nativity-light         l8gLvPXuYa6R6Zmi8XhO / TkRB3hgz7ai0X95NA1Ez
+Running total: 950 of ≈31,000 estimate
