@@ -1,0 +1,234 @@
+{
+ "lead": 4.0,
+ "gap": 2.0,
+ "hold": 1.6,
+ "sections": [
+  {
+   "n": 0,
+   "key": "00-opening",
+   "file": "00-opening.mp3",
+   "start": 4.0,
+   "dur": 72.48,
+   "raw": 72.48,
+   "holds": []
+  },
+  {
+   "n": 1,
+   "key": "01-understanding-historical-time",
+   "file": "01-understanding-historical-time.mp3",
+   "start": 78.48,
+   "dur": 114.24,
+   "raw": 114.24,
+   "holds": []
+  },
+  {
+   "n": 2,
+   "key": "02-twenty-four-courses",
+   "file": "02-twenty-four-courses.mp3",
+   "start": 194.72,
+   "dur": 110.16,
+   "raw": 108.56,
+   "holds": [
+    [
+     51.133,
+     1.6,
+     "1 Chronicles 24:10, KJV"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "key": "03-angel-in-the-temple",
+   "file": "03-angel-in-the-temple.mp3",
+   "start": 306.88,
+   "dur": 165.52,
+   "raw": 159.12,
+   "holds": [
+    [
+     28.802,
+     1.6,
+     "Luke 1:5, KJV"
+    ],
+    [
+     62.365,
+     1.6,
+     "Luke 1:11, KJV"
+    ],
+    [
+     107.487,
+     1.6,
+     "Luke 1:19, KJV"
+    ],
+    [
+     138.185,
+     1.6,
+     "Luke 1:23–24, KJV"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "key": "04-six-months-later",
+   "file": "04-six-months-later.mp3",
+   "start": 474.4,
+   "dur": 143.2,
+   "raw": 136.8,
+   "holds": [
+    [
+     26.892,
+     1.6,
+     "Luke 1:26, KJV"
+    ],
+    [
+     70.123,
+     1.6,
+     "Luke 1:30–31, KJV"
+    ],
+    [
+     95.165,
+     1.6,
+     "Luke 1:35, KJV"
+    ],
+    [
+     110.373,
+     1.6,
+     "Isaiah 7:14, KJV"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "key": "05-two-mothers",
+   "file": "05-two-mothers.mp3",
+   "start": 619.6,
+   "dur": 93.2,
+   "raw": 90.0,
+   "holds": [
+    [
+     16.212,
+     1.6,
+     "Luke 1:41, KJV"
+    ],
+    [
+     37.155,
+     1.6,
+     "Luke 1:43–44, KJV"
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "key": "06-calendar-of-the-bible",
+   "file": "06-calendar-of-the-bible.mp3",
+   "start": 714.8,
+   "dur": 93.92,
+   "raw": 93.92,
+   "holds": []
+  },
+  {
+   "n": 7,
+   "key": "07-feast-of-tabernacles",
+   "file": "07-feast-of-tabernacles.mp3",
+   "start": 810.72,
+   "dur": 122.72,
+   "raw": 117.92,
+   "holds": [
+    [
+     19.33,
+     1.6,
+     "Leviticus 23:34, KJV"
+    ],
+    [
+     56.807,
+     1.6,
+     "Leviticus 23:42–43, KJV"
+    ],
+    [
+     77.97,
+     1.6,
+     "John 1:14, KJV"
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "key": "08-the-eighth-day",
+   "file": "08-the-eighth-day.mp3",
+   "start": 935.44,
+   "dur": 83.76,
+   "raw": 80.56,
+   "holds": [
+    [
+     18.085,
+     1.6,
+     "Leviticus 23:36, KJV, excerpt"
+    ],
+    [
+     31.093,
+     1.6,
+     "Luke 2:21, KJV"
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "key": "09-shepherds-in-the-field",
+   "file": "09-shepherds-in-the-field.mp3",
+   "start": 1021.2,
+   "dur": 93.28,
+   "raw": 90.08,
+   "holds": [
+    [
+     18.49,
+     1.6,
+     "Luke 2:8, KJV"
+    ],
+    [
+     74.365,
+     1.6,
+     "Luke 2:10–11, KJV"
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "key": "10-putting-the-dates-together",
+   "file": "10-putting-the-dates-together.mp3",
+   "start": 1116.48,
+   "dur": 103.52,
+   "raw": 103.52,
+   "holds": []
+  },
+  {
+   "n": 11,
+   "key": "11-the-christmas-tree",
+   "file": "11-the-christmas-tree.mp3",
+   "start": 1222.0,
+   "dur": 84.88,
+   "raw": 83.28,
+   "holds": [
+    [
+     40.562,
+     1.6,
+     "Hosea 14:8, KJV"
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "key": "12-conclusion",
+   "file": "12-conclusion.mp3",
+   "start": 1308.88,
+   "dur": 106.48,
+   "raw": 104.88,
+   "holds": [
+    [
+     81.927,
+     1.6,
+     "John 3:16, KJV"
+    ]
+   ]
+  }
+ ],
+ "total": 1417.36
+}

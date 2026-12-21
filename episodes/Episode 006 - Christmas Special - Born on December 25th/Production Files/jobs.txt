@@ -23,3 +23,4 @@ Running total: 20,711
   narration copies change only case: LORD → Lord, JESUS → Jesus (NN-narration-copy.txt). Ids in Production Files/narration-jobs.tsv.
   21,835 chars = 10,909 credits → Narration/chapters/NN-*.mp3 (22:35.9 total); review file Narration/christmas-special-narration-review.mp3 (1.5 s gaps)
 Running total: 31,620 (approved ≈32,300)
+21 Dec 2026: Narration APPROVED as recorded ("Approve Narration"). Edit started — no further credits.
