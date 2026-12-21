@@ -17,6 +17,7 @@ import { FinalJudgment, EP5_FPS, EP5_FRAMES } from "./FinalJudgment";
 import { FinalPreview, PREVIEW5_FRAMES } from "./FinalPreview";
 import { ChristmasSpecial, EP6_FPS, EP6_FRAMES } from "./ChristmasSpecial";
 import { ChristmasPreview, PREVIEW6_FRAMES } from "./ChristmasPreview";
+import { ChristmasThumbA, ChristmasThumbB } from "./ChristmasThumb";
 
 // preview = signature opening + Chapter One (ends where Chapter Two begins)
 const PREVIEW_FRAMES = Math.round((plan as { shots: { ch: number; start: number }[] }).shots.find((s) => s.ch === 2)!.start * ENOCH_FPS) + ENOCH_FPS;
@@ -47,6 +48,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="DemonsEnoch-Preview" component={DemonsPreview} durationInFrames={PREVIEW4_FRAMES} fps={EP4_FPS} width={1920} height={1080} />
       <Composition id="FinalJudgment" component={FinalJudgment} durationInFrames={EP5_FRAMES} fps={EP5_FPS} width={1920} height={1080} />
       <Composition id="FinalJudgment-Preview" component={FinalPreview} durationInFrames={PREVIEW5_FRAMES} fps={EP5_FPS} width={1920} height={1080} />
+      <Still id="ChristmasSpecial-Thumb-A" component={ChristmasThumbA} width={1280} height={720} />
+      <Still id="ChristmasSpecial-Thumb-B" component={ChristmasThumbB} width={1280} height={720} />
       <Composition id="ChristmasSpecial" component={ChristmasSpecial} durationInFrames={EP6_FRAMES} fps={EP6_FPS} width={1920} height={1080} />
       <Composition id="ChristmasSpecial-Preview" component={ChristmasPreview} durationInFrames={PREVIEW6_FRAMES} fps={EP6_FPS} width={1920} height={1080} />
       <Composition id="Signature-Opening" component={SignatureOpening} durationInFrames={SIG_FRAMES} fps={SIG_FPS} width={1920} height={1080} />
