@@ -32,3 +32,5 @@
 ## Summary (21 Dec 2026)
 All 75 scenes + 5 pop-up layers present (70 + 5 in scenes/, 5 in test-round/). No lettering, numerals or halos found; infant never shown.
 Flags for Lady Zelda: C06 dome (crop or redo 190), C69 dark sky (keep or redo 190). Minor, handled by framing: C10, C41, C58.
+
+**Decision 21 Dec 2026 ("Keep Both Images"):** C06 and C69 kept as generated; no redo. C06 dome to be framed out in the edit where possible.
