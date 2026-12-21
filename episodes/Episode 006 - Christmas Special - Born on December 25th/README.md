@@ -6,7 +6,7 @@ Vale Haven Productions · presented by Lady Zelda Kelly · delivered 21 Dec 2026
 - `was-jesus-really-born-on-december-25th-1080p-upload.mp4` — smaller 1080p copy for YouTube upload.
 - `stems/ep006-narration.wav` (clean narration, timed to the picture), `stems/ep006-sfx.wav` (page-turn / pop-up / book-close / library tone in the opening and closing only).
 - `youtube-chapters.txt` — paste into the YouTube description.
-- `thumbnail-mockup-A.png` (booth Nativity, C51) / `thumbnail-mockup-B.png` (starlit Nativity, C69) — "DECEMBER 25TH — NOT HIS BIRTH?", 1280×720.
+- `thumbnail-december-25th-not-his-birth.png` — FINAL thumbnail (Lady Zelda chose mock-up B, starlit Nativity C69). Mock-ups `thumbnail-mockup-A.png` / `-B.png` kept for reference — "DECEMBER 25TH — NOT HIS BIRTH?", 1280×720.
 - Large media is not stored in git.
 
 ## Other folders
